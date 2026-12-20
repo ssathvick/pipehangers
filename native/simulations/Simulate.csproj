@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <OutputType>Exe</OutputType>
+    <DefineConstants>$(DefineConstants);PHS_SIMULATION</DefineConstants>
+    <NuGetAudit>false</NuGetAudit>
+  </PropertyGroup>
+  <ItemGroup>
+    <EmbeddedResource WithCulture="false" Include="../geometry/demo-seats.json" LogicalName="PHS.demo-seats.json"/>
+    <EmbeddedResource WithCulture="false" Include="../geometry/frame-mounts.json" LogicalName="PHS.frame-mounts.json"/>
+    <EmbeddedResource WithCulture="false" Include="../geometry/tour.bin.gz" LogicalName="PHS.tour.bin.gz"/>
+    <EmbeddedResource WithCulture="false" Include="../geometry/family-art.bin.gz" LogicalName="PHS.family-art.bin.gz"/>
+    <EmbeddedResource WithCulture="false" Include="../geometry/catalogue-art.bin.gz" LogicalName="PHS.catalogue-art.bin.gz"/>
+    <EmbeddedResource WithCulture="false" Include="../geometry/library.bin.gz" LogicalName="PHS.products.bin.gz"/>
+    <EmbeddedResource WithCulture="false" Include="../geometry/bases.csv" LogicalName="PHS.bases.csv"/>
+    <EmbeddedResource WithCulture="false" Include="../geometry/contacts.csv" LogicalName="PHS.contacts.csv"/>
+    <EmbeddedResource WithCulture="false" Include="../geometry/demo-sizes.csv" LogicalName="PHS.demo-sizes.csv"/>
+    <EmbeddedResource WithCulture="false" Include="../geometry/clamps.csv" LogicalName="PHS.clamps.csv"/>
+    <Compile Include="../Shared/Geometry.cs;../Shared/Mounting.cs;../Shared/Interfaces.cs;../Shared/DemoMounts.cs;../Shared/CatalogueTour.cs;../Shared/DemoFittings.cs;../Shared/Connections.cs;../Shared/Transport.cs;../Shared/Managed.cs;../Shared/Sync.cs;../Shared/Store.cs;../Adapters/*.cs;../Plant3D/Assembly.cs"/>
+  </ItemGroup>
+</Project>

@@ -1,0 +1,62 @@
+.tc{padding-block:26px 62px;line-height:1.48;color:#102d48;font-size:16px}
+.tc header,.tcHead,.tcIntro,.tcFacts,.tcKeep,.tcTools>div,.tcActions,.tcInsert{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.tc header{position:static;border:0;background:transparent;z-index:auto}
+.tc header,.tcHead,.tcKeep{justify-content:space-between}
+.tc h1,.tc h2,.tc p{margin:0}
+.tc h1{font-size:clamp(26px,3vw,35px);letter-spacing:-.045em}
+.tc h2{font-size:20px;line-height:1.25;letter-spacing:-.025em}
+.tcKicker{color:#047268;font-weight:700;font-size:12px;letter-spacing:.12em}
+.tcCount,.tcFind span,.tcAnswer span,.tcFacts span,.tcHead button,.tc a,.tcTools .primary{display:inline-flex;align-items:center;gap:7px}
+.tcCount{font-weight:600;color:#076359;font-size:15px}
+.tcFind,.tcForm,.tcModel,.tcEmpty{border:1px solid #d6e2ec;border-radius:15px;background:white;min-width:0}
+.tcFind{display:grid;align-items:end;grid-template-columns:1fr .88fr 1.3fr auto;padding:16px 20px;gap:14px;margin:18px 0}
+.tc label,.tc .sdConditions label{display:flex;flex-direction:column;gap:6px;align-items:stretch;font-size:14px;line-height:1.35;font-weight:600;color:#314a62;min-width:0;max-width:none}
+.tc :is(input:not([type=checkbox]),select),.tc .sdConditions :is(input,select){min-height:43px;width:100%;min-width:0;font:inherit;font-size:15px;font-weight:500;color:#113656;background-color:#fbfcfe;border:1px solid #bfd0df;border-radius:7px;padding:9px 12px}
+.tc select,.tc .sdConditions select{appearance:none;padding-right:32px;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 16 16'%3E%3Cpath fill='none' stroke='%23224b63' stroke-width='1.6' d='M3 6l5 5 5-5'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:calc(100% - 11px) center;text-overflow:ellipsis}
+.tcSplit{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(415px,1fr);gap:18px;align-items:start}
+.tcIntro{padding:19px 21px;flex-wrap:nowrap}
+.tcIntro strong{background:#0a354e;color:#e4fff9;padding:8px 12px;border-radius:7px;font:700 16px monospace;overflow-wrap:anywhere}
+.tcIntro span,.tcFacts,.tcHelp,.tcTools p{font-size:14px;color:#486079}
+.tcStage{position:relative}
+.tc .tcStage .viewer{height:clamp(340px,46vh,560px);background-color:#eaf3f7;background-image:linear-gradient(#b4cfdf44 1px,transparent 1px),linear-gradient(90deg,#b4cfdf44 1px,transparent 1px),radial-gradient(ellipse,#fff,#e4eef4);background-size:32px 32px,32px 32px,100% 100%}
+.tcPipe{position:absolute;top:13px;left:14px;border:1px solid #bdcfdb;border-radius:7px;background:white;padding:9px 12px;font-size:14px;font-weight:600}
+.tcPipe[aria-pressed=true],.tc .primary,.tcTools .primary{color:white;background:#006e65;border-color:#006e65}
+.tc .primary:hover,.tcTools .primary:hover{background:#00534e}
+.tcFacts{padding:15px 20px;justify-content:space-between;border-bottom:1px solid #dae7ed}
+.tcFacts span:first-child{font-weight:650;color:#0c354f;overflow-wrap:anywhere}
+.tcNotes,.tcForm,.tcEmpty{padding:21px}
+.tcNotes p,.tcAnswer p,.tc .sdScope{font-size:15px;line-height:1.46;color:#344e64}
+.tcNotes summary,.tc a,.tcHead button,.tcKeep button{font-size:14px;font-weight:650;color:#006d66;cursor:pointer}
+.tcNotes details{margin-top:13px;overflow-wrap:anywhere}
+.tcNotes details p,.tcNotes a{margin-top:8px}
+.tcFields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px;margin:16px 0}
+.tc .sdConditions{display:contents}
+.tc .sdScope,.tcWide{grid-column:1/-1}
+.tc .sdScope{display:block;background:#f3f7fa;border:0;border-radius:7px;padding:10px 12px;max-width:none;min-width:0;font-size:14px}
+.tc .sdScope span{display:inline;font:inherit;color:inherit}
+.tc .sdScope strong{display:block;font-size:14px}
+.tc .tcKeep label{flex-direction:row;font-weight:500;align-items:center}
+.tcKeep input{width:16px;height:16px;accent-color:#006d66;flex-shrink:0}
+.tcAnswer{margin:16px 0;border:1px solid #a3d9ce;background:#edfaf6;color:#065a52;border-radius:10px;padding:14px 16px;overflow-wrap:anywhere}
+.tcAnswer span{font-size:14px;font-weight:600}
+.tcAnswer strong{display:block;font-size:21px;margin:2px 0}
+.tcHold{background:#fff7e8;border-color:#edcb98;color:#914200}
+.tcActions>button,.tcInsert>label{flex:1 1 auto;justify-content:center}
+.tcInsert{align-items:end}
+.tc .outline,.tc .primary,.tcTools .primary,.tcTools .outline{min-height:43px;font-size:15px}
+.tc .tcHelp{margin-top:14px}
+.tcTools{padding:13px 16px;background:#eef7fa;border:1px solid #c7e2e7;border-radius:10px;margin-bottom:13px}
+.tcTools>div span{font-weight:600;font-size:14px;overflow-wrap:anywhere}
+.tcTools p{margin:6px 0 0}
+.tcTools p[role=alert]{color:#983800;font-weight:650}
+.tcDialog{background:#f5f8fa;border:0;border-radius:15px;padding:0 22px;max-height:92dvh;width:min(1200px,96vw);max-width:96vw;overflow:auto;overscroll-behavior:contain;margin:auto}
+.tcDialog::backdrop{background:#08253bc9}
+.tcInset{padding-block:15px 24px}
+.tcInset header{padding-right:55px}
+.tcClose{position:absolute;display:grid;place-items:center;right:17px;top:20px;width:40px;height:40px;border-radius:50%;background:white;border:1px solid var(--line);z-index:3}
+@media(max-width:1030px){.tcFind{grid-template-columns:1fr 1fr}.tcSplit{grid-template-columns:minmax(0,1fr) minmax(375px,1fr)}.tcIntro{flex-wrap:wrap}}
+@media(max-width:850px){.tcSplit{grid-template-columns:minmax(0,1fr)}.tc .tcStage .viewer{height:330px}.tcDialog{padding:0 12px}.tcIntro{gap:8px}.tc header{gap:5px}.tc{padding-top:14px}.tcFind,.tcForm,.tcIntro,.tcNotes,.tcFacts{padding:14px}.tcCount,.tcHelp{font-size:14px}.tcIntro h2{font-size:18px}}
+@media(max-width:560px){.tcFind{grid-template-columns:minmax(0,1fr);gap:9px;margin:12px 0}.tc .tcStage .viewer{height:305px}.tc label{font-size:14px}.tcFields{gap:10px;align-items:end}.tcActions>button{width:100%}.tcFacts{gap:8px}.tcFacts span:first-child{width:100%}.tc .tcStage .caption{display:none}.tcDialog .tcFields{grid-template-columns:1fr}.tcDialog .tcClose{right:10px;top:10px}.tc .viewtools{max-width:100%}.tcIntro strong{font-size:14px}}
+@media print{.tcTools{display:none}}
+.tc .tcAnswer.tcSimulated{border-color:#d49c31;background:#fff6de;color:#714308}.tc .tcAnswer.tcSimulated :is(span,strong,p){color:#714308}
+.gpPreset{display:grid;gap:6px;margin:12px 0;padding:12px 14px;background:#e6f3f5;border-radius:9px;color:#115563;font-size:13px;font-weight:700}.gpPreset select{font:inherit;background:white;color:#15394e;border:1px solid #abc9d4;border-radius:6px;padding:8px;min-width:0;width:100%}

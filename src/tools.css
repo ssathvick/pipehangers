@@ -1,0 +1,70 @@
+.tools .pagehead,.sectionhead,.sectionhead h2,.matchtitle,.notice,.matchtitle small,.unit,.studiohead,.taskrow,.warn,.switcher{display:flex;align-items:center;gap:10px}
+.pagehead,.sectionhead,.studiohead,.taskrow{justify-content:space-between;flex-wrap:wrap}
+.sectionhead h2{font-size:1.24rem;margin:0}
+.sectionhead h2 svg{width:20px}
+.work{margin-top:27px;display:grid;grid-template-columns:minmax(330px,40%) minmax(0,1fr);gap:26px;align-items:start}
+.work .paper{min-width:0}
+.field{display:flex;flex-direction:column;gap:7px;font-size:.876rem;font-weight:620;min-width:0}
+.inputs>.field,.inputs>.fields,.inputs>details,.inputs>.sectionhead+.check{margin-top:18px}
+.unit{position:relative}
+.unit span{position:absolute;right:12px;color:#60758a;font-weight:450}
+.unit:has(span) input{padding-right:48px}
+input::-webkit-inner-spin-button{appearance:none}
+.fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.fields>.wide{grid-column:1/-1}
+.fields>.field>select{appearance:auto;min-width:0;width:100%;padding-right:6px}
+.help,.notice p,.warn{font-size:.877rem;line-height:1.57}
+.help{margin-top:10px}
+.fields+.help{margin:18px 0}
+.fill{width:100%}
+.example{display:block;color:#254f7d;margin:17px auto 0;font-size:.9rem;font-weight:610}
+.recommendations>.empty{min-height:345px;justify-content:center}
+.recommendations>.empty p{max-width:450px}
+.recommendations>.empty img{height:110px}
+.match{margin:15px 0;break-inside:avoid}
+.matchtitle{gap:19px}
+.matchtitle img{width:120px;height:92px;object-fit:contain}
+.matchtitle button{color:#465e7e;text-decoration:underline;text-underline-offset:4px;text-align:left}
+.pass,.review{font-weight:640}
+.pass{color:#04734c}
+.review{color:#9d490e}
+.match ul{padding-left:21px}
+.match .book{font-size:.9rem;margin-top:12px}
+.notice,.warn{margin-top:20px;align-items:flex-start;border-radius:8px;background:#e9eff6;padding:16px;color:#334f6d}
+.warn{background:#fff1de;color:#884000}
+.notice p{color:inherit}
+details>summary{cursor:pointer;font-weight:650;font-size:.94rem;margin:15px 0}
+.tools .check{border:0;padding:10px 0}
+.studiohead{padding:14px 18px;gap:10px}
+.studiohead h2{font-size:1.1rem}
+.switcher{border:1px solid var(--line);padding:3px;border-radius:7px;gap:3px;background:#fff}
+.switcher button{font-size:.87rem;font-weight:600;border-radius:5px;padding:7px 11px}
+.switcher button[aria-pressed=true]{background:#153456;color:#fff}
+.sheet{overflow:hidden;min-width:0}
+.sheet>.viewer{border-block:1px solid var(--line)}
+.studio .work{grid-template-columns:minmax(320px,34%) minmax(0,1fr)}
+.studio .paper.pad{padding:20px}
+.studio .inputs{display:flex;flex-direction:column;gap:15px}
+.studio .inputs>*{margin:0}
+.studio .inputs details>.fields{margin-bottom:15px}
+.studio .fields{gap:12px}
+.studio .field,.studio .outline,.studio .primary{font-size:.855rem}
+.studio .outline,.studio .primary{padding:10px 12px}
+.elevation{height:485px;width:100%;background:#fcfdff;display:block;border-block:1px solid var(--line);touch-action:none}
+.taskrow{padding:12px 17px;font-size:.877rem}
+.taskrow button{font-size:.85rem;font-weight:610;color:#1e4c7e}
+.studio .bottom{margin-top:20px}
+.tablewrap{overflow:auto}
+table{border-collapse:collapse;text-align:left;width:100%;font-size:.885rem;white-space:nowrap}
+td,th{padding:12px;border-bottom:1px solid var(--line)}
+th{font-size:.83rem;color:#526580}
+td input{width:85px;border:1px solid var(--line);border-radius:6px;padding:7px}
+td button{display:flex;color:#264c75;text-align:left}
+tr.current{background:#f1f6fc}
+.studio select{font-size:.88rem}
+.studio .titlebar{background:#112e4e;padding:11px 17px;display:flex;flex-wrap:wrap;color:white;align-items:center;justify-content:space-between;gap:10px;font-size:.84rem}
+.savedlist{display:flex;flex-wrap:wrap;gap:8px;margin-top:15px}
+.savedlist button{padding:10px;background:#eef3f8;font-size:.89rem;border-radius:8px;overflow-wrap:anywhere}
+@media(max-width:900px){.work,.studio .work{grid-template-columns:1fr;gap:16px}.work>.inputs{order:0}.studio .sheet{order:-1}.studio .pagehead h1{width:100%}}
+@media(max-width:540px){.pagehead .outline{padding:9px;font-size:.8rem}.matchtitle img{width:75px}.elevation{height:385px}.tools .pagehead{gap:14px}.field{font-size:.825rem}}
+@media print{.studio .inputs,.studio .pagehead .buttons,.viewtools,.caption,.studio .sectionhead button,.studio .taskrow button,.studio .switcher,.example,.tools .reset{display:none!important}.work,.studio .work{display:block}.paper{break-inside:avoid}.studio .sheet{margin-bottom:15px}.studio .titlebar{color:#132c46}.sheet>.viewer,.sheet>.elevation{height:120mm}.tablewrap{overflow:visible}.tablewrap table{font-size:9pt}.tablewrap td,.tablewrap th{padding:4px}}

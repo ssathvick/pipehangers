@@ -1,0 +1,466 @@
+{
+  "VS": {
+    "source": "V1_1_24.blend",
+    "sha256": "f25c4b3e032ad7c08da7605860e9549b3f65a6c99db137f6f35c9ecd83b5db16",
+    "extent": [
+      15.581645965576172,
+      12.288848876953125,
+      29.174108505249023
+    ],
+    "objects": [
+      "ASM_V1_TS_EA_1",
+      "ASM_TA_V1_1",
+      "LOCKING_ROD_ESTA_V1_1",
+      "WASHER_RedNut1",
+      "LOCKING_ROD_ESTA_V1_2",
+      "VBP1",
+      "WASHER_RedNut2",
+      "WASHER_RedNut3",
+      "WASHER_RedNut4",
+      "RedNut1",
+      "RedNut2",
+      "RedNut3",
+      "RedNut4",
+      "SteelNut1",
+      "SteelNut2",
+      "RASM",
+      "RASM_washer",
+      "LOCKING_ROD_ESTA_V1_1.001",
+      "Spring"
+    ],
+    "faces": 18908
+  },
+  "VSF": {
+    "source": "VES_typeF.blend",
+    "sha256": "4f93cb22cf253cc9b1b5be20460e2cb7b6af1c7685f05f20ec857f26d573c9ac",
+    "extent": [
+      15.500001907348633,
+      11.616189002990723,
+      22.59992790222168
+    ],
+    "objects": [
+      "ASM_TA_V1_1",
+      "VBP1",
+      "LOCKING_ROD_ESTA_V1_1",
+      "WASHER_RedNut1",
+      "LOCKING_ROD_ESTA_V1_2",
+      "WASHER_RedNut2",
+      "WASHER_RedNut3",
+      "WASHER_RedNut4",
+      "RedNut1",
+      "RedNut2",
+      "RedNut3",
+      "RedNut4",
+      "SteelNut1",
+      "SteelNut2",
+      "SteelNut3",
+      "SteelNut4",
+      "Centre_Rod",
+      "Topsteelnut",
+      "Top_platform",
+      "Spring",
+      "TypeG_board",
+      "rod_blue_indicator",
+      "blue_indicator",
+      "rod_red_indicator",
+      "red_indicator"
+    ],
+    "faces": 39018
+  },
+  "VSG": {
+    "source": "variable_VS1_19b-typeG.blend",
+    "sha256": "b5ab556480dc90509b31d8bbd3a8378c9ffc60a6bd84a17178290d594927ae44",
+    "extent": [
+      15.500001907348633,
+      12.288846969604492,
+      49.79330825805664
+    ],
+    "objects": [
+      "ASM_V1_TS_EA_1",
+      "ASM_TA_V1_1",
+      "LOCKING_ROD_ESTA_V1_1",
+      "WASHER_RedNut1",
+      "LOCKING_ROD_ESTA_V1_2",
+      "VBP1",
+      "WASHER_RedNut2",
+      "WASHER_RedNut3",
+      "WASHER_RedNut4",
+      "RedNut1",
+      "RedNut2",
+      "RedNut3",
+      "RedNut4",
+      "SteelNut1",
+      "SteelNut2",
+      "RASM",
+      "RASM_washer",
+      "LOCKING_ROD_ESTA_V1_3",
+      "Spring",
+      "LOCKING_ROD_ESTA_V1_4",
+      "SteelNut4",
+      "SteelNut3",
+      "SteelNut5",
+      "SteelNut6",
+      "TypeG_board",
+      "blue_indicator",
+      "red_indicator",
+      "rod_blue_indicator",
+      "rod_red_indicator",
+      "pipe_holder"
+    ],
+    "faces": 46806
+  },
+  "RS": {
+    "source": "rigid_strut.blend",
+    "sha256": "ffa9fdb80cd9f82439865de9fdfa81f1912a0bab8a45c3f5348094b14b7daf15",
+    "extent": [
+      10.347291946411133,
+      0.5278573036193848,
+      2.537383556365967
+    ],
+    "objects": [
+      "U_holder",
+      "Plate01",
+      "Plate02",
+      "U_shape_Pipe",
+      "strut",
+      "plate_bolt01",
+      "plate_nut01",
+      "platebolt02",
+      "platenut02",
+      "platenut03",
+      "platebolt03",
+      "top_clevis",
+      "top_connector_holder",
+      "top_locking_screw",
+      "bottom_lock_left",
+      "bottom_lock_lright",
+      "bearing",
+      "pipeside_clevis",
+      "pipeside_bearing",
+      "U_shape_washer01",
+      "U_shape_nut01",
+      "U_shape_washer02",
+      "U_shape_nut02"
+    ],
+    "faces": 23383
+  },
+  "HFMT": {
+    "source": "CEF_Hfmt.blend",
+    "sha256": "425023325371ec982e442af06b5019908c2664c8df817c8f710e554baeb2d829",
+    "extent": [
+      50.60203170776367,
+      17.683856964111328,
+      24.371450424194336
+    ],
+    "objects": [
+      "Hfmt_holder",
+      "locking_screw01",
+      "Locking_nut01",
+      "Locking_wire01",
+      "locking_screw02",
+      "Locking_nut03",
+      "Locking_wire02",
+      "Locking_nut02",
+      "Locking_nut04",
+      "locking_screw03",
+      "Locking_nut05",
+      "Locking_wire03",
+      "Locking_nut06",
+      "locking_screw04",
+      "Locking_nut07",
+      "Locking_wire04",
+      "Locking_nut08",
+      "locking_screw05",
+      "Locking_nut09",
+      "Locking_wire05",
+      "Locking_nut10",
+      "locking_screw06",
+      "Locking_nut11",
+      "Locking_wire06",
+      "Locking_nut12",
+      "Largespring",
+      "Locking_Rod01",
+      "ASM_TA_V1_1",
+      "Locking_Rod02",
+      "hfmt_holder_grip01",
+      "hfmt_holder_grip02",
+      "hfmt_stand",
+      "hfmt_holder_shaft.01",
+      "Center_rod",
+      "rednut01",
+      "rednut02",
+      "rednut04",
+      "rednut03",
+      "SteelNut3",
+      "CES_hanger_shaft",
+      "hfmt_holder_shaft02",
+      "Centre_Rod",
+      "Top_platform",
+      "Topsteelnut",
+      "hfmt_cody"
+    ],
+    "faces": 23955
+  },
+  "PCL": {
+    "source": "pipe_clamp_baseholder.blend",
+    "sha256": "b586f236d90c712594997b3797dc26c813c41a8358692b94837f12571f4f6754",
+    "extent": [
+      17.0,
+      17.0,
+      22.26381492614746
+    ],
+    "objects": [
+      "base_support",
+      "steel_bend_holder01",
+      "steel_bend_holder02"
+    ],
+    "faces": 9300
+  },
+  "PBL": {
+    "source": "pipe_base_holder.blend",
+    "sha256": "118b0254f99021f81bd609154bc6e1ef9b42b9f7dc21da5517faeb65244ce8df",
+    "extent": [
+      2.3769421577453613,
+      2.624634027481079,
+      1.5741170644760132
+    ],
+    "objects": [
+      "pipe_base"
+    ],
+    "faces": 350
+  },
+  "BOLT": {
+    "source": "phs_clamps_horizontal.blend",
+    "sha256": "11de64801815d7c05ce18d0f9b6a2bc0b8b0f6f483ad445c381b8987d69a971d",
+    "extent": [
+      1.0908973217010498,
+      0.3877726197242737,
+      0.3928523063659668
+    ],
+    "objects": [
+      "bolt02",
+      "nut01"
+    ],
+    "faces": 2950
+  },
+  "H1": {
+    "source": "constant_effort_suspended.blend",
+    "sha256": "ae5ccb69ffaf82abf3182a68de93c032589b5e7a888f5522810cf6f6da562821",
+    "extent": [
+      2.255427360534668,
+      0.9285509586334229,
+      1.1326475143432617
+    ],
+    "objects": [
+      "back_cover",
+      "chassis",
+      "cls_nameplate",
+      "right_rod",
+      "forwardnut_right",
+      "forwardnut_washer_right",
+      "rearnut_right",
+      "rearnut_washer_right",
+      "steelnut_rgtside_front_01",
+      "steelnut_rgtside_front_02",
+      "forwardnut_washer_left",
+      "forwardnut_left",
+      "rearnut_left",
+      "rearnut_washer_left",
+      "steelnut_leftside_front_01",
+      "steelnut_leftside_front_02",
+      "center_rod",
+      "center_rod_back_nut",
+      "large_spring",
+      "small_spring",
+      "cls_protractor01",
+      "cls_protractor02",
+      "Piston_plate",
+      "angle_indicator_needle01",
+      "angle_indicator_needle02",
+      "angle_measurement_rod",
+      "angle_needle_nut01",
+      "angle_needle_nut02",
+      "drawbar_front_nut",
+      "load_adjust-meter01",
+      "load_adjust-meter02",
+      "Load_adjust_bolt",
+      "load_adjust_indicator",
+      "load_adjust_nut",
+      "pivot_splitpin_Left",
+      "pivotpin_split_pin_right",
+      "loader",
+      "loadlever_pivotpin",
+      "loading_block01",
+      "loading_block02",
+      "load_pin",
+      "eyenut_loader",
+      "left_rod",
+      "steelnut_rgtside_rear",
+      "steelnut_lefttside_rear",
+      "Drawbar",
+      "Drawbar_pinrod",
+      "loadpin_splitpin_left",
+      "loadpin_splitpin_right"
+    ],
+    "faces": 79774
+  },
+  "RA1": {
+    "source": "RA1.glb",
+    "sha256": "7f5adf4bc9a13cec08840a526e02e8b464bda37f2300707f657188fca01d2789",
+    "extent": [
+      0.02640167623758316,
+      0.02640167623758316,
+      0.21519993245601654
+    ],
+    "objects": [
+      "RA1M24"
+    ],
+    "faces": 7588
+  },
+  "RA2": {
+    "source": "RA2.glb",
+    "sha256": "3b379237aba0fa94a151543a632c11c9038b2824267740968af940a2c23fb98f",
+    "extent": [
+      0.026466315612196922,
+      0.026433102786540985,
+      0.1654491126537323
+    ],
+    "objects": [
+      "RA2M24_55"
+    ],
+    "faces": 11484
+  },
+  "RA4": {
+    "source": "RA4.glb",
+    "sha256": "1cb6b08d830a2c7bd43f380ee0a2576935fe7d6190bf5c118ffd59a5da606bbe",
+    "extent": [
+      0.048497382551431656,
+      0.04400000348687172,
+      0.049000442028045654
+    ],
+    "objects": [
+      "RA4M24",
+      "RA5M24",
+      "RA6M24"
+    ],
+    "faces": 9726
+  },
+  "RA7": {
+    "source": "RA7.glb",
+    "sha256": "f4d199eed8e9163f290e73ab68923a1d2760b001eefbd72a8efb54261ab387b1",
+    "extent": [
+      0.03603072836995125,
+      0.031200602650642395,
+      0.07012800127267838
+    ],
+    "objects": [
+      "RA7M24"
+    ],
+    "faces": 11493
+  },
+  "RA8": {
+    "source": "RA8.glb",
+    "sha256": "41c39cbb7c2ad3981fa0a4d0233480eb3b685f0c2369bf3bb9a58341db9f1082",
+    "extent": [
+      0.02799399197101593,
+      0.02799399197101593,
+      0.1819998323917389
+    ],
+    "objects": [
+      "RA8M08"
+    ],
+    "faces": 3463
+  },
+  "RA9": {
+    "source": "RA9.glb",
+    "sha256": "fbf281d48c1ca6b83a65ab88d8bfe73a1a86264f80ed5939f64eefc39d82b710",
+    "extent": [
+      0.06300000101327896,
+      0.06300000101327896,
+      0.056996580213308334
+    ],
+    "objects": [
+      "RA9M24",
+      "RA10M24"
+    ],
+    "faces": 976
+  },
+  "RA13": {
+    "source": "RA13.glb",
+    "sha256": "6564a436c0f80a319588e0ac078f1cb4bdcc72fa0694ad17fa631f8ed1784f47",
+    "extent": [
+      0.044008973985910416,
+      0.03800268843770027,
+      0.1459999978542328
+    ],
+    "objects": [
+      "RA13M12"
+    ],
+    "faces": 5523
+  },
+  "UA1": {
+    "source": "UA1.glb",
+    "sha256": "5684b1d01f8466424122efbcb52816722d2fd343926c1009e3d6714ffbb28992",
+    "extent": [
+      0.08000533282756805,
+      0.011997435241937637,
+      0.10499998927116394
+    ],
+    "objects": [
+      "UA1M24"
+    ],
+    "faces": 144
+  },
+  "UA2": {
+    "source": "UA2.glb",
+    "sha256": "0a8359ba9228d24780765508a0460bb169cf4cef05d107848d1c3b2530195be4",
+    "extent": [
+      0.1320006400346756,
+      0.12499663233757019,
+      0.13499999046325684
+    ],
+    "objects": [
+      "UA2M30"
+    ],
+    "faces": 196
+  },
+  "UA3": {
+    "source": "UA3.glb",
+    "sha256": "67a6e0c89f9d10b7b2acd8b109881e490a67c21b3416a1fa411c5d319f900f72",
+    "extent": [
+      0.1520044058561325,
+      0.1250118762254715,
+      0.2120000123977661
+    ],
+    "objects": [
+      "UA3M30"
+    ],
+    "faces": 192
+  },
+  "UA4": {
+    "source": "UA4.glb",
+    "sha256": "b18aba3936cba145c40a1856dbc1290595d84ddb212a7a85b43c3d2e705108ac",
+    "extent": [
+      0.0719965249300003,
+      0.07999847084283829,
+      0.11500000208616257
+    ],
+    "objects": [
+      "UA4M24"
+    ],
+    "faces": 334
+  },
+  "UA5": {
+    "source": "UA5.glb",
+    "sha256": "1097b5d55426f6f6bdeccef2617437b55fe2ad2d2aa8984ddef14f5a0916c6d2",
+    "extent": [
+      0.2199999988079071,
+      0.2199999988079071,
+      0.02000795304775238
+    ],
+    "objects": [
+      "UA5M24"
+    ],
+    "faces": 568
+  }
+}

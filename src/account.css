@@ -1,0 +1,103 @@
+.sitebar .accountLink,.accountKicker,.accessBody aside div,.accessBody aside a,.authText,.projectHome h2,.startTools a,.projectHome article,.projectHome label{display:flex;align-items:center;gap:9px}
+.sitebar .accountLink{white-space:nowrap;font-weight:660;font-size:.89rem;gap:6px}
+.sitebar .accountLink:hover{color:var(--rust)}
+.projectMobile{display:none}
+.sitebar .actions{gap:16px}
+.sitebar:not(.appbar) nav{gap:clamp(14px,1.65vw,34px)}
+.sitebar.appbar nav{gap:clamp(14px,1.8vw,34px)}
+.sitebar .head{gap:14px;width:94%}
+.sitebar:not(.appbar) .head{width:min(94%,1500px)}
+.sessionNote{background:#fff3de;color:#6d3008;padding:14px;text-align:center}
+.accessPage{min-height:calc(100svh - 156px);padding:clamp(32px,5.4vw,94px) 5%;display:grid;place-items:center;background:#edf3f8}
+.accessBody{display:grid;grid-template-columns:43% 57%;width:min(100%,944px);background:white;box-shadow:0 12px 50px #12335c14;border:1px solid #d5e0ec;overflow:hidden;border-radius:18px}
+.accessBody aside{background:linear-gradient(#061a33ed,#092444da 55%,#041a35a1),url('/company/refinery.webp') 89% bottom/auto 100% no-repeat;color:white;padding:clamp(32px,4vw,54px);display:flex;flex-direction:column}
+.accessBody aside img{width:100px;background:white;border-radius:5px;padding:8px}
+.accessBody aside h2,.accessForm h1,.projectHome h1{font-size:clamp(1.85rem,2.5vw,2.45rem);letter-spacing:-.042em}
+.accessBody aside h2{margin:40px 0 14px;color:white}
+.accessBody aside p{color:#dce9f8;margin-bottom:16px}
+.accessBody aside div{margin-top:19px;font-size:.98rem;font-weight:650;gap:15px}
+.accessBody aside div svg{color:#ff9146;width:22px}
+.accessBody aside a{margin-top:auto;padding-top:42px;font-size:.92rem}
+.accessBody aside a:hover,.authText:hover{text-decoration:underline}
+.accessForm{align-self:center;min-width:0;padding:clamp(32px,4vw,60px)}
+.accountKicker{font-size:.875rem;color:#a24302;font-weight:680;overflow-wrap:anywhere;margin-bottom:11px}
+.accessForm p{margin:12px 0 24px;font-size:.965rem}
+.accessForm p[role=alert],.accessForm p[role=status]{margin:16px 0;padding:12px 14px;background:#fff1eb;color:#943a0f;font-size:.92rem;border-radius:7px}
+.accessForm p[role=status]{background:#ecf6fc;color:#183c59}
+.accessForm label{display:block;font-weight:620;font-size:.93rem;margin:17px 0 0}
+.accessForm input,.projectHome input{width:100%;background:#fff;border:1px solid #b8c7da;border-radius:7px;padding:13px;font-size:1rem;font-weight:430;color:#102440}
+.accessForm input{margin-top:8px}
+.accessForm small{display:block;line-height:1.45;margin-top:7px}
+.passField{position:relative;display:block}
+.passField input{padding-right:48px}
+.passField button{position:absolute;right:4px;bottom:2px;height:44px;width:42px;display:grid;place-items:center;color:#506987}
+.passField svg{width:19px}
+.authText{display:inline-flex;color:#13558b;font-weight:650;font-size:.922rem;gap:6px}
+.authText.forgot{display:flex;margin:13px 0 0 auto}
+.accessForm .primary{width:100%;font-size:1rem;min-height:49px;margin-top:24px;background:#ff781e;color:#11213a;box-shadow:none}
+.accessForm .primary:hover{background:#ff9445}
+.accountSwitch{text-align:center;margin-top:23px;font-size:.925rem;color:var(--muted)}
+.accessForm code{display:block;background:#eff4fa;color:var(--ink);line-height:1.65;overflow-wrap:anywhere;border-radius:7px;user-select:all;padding:15px;margin-bottom:12px;font-size:1rem}
+.projectHome{padding-block:clamp(30px,4vw,68px);max-width:1150px;min-height:75vh}
+.projectHome .sectionhead{align-items:center;margin-bottom:25px;flex-wrap:wrap}
+.startTools{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-bottom:34px}
+.startTools a{background:linear-gradient(117deg,#09213c,#173d63);color:#dbeaf6;gap:23px;border-radius:12px;font-size:.97rem;padding:28px}
+.startTools a:hover{background:#194875}
+.startTools svg{color:#ff8731;width:36px;height:36px}
+.startTools b{display:block;font-size:1.25rem;margin-bottom:6px;color:white}
+.projectHome section{border:1px solid var(--line);padding:clamp(17px,3vw,36px);border-radius:12px;background:white}
+.projectHome label{position:relative;max-width:100%}
+.projectHome label svg{position:absolute;left:12px}
+.projectHome input{padding:11px 12px 11px 37px}
+.projectHome article{border-top:1px solid var(--line);padding-block:21px;gap:18px}
+.projectHome article>svg{color:#b64b06}
+.projectHome article>div:first-of-type{flex:1;min-width:0;overflow-wrap:anywhere}
+.projectHome small{display:block;margin-top:7px;font-size:.87rem;line-height:1.5}
+.projectHome p{font-size:.925rem;margin-top:18px}
+@media(min-width:931px) and (max-width:1350px){
+ .sitebar .brand span{display:none}
+ .sitebar .head{gap:12px}
+ .sitebar.appbar nav,.sitebar:not(.appbar) nav{font-size:.86rem;gap:1.27vw}
+ .sitebar .accountLink{font-size:.85rem}
+ .sitebar .actions{gap:12px}
+ .sitebar .saved{padding-left:12px}
+}
+@media(min-width:931px) and (max-width:1065px){
+ .sitebar.appbar nav,.sitebar:not(.appbar) nav{font-size:.83rem;gap:10px}
+ .sitebar .actions .primary svg,.sitebar .actions .accountLink svg{display:none}
+ .sitebar .actions .primary{font-size:.775rem;padding:11px}
+ .sitebar .brand img,.sitebar:not(.appbar) .brand img{width:75px}
+ .sitebar .actions{gap:10px}
+}
+@media(max-width:930px){
+ .sitebar .head,.sitebar:not(.appbar) .head{width:92%;gap:10px}
+ .sitebar .actions{gap:13px}
+ .sitebar .projectMobile{display:contents}
+ .sitebar .projectMobile>*{display:flex;padding-block:13px}
+ .sitebar .projectMobile>a{display:none}
+ .accessBody{grid-template-columns:40% 60%}
+ .accessBody aside{padding:28px}
+ .projectHome article{flex-wrap:wrap;gap:14px}
+ .projectHome .buttons{width:100%;padding-left:39px}
+}
+@media(max-width:760px){
+ .accessBody{display:block;max-width:494px}
+ .accessBody aside,.sitebar .brand span{display:none}
+ .accessPage{padding:30px 4%;background:linear-gradient(#071e3bc9,#0b2c4d99),url('/company/refinery.webp') 75% center/cover}
+ .accessForm{padding:30px 24px}
+ .accessForm h1{font-size:1.72rem}
+ .startTools{grid-template-columns:1fr;gap:12px;margin-bottom:18px}
+ .startTools a{padding:18px}
+ .projectHome .buttons{padding:0;gap:8px}
+ .projectHome article>svg{display:none}
+ .projectHome .buttons .outline{flex:1;padding:11px 6px;font-size:.82rem}
+}
+@media(max-width:540px){
+ .sitebar .actions .primary{display:none}
+ .sitebar .projectMobile>a{display:flex}
+ .sitebar .actions{gap:16px}
+ .sitebar .accountLink{font-size:.88rem}
+ .projectHome label{width:100%}
+}
+@media(max-width:360px){.sitebar .actions{gap:10px}.accessForm{padding:26px 16px}.sitebar .accountLink svg{display:none}}
+

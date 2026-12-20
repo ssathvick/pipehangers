@@ -1,0 +1,54 @@
+.cbBuilder .atGuide{display:grid;gap:14px}
+.atLesson header h1{overflow-wrap:anywhere}
+.atLesson header>.atActions{margin-top:0}
+.cbBuilder label,.cbPicker summary{font-weight:650;color:#395973;font-size:13px}
+.cbBuilder label:not(.cbSame){display:grid;gap:5px;min-width:0;margin-top:11px}
+.cbBuilder :is(input:not([type=checkbox]),select),.cbStage select{border-radius:7px;border:1px solid #b7cad7;background:white;padding:9px 10px;font-size:15px;color:#123654;min-width:0;width:100%;font-weight:450}
+.cbStage select{font-size:13px;width:auto;max-width:50%;padding:5px 9px}
+.cbSteps{display:flex;align-items:center;gap:10px}
+.cbStage .atPick{flex-wrap:wrap}
+.cbFields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.cbSame{display:flex;align-items:center;gap:7px;line-height:1.4;margin-top:12px}
+.cbSame input{width:16px;height:16px;accent-color:var(--teal)}
+.cbPicker details{margin-top:11px}
+.cbPicker summary{cursor:pointer}
+.cbBasis,.cbNote,.cbHold,.cbList p{font-size:14px;line-height:1.5;color:#46627b}
+.cbBasis{background:#e5f6f2;color:#075c51;padding:12px 15px;margin-top:13px;border-radius:9px;border-left:4px solid #0e8679;overflow-wrap:anywhere}
+.cbBasis :is(strong,b){display:block}
+.cbBasis b{font-size:18px;margin:3px 0}
+.cbBasis details{margin-top:5px}
+.cbBasis.cbSim{background:#fff5df;color:#834810;border-color:#cd8338}
+.cbBasis.cbInvalid,.cbHold{background:#fdf2ef;color:#993b18;border-color:#db693d}
+.cbHold{padding:22px}
+.cbResults{display:grid;gap:3px;margin-top:6px}
+.cbResults button,.cbList li button{border:none;color:#174a68;background:none;padding:6px;font-size:13px;font-weight:650;text-align:left;min-width:0}
+.cbResults button{background:#f1f6fb;border-radius:6px}
+.cbResults button:hover,.cbList li button:hover{background:#d8efeb}
+.cbNote{margin:0;padding:12px 17px;background:#f0f6fa;font-size:13px}
+.cbMount{display:grid;gap:4px;overflow-wrap:anywhere;text-align:left}
+.cbMount strong{color:#103654;font-size:14px}
+.cbMount nav{display:flex;flex-wrap:wrap;gap:3px 14px;font-size:12px;margin:3px 0}
+.cbMount a{color:#006965;text-decoration:underline;text-underline-offset:3px;font-weight:650}
+.cbMount small{font-size:12px;color:#6d4a11}
+.cbList{padding:17px}
+.cbList ol{list-style:none;padding:0;max-height:405px;overflow:auto;margin:13px 0}
+.cbList li{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:3px;border-top:1px solid #d9e4ec;padding:7px 2px}
+.cbList li[data-current=true]{background:#eff9f7}
+.cbList li>div{display:flex;align-items:center;gap:3px}
+.cbList li>div button{display:flex;height:33px;min-width:32px;align-items:center;justify-content:center;border:1px solid #cfdee7;border-radius:6px;background:white}
+.cbList li>div svg{width:16px;height:16px}
+.cbList button:disabled{opacity:.4}
+.cbRow{flex:1 1 210px;overflow-wrap:anywhere}
+.cbRow strong,.cbRow small{display:block}
+.cbRow small{margin-top:4px;line-height:1.45;font-weight:450;font-size:12px}
+.cbBuilder .atCoach .atActions{margin-top:13px}
+@media(min-width:1180px){.cbSize{grid-template-columns:repeat(4,minmax(0,1fr));align-items:end}}
+@media(max-width:680px){
+ .cbBuilder :is(input:not([type=checkbox]),select){font-size:16px}
+ .cbStage .atBetween{gap:4px}
+ .cbStage .atBetween select{max-width:48%;font-size:12px}
+ .cbList{padding:12px}
+ .cbList li>div button{min-width:38px;min-height:38px}
+ .cbList li>div{gap:6px}
+ .cbBuilder .cbStage .viewer.assembly:not(:fullscreen){height:240px}
+}

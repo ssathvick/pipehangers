@@ -1,0 +1,959 @@
+{
+  "VS": {
+    "file": "PHS-VS.blend",
+    "kind": "Original component",
+    "sources": [
+      "V1_1_24.blend",
+      "phs_clamps_horizontal.blend"
+    ],
+    "parts": 32,
+    "triangles": 29174,
+    "added": 0
+  },
+  "H1": {
+    "file": "PHS-H1.blend",
+    "kind": "Original component",
+    "sources": [
+      "constant_effort_suspended.blend",
+      "phs_clamps_horizontal.blend"
+    ],
+    "parts": 62,
+    "triangles": 90040,
+    "added": 0
+  },
+  "VSF": {
+    "file": "PHS-VSF.blend",
+    "kind": "Original component",
+    "sources": [
+      "VES_typeF.blend"
+    ],
+    "parts": 27,
+    "triangles": 39546,
+    "added": 0
+  },
+  "VSH": {
+    "file": "PHS-VSH.blend",
+    "kind": "New assembly",
+    "sources": [],
+    "parts": 55,
+    "triangles": 20092,
+    "added": 32
+  },
+  "V1": {
+    "file": "PHS-V1.blend",
+    "kind": "New assembly",
+    "sources": [
+      "phs_clamps_horizontal.blend"
+    ],
+    "parts": 53,
+    "triangles": 21094,
+    "added": 16
+  },
+  "HFMT": {
+    "file": "PHS-HFMT.blend",
+    "kind": "Original component",
+    "sources": [
+      "CEF_Hfmt.blend"
+    ],
+    "parts": 47,
+    "triangles": 24483,
+    "added": 0
+  },
+  "VU1": {
+    "file": "PHS-VU1.blend",
+    "kind": "New assembly",
+    "sources": [
+      "phs_clamps_horizontal.blend"
+    ],
+    "parts": 75,
+    "triangles": 23592,
+    "added": 18
+  },
+  "VSG": {
+    "file": "PHS-VSG.blend",
+    "kind": "Original component",
+    "sources": [
+      "variable_VS1_19b-typeG.blend"
+    ],
+    "parts": 74,
+    "triangles": 96476,
+    "added": 0
+  },
+  "VU2": {
+    "file": "PHS-VU2.blend",
+    "kind": "New assembly",
+    "sources": [
+      "phs_clamps_horizontal.blend"
+    ],
+    "parts": 77,
+    "triangles": 24300,
+    "added": 18
+  },
+  "VUB": {
+    "file": "PHS-VUB.blend",
+    "kind": "New assembly",
+    "sources": [],
+    "parts": 81,
+    "triangles": 14420,
+    "added": 16
+  },
+  "RS": {
+    "file": "PHS-RS.blend",
+    "kind": "Original component",
+    "sources": [
+      "rigid_strut.blend",
+      "phs_clamps_horizontal.blend"
+    ],
+    "parts": 37,
+    "triangles": 30613,
+    "added": 0
+  },
+  "HS": {
+    "file": "PHS-HS.blend",
+    "kind": "Original component",
+    "sources": [
+      "HS.glb",
+      "phs_clamps_horizontal.blend"
+    ],
+    "parts": 77,
+    "triangles": 38180,
+    "added": 0
+  },
+  "SWB": {
+    "file": "PHS-SWB.blend",
+    "kind": "New assembly",
+    "sources": [
+      "phs_clamps_horizontal.blend"
+    ],
+    "parts": 37,
+    "triangles": 30710,
+    "added": 3
+  },
+  "RSA": {
+    "file": "PHS-RSA.blend",
+    "kind": "New assembly",
+    "sources": [
+      "phs_clamps_horizontal.blend"
+    ],
+    "parts": 33,
+    "triangles": 25342,
+    "added": 4
+  },
+  "RWC": {
+    "file": "PHS-RWC.blend",
+    "kind": "New assembly",
+    "sources": [
+      "phs_clamps_horizontal.blend"
+    ],
+    "parts": 27,
+    "triangles": 11834,
+    "added": 4
+  },
+  "RY3": {
+    "file": "PHS-RY3.blend",
+    "kind": "New assembly",
+    "sources": [
+      "phs_clamps_horizontal.blend"
+    ],
+    "parts": 15,
+    "triangles": 4178,
+    "added": 4
+  },
+  "RY4": {
+    "file": "PHS-RY4.blend",
+    "kind": "New assembly",
+    "sources": [
+      "phs_clamps_horizontal.blend"
+    ],
+    "parts": 17,
+    "triangles": 4202,
+    "added": 4
+  },
+  "RP5": {
+    "file": "PHS-RP5.blend",
+    "kind": "New assembly",
+    "sources": [
+      "phs_clamps_horizontal.blend"
+    ],
+    "parts": 18,
+    "triangles": 11658,
+    "added": 6
+  },
+  "STRUT-RISER": {
+    "file": "PHS-STRUT-RISER.blend",
+    "kind": "New assembly",
+    "sources": [
+      "rigid_strut.blend",
+      "ua1_lug.blend",
+      "ua5_ceiling_plate.blend",
+      "phs_clamps_horizontal.blend"
+    ],
+    "parts": 43,
+    "triangles": 31789,
+    "added": 4
+  },
+  "STRUT-SS": {
+    "file": "PHS-STRUT-SS.blend",
+    "kind": "New assembly",
+    "sources": [
+      "rigid_strut.blend",
+      "ua1_lug.blend",
+      "ua5_ceiling_plate.blend",
+      "phs_clamps_horizontal.blend"
+    ],
+    "parts": 41,
+    "triangles": 31765,
+    "added": 4
+  },
+  "STRUT-INCLINED": {
+    "file": "PHS-STRUT-INCLINED.blend",
+    "kind": "New assembly",
+    "sources": [
+      "rigid_strut.blend",
+      "ua1_lug.blend",
+      "ua5_ceiling_plate.blend",
+      "phs_clamps_horizontal.blend"
+    ],
+    "parts": 41,
+    "triangles": 31765,
+    "added": 4
+  },
+  "STRUT-DOUBLE": {
+    "file": "PHS-STRUT-DOUBLE.blend",
+    "kind": "New assembly",
+    "sources": [
+      "rigid_strut.blend",
+      "ua1_lug.blend",
+      "ua5_ceiling_plate.blend",
+      "phs_clamps_horizontal.blend"
+    ],
+    "parts": 53,
+    "triangles": 39321,
+    "added": 6
+  },
+  "COUNTERWEIGHT": {
+    "file": "Demo-COUNTERWEIGHT.blend",
+    "kind": "New assembly",
+    "sources": [
+      "RA4_5_6_lock_full_washer.blend"
+    ],
+    "parts": 62,
+    "triangles": 19402,
+    "added": 62
+  },
+  "PA2": {
+    "file": "PHS-PA2.blend",
+    "kind": "New assembly",
+    "sources": [
+      "phs_clamps_horizontal.blend"
+    ],
+    "parts": 10,
+    "triangles": 8660,
+    "added": 4
+  },
+  "PA3": {
+    "file": "PHS-PA3.blend",
+    "kind": "New assembly",
+    "sources": [
+      "phs_clamps_horizontal.blend"
+    ],
+    "parts": 14,
+    "triangles": 12186,
+    "added": 6
+  },
+  "PA4": {
+    "file": "PHS-PA4.blend",
+    "kind": "New assembly",
+    "sources": [
+      "phs_clamps_horizontal.blend"
+    ],
+    "parts": 26,
+    "triangles": 15232,
+    "added": 8
+  },
+  "PA6": {
+    "file": "PHS-PA6.blend",
+    "kind": "New assembly",
+    "sources": [
+      "phs_clamps_horizontal.blend"
+    ],
+    "parts": 34,
+    "triangles": 22284,
+    "added": 12
+  },
+  "PA7": {
+    "file": "PHS-PA7.blend",
+    "kind": "New assembly",
+    "sources": [],
+    "parts": 32,
+    "triangles": 4832,
+    "added": 8
+  },
+  "PA8": {
+    "file": "PHS-PA8.blend",
+    "kind": "New assembly",
+    "sources": [],
+    "parts": 10,
+    "triangles": 6956,
+    "added": 5
+  },
+  "PA10": {
+    "file": "PHS-PA10.blend",
+    "kind": "New assembly",
+    "sources": [
+      "phs_clamps_horizontal.blend"
+    ],
+    "parts": 13,
+    "triangles": 7438,
+    "added": 3
+  },
+  "PA20": {
+    "file": "PHS-PA20.blend",
+    "kind": "New assembly",
+    "sources": [
+      "phs_clamps_horizontal.blend"
+    ],
+    "parts": 22,
+    "triangles": 7620,
+    "added": 10
+  },
+  "PA22": {
+    "file": "Demo-PA22.blend",
+    "kind": "New assembly",
+    "sources": [
+      "RA4_5_6_lock_full_washer.blend"
+    ],
+    "parts": 16,
+    "triangles": 10612,
+    "added": 16
+  },
+  "PA11": {
+    "file": "PHS-PA11.blend",
+    "kind": "New assembly",
+    "sources": [],
+    "parts": 10,
+    "triangles": 1008,
+    "added": 6
+  },
+  "PA13": {
+    "file": "PHS-PA13.blend",
+    "kind": "New assembly",
+    "sources": [],
+    "parts": 14,
+    "triangles": 1248,
+    "added": 8
+  },
+  "PA15": {
+    "file": "PHS-PA15.blend",
+    "kind": "New assembly",
+    "sources": [],
+    "parts": 16,
+    "triangles": 1272,
+    "added": 8
+  },
+  "PA17": {
+    "file": "PHS-PA17.blend",
+    "kind": "New assembly",
+    "sources": [],
+    "parts": 13,
+    "triangles": 2052,
+    "added": 8
+  },
+  "PA18": {
+    "file": "PHS-PA18.blend",
+    "kind": "New assembly",
+    "sources": [],
+    "parts": 19,
+    "triangles": 2316,
+    "added": 10
+  },
+  "PA16-STRAP": {
+    "file": "PHS-PA16-STRAP.blend",
+    "kind": "New assembly",
+    "sources": [],
+    "parts": 14,
+    "triangles": 1248,
+    "added": 8
+  },
+  "PAL": {
+    "file": "Demo-PAL.blend",
+    "kind": "New assembly",
+    "sources": [],
+    "parts": 61,
+    "triangles": 7692,
+    "added": 61
+  },
+  "LUG": {
+    "file": "PHS-LUG.blend",
+    "kind": "New assembly",
+    "sources": [],
+    "parts": 6,
+    "triangles": 1804,
+    "added": 5
+  },
+  "CGS-A": {
+    "file": "PHS-CGS-A.blend",
+    "kind": "New assembly",
+    "sources": [
+      "phs_clamps_horizontal.blend"
+    ],
+    "parts": 49,
+    "triangles": 17252,
+    "added": 24
+  },
+  "CGS-B": {
+    "file": "PHS-CGS-B.blend",
+    "kind": "New assembly",
+    "sources": [
+      "phs_clamps_horizontal.blend"
+    ],
+    "parts": 65,
+    "triangles": 18836,
+    "added": 36
+  },
+  "CGS-C": {
+    "file": "PHS-CGS-C.blend",
+    "kind": "New assembly",
+    "sources": [
+      "phs_clamps_horizontal.blend"
+    ],
+    "parts": 53,
+    "triangles": 17300,
+    "added": 24
+  },
+  "CGS-D": {
+    "file": "PHS-CGS-D.blend",
+    "kind": "New assembly",
+    "sources": [
+      "phs_clamps_horizontal.blend"
+    ],
+    "parts": 67,
+    "triangles": 18860,
+    "added": 36
+  },
+  "TR": {
+    "file": "Demo-TR.blend",
+    "kind": "New assembly",
+    "sources": [],
+    "parts": 59,
+    "triangles": 6864,
+    "added": 59
+  },
+  "PS": {
+    "file": "PHS-PS.blend",
+    "kind": "Adapted base",
+    "sources": [
+      "pipe_base_holder.blend",
+      "phs_clamps_horizontal.blend"
+    ],
+    "parts": 15,
+    "triangles": 13230,
+    "added": 0
+  },
+  "PCL": {
+    "file": "PHS-PCL.blend",
+    "kind": "New assembly",
+    "sources": [
+      "phs_clamps_horizontal.blend"
+    ],
+    "parts": 27,
+    "triangles": 14428,
+    "added": 4
+  },
+  "PA21": {
+    "file": "PHS-PA21.blend",
+    "kind": "New assembly",
+    "sources": [],
+    "parts": 27,
+    "triangles": 4318,
+    "added": 18
+  },
+  "PBL": {
+    "file": "PHS-PBL.blend",
+    "kind": "Original component",
+    "sources": [
+      "pipe_base_holder.blend"
+    ],
+    "parts": 18,
+    "triangles": 1162,
+    "added": 16
+  },
+  "PTB": {
+    "file": "Demo-PTB.blend",
+    "kind": "New assembly",
+    "sources": [],
+    "parts": 24,
+    "triangles": 3752,
+    "added": 24
+  },
+  "PS4": {
+    "file": "Demo-PS4.blend",
+    "kind": "New assembly",
+    "sources": [],
+    "parts": 64,
+    "triangles": 6656,
+    "added": 64
+  },
+  "UA1": {
+    "file": "PHS-UA1.blend",
+    "kind": "Original component",
+    "sources": [
+      "ua1_lug.blend",
+      "phs_clamps_horizontal.blend"
+    ],
+    "parts": 18,
+    "triangles": 13384,
+    "added": 0
+  },
+  "UA2": {
+    "file": "PHS-UA2.blend",
+    "kind": "Original component",
+    "sources": [
+      "UA2_beam_welding.blend",
+      "phs_clamps_horizontal.blend"
+    ],
+    "parts": 16,
+    "triangles": 13740,
+    "added": 0
+  },
+  "UA3": {
+    "file": "PHS-UA3.blend",
+    "kind": "Original component",
+    "sources": [
+      "ua3_beam_welding_attachment.blend",
+      "phs_clamps_horizontal.blend"
+    ],
+    "parts": 16,
+    "triangles": 13740,
+    "added": 0
+  },
+  "UA4": {
+    "file": "PHS-UA4.blend",
+    "kind": "Original component",
+    "sources": [
+      "ua4_inverted_beam_attachment.blend",
+      "phs_clamps_horizontal.blend"
+    ],
+    "parts": 16,
+    "triangles": 13874,
+    "added": 0
+  },
+  "UA5": {
+    "file": "PHS-UA5.blend",
+    "kind": "Original component",
+    "sources": [
+      "ua5_ceiling_plate.blend",
+      "phs_clamps_horizontal.blend"
+    ],
+    "parts": 24,
+    "triangles": 25908,
+    "added": 0
+  },
+  "UA6": {
+    "file": "PHS-UA6.blend",
+    "kind": "New assembly",
+    "sources": [
+      "phs_clamps_horizontal.blend"
+    ],
+    "parts": 32,
+    "triangles": 18584,
+    "added": 8
+  },
+  "TB6": {
+    "file": "PHS-TB6.blend",
+    "kind": "New assembly",
+    "sources": [],
+    "parts": 44,
+    "triangles": 12688,
+    "added": 19
+  },
+  "TB7": {
+    "file": "PHS-TB7.blend",
+    "kind": "New assembly",
+    "sources": [],
+    "parts": 36,
+    "triangles": 12064,
+    "added": 20
+  },
+  "TB8": {
+    "file": "Demo-TB8.blend",
+    "kind": "New assembly",
+    "sources": [
+      "RA4_5_6_lock_full_washer.blend"
+    ],
+    "parts": 40,
+    "triangles": 19856,
+    "added": 40
+  },
+  "ANCHOR": {
+    "file": "Demo-ANCHOR.blend",
+    "kind": "New assembly",
+    "sources": [
+      "RA4_5_6_lock_full_washer.blend"
+    ],
+    "parts": 21,
+    "triangles": 16602,
+    "added": 21
+  },
+  "HST": {
+    "file": "Demo-HST.blend",
+    "kind": "New assembly",
+    "sources": [
+      "RA4_5_6_lock_full_washer.blend"
+    ],
+    "parts": 24,
+    "triangles": 14824,
+    "added": 24
+  },
+  "HVA": {
+    "file": "Demo-HVA.blend",
+    "kind": "New assembly",
+    "sources": [
+      "RA4_5_6_lock_full_washer.blend"
+    ],
+    "parts": 18,
+    "triangles": 18380,
+    "added": 18
+  },
+  "HUC": {
+    "file": "Demo-HUC.blend",
+    "kind": "New assembly",
+    "sources": [
+      "RA4_5_6_lock_full_washer.blend"
+    ],
+    "parts": 30,
+    "triangles": 13712,
+    "added": 30
+  },
+  "HSL-TZ": {
+    "file": "Demo-HSL-TZ.blend",
+    "kind": "New assembly",
+    "sources": [
+      "RA4_5_6_lock_full_washer.blend"
+    ],
+    "parts": 32,
+    "triangles": 14288,
+    "added": 32
+  },
+  "RA1": {
+    "file": "PHS-RA1.blend",
+    "kind": "Original component",
+    "sources": [
+      "RA1_eyerod.blend",
+      "phs_clamps_horizontal.blend"
+    ],
+    "parts": 15,
+    "triangles": 17662,
+    "added": 0
+  },
+  "RA2": {
+    "file": "PHS-RA2.blend",
+    "kind": "Original component",
+    "sources": [
+      "RA2_hanger_rod.blend",
+      "phs_clamps_horizontal.blend"
+    ],
+    "parts": 17,
+    "triangles": 27298,
+    "added": 0
+  },
+  "RA4": {
+    "file": "PHS-RA4.blend",
+    "kind": "Original component",
+    "sources": [
+      "RA4_5_6_lock_full_washer.blend",
+      "phs_clamps_horizontal.blend"
+    ],
+    "parts": 16,
+    "triangles": 13552,
+    "added": 0
+  },
+  "RA7": {
+    "file": "PHS-RA7.blend",
+    "kind": "Original component",
+    "sources": [
+      "RA7_rod_coupling.blend",
+      "phs_clamps_horizontal.blend"
+    ],
+    "parts": 17,
+    "triangles": 27296,
+    "added": 0
+  },
+  "RA8": {
+    "file": "PHS-RA8.blend",
+    "kind": "Original component",
+    "sources": [
+      "RA8_turnbuckle.blend",
+      "phs_clamps_horizontal.blend"
+    ],
+    "parts": 17,
+    "triangles": 25178,
+    "added": 0
+  },
+  "RA9": {
+    "file": "PHS-RA9.blend",
+    "kind": "Original component",
+    "sources": [
+      "RA9_10_spherical_washer.blend",
+      "phs_clamps_horizontal.blend"
+    ],
+    "parts": 17,
+    "triangles": 14000,
+    "added": 0
+  },
+  "RA11": {
+    "file": "PHS-RA11.blend",
+    "kind": "New assembly",
+    "sources": [
+      "phs_clamps_horizontal.blend"
+    ],
+    "parts": 21,
+    "triangles": 15158,
+    "added": 2
+  },
+  "RA13": {
+    "file": "PHS-RA13.blend",
+    "kind": "Original component",
+    "sources": [
+      "RA13_clevis.blend",
+      "phs_clamps_horizontal.blend"
+    ],
+    "parts": 19,
+    "triangles": 18782,
+    "added": 0
+  },
+  "RA14": {
+    "file": "PHS-RA14.blend",
+    "kind": "New assembly",
+    "sources": [
+      "phs_clamps_horizontal.blend"
+    ],
+    "parts": 23,
+    "triangles": 11766,
+    "added": 4
+  },
+  "RA15": {
+    "file": "PHS-RA15.blend",
+    "kind": "New assembly",
+    "sources": [
+      "phs_clamps_horizontal.blend"
+    ],
+    "parts": 32,
+    "triangles": 16272,
+    "added": 2
+  },
+  "RA16": {
+    "file": "PHS-RA16.blend",
+    "kind": "New assembly",
+    "sources": [
+      "phs_clamps_horizontal.blend"
+    ],
+    "parts": 25,
+    "triangles": 18628,
+    "added": 3
+  },
+  "RA17": {
+    "file": "PHS-RA17.blend",
+    "kind": "New assembly",
+    "sources": [
+      "phs_clamps_horizontal.blend"
+    ],
+    "parts": 26,
+    "triangles": 16821,
+    "added": 3
+  },
+  "RA19": {
+    "file": "PHS-RA19.blend",
+    "kind": "New assembly",
+    "sources": [
+      "phs_clamps_horizontal.blend"
+    ],
+    "parts": 25,
+    "triangles": 15416,
+    "added": 2
+  },
+  "RA18A": {
+    "file": "PHS-RA18A.blend",
+    "kind": "New assembly",
+    "sources": [
+      "phs_clamps_horizontal.blend"
+    ],
+    "parts": 27,
+    "triangles": 16841,
+    "added": 3
+  },
+  "RA17A": {
+    "file": "PHS-RA17A.blend",
+    "kind": "New assembly",
+    "sources": [
+      "phs_clamps_horizontal.blend"
+    ],
+    "parts": 26,
+    "triangles": 16714,
+    "added": 3
+  },
+  "RA8-PROFILE": {
+    "file": "PHS-RA8-PROFILE.blend",
+    "kind": "Original component",
+    "sources": [
+      "RA8D_profiled_turnbuckle.blend",
+      "phs_clamps_horizontal.blend"
+    ],
+    "parts": 17,
+    "triangles": 27292,
+    "added": 0
+  },
+  "RA8-PIPE": {
+    "file": "PHS-RA8-PIPE.blend",
+    "kind": "Original component",
+    "sources": [
+      "RA8B_pipe_turnbuckle.blend",
+      "phs_clamps_horizontal.blend"
+    ],
+    "parts": 17,
+    "triangles": 27298,
+    "added": 0
+  },
+  "PR1": {
+    "file": "PHS-PR1.blend",
+    "kind": "New assembly",
+    "sources": [],
+    "parts": 12,
+    "triangles": 15988,
+    "added": 9
+  },
+  "PR2": {
+    "file": "PHS-PR2.blend",
+    "kind": "New assembly",
+    "sources": [
+      "phs_clamps_horizontal.blend"
+    ],
+    "parts": 53,
+    "triangles": 31128,
+    "added": 37
+  },
+  "PR3": {
+    "file": "PHS-PR3.blend",
+    "kind": "New assembly",
+    "sources": [],
+    "parts": 37,
+    "triangles": 17152,
+    "added": 31
+  },
+  "PR4": {
+    "file": "PHS-PR4.blend",
+    "kind": "New assembly",
+    "sources": [],
+    "parts": 12,
+    "triangles": 15988,
+    "added": 9
+  },
+  "PR5": {
+    "file": "PHS-PR5.blend",
+    "kind": "New assembly",
+    "sources": [
+      "phs_clamps_horizontal.blend"
+    ],
+    "parts": 55,
+    "triangles": 31152,
+    "added": 37
+  },
+  "PR6": {
+    "file": "PHS-PR6.blend",
+    "kind": "New assembly",
+    "sources": [],
+    "parts": 43,
+    "triangles": 17224,
+    "added": 31
+  },
+  "SL07": {
+    "file": "PHS-SL07.blend",
+    "kind": "Original component",
+    "sources": [
+      "SL07.glb"
+    ],
+    "parts": 8,
+    "triangles": 1040,
+    "added": 0
+  },
+  "SL07DS": {
+    "file": "PHS-SL07DS.blend",
+    "kind": "New assembly",
+    "sources": [],
+    "parts": 32,
+    "triangles": 2672,
+    "added": 20
+  },
+  "SLIDE-BRONZE": {
+    "file": "Demo-SLIDE-BRONZE.blend",
+    "kind": "New assembly",
+    "sources": [],
+    "parts": 32,
+    "triangles": 2816,
+    "added": 32
+  },
+  "SLIDE-GRAPHITE": {
+    "file": "Demo-SLIDE-GRAPHITE.blend",
+    "kind": "New assembly",
+    "sources": [],
+    "parts": 31,
+    "triangles": 2828,
+    "added": 31
+  },
+  "PCS": {
+    "file": "PHS-PCS.blend",
+    "kind": "New assembly",
+    "sources": [],
+    "parts": 26,
+    "triangles": 3128,
+    "added": 20
+  },
+  "PCS-A": {
+    "file": "PHS-PCS-A.blend",
+    "kind": "New assembly",
+    "sources": [],
+    "parts": 26,
+    "triangles": 3128,
+    "added": 20
+  },
+  "PCS-B": {
+    "file": "PHS-PCS-B.blend",
+    "kind": "New assembly",
+    "sources": [],
+    "parts": 26,
+    "triangles": 3128,
+    "added": 20
+  },
+  "PCS-C": {
+    "file": "PHS-PCS-C.blend",
+    "kind": "New assembly",
+    "sources": [],
+    "parts": 26,
+    "triangles": 3128,
+    "added": 20
+  },
+  "PCS-D": {
+    "file": "PHS-PCS-D.blend",
+    "kind": "New assembly",
+    "sources": [],
+    "parts": 26,
+    "triangles": 3128,
+    "added": 20
+  },
+  "PCS-E": {
+    "file": "PHS-PCS-E.blend",
+    "kind": "New assembly",
+    "sources": [],
+    "parts": 26,
+    "triangles": 3128,
+    "added": 20
+  },
+  "PCS-F": {
+    "file": "PHS-PCS-F.blend",
+    "kind": "New assembly",
+    "sources": [],
+    "parts": 26,
+    "triangles": 3128,
+    "added": 20
+  }
+}

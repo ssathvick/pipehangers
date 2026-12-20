@@ -1,0 +1,728 @@
+{
+ "shared": [
+  [
+   "decision",
+   16,
+   "Decision",
+   "Select",
+   [
+    "Confirm",
+    "Revise",
+    "Exclude",
+    "Hold"
+   ]
+  ],
+  [
+   "why",
+   17,
+   "Basis or action",
+   "Text",
+   "text"
+  ],
+  [
+   "source",
+   18,
+   "Drawing or decision record",
+   "Ref.",
+   "text"
+  ],
+  [
+   "rev",
+   19,
+   "Revision",
+   "Ref.",
+   "text"
+  ],
+  [
+   "author",
+   20,
+   "Prepared by",
+   "Name",
+   "text"
+  ],
+  [
+   "checker",
+   21,
+   "Checked by",
+   "Name",
+   "text"
+  ],
+  [
+   "date",
+   22,
+   "Review date",
+   "Date",
+   "date"
+  ],
+  [
+   "route",
+   27,
+   "Supply route",
+   "Select",
+   [
+    "Listed",
+    "Special drawing",
+    "Alternative"
+   ]
+  ],
+  [
+   "code",
+   28,
+   "Orderable assembly",
+   "Code",
+   "text"
+  ],
+  [
+   "material",
+   29,
+   "Main material grade",
+   "Grade",
+   "text"
+  ],
+  [
+   "envelope",
+   30,
+   "Service confirmation",
+   "Ref.",
+   "text"
+  ],
+  [
+   "limit",
+   31,
+   "Allowable load",
+   "kN",
+   "pos"
+  ],
+  [
+   "low",
+   32,
+   "Minimum temperature",
+   "°C",
+   "temp"
+  ],
+  [
+   "high",
+   33,
+   "Maximum temperature",
+   "°C",
+   "temp"
+  ],
+  [
+   "limits",
+   34,
+   "Other loads and travel",
+   "Ref.",
+   "text"
+  ],
+  [
+   "proof",
+   35,
+   "Rating evidence",
+   "Ref.",
+   "text"
+  ],
+  [
+   "bom",
+   36,
+   "Bill of materials",
+   "Ref.",
+   "text"
+  ],
+  [
+   "bearing",
+   41,
+   "Actual bearing surface",
+   "Select",
+   [
+    "Bare pipe",
+    "Jacket",
+    "Structural insert",
+    "Lugs",
+    "Shoe",
+    "Other"
+   ]
+  ],
+  [
+   "seat",
+   42,
+   "Installed reference OD",
+   "mm",
+   "pos"
+  ],
+  [
+   "width",
+   43,
+   "Installed axial span",
+   "mm",
+   "pos"
+  ],
+  [
+   "access",
+   44,
+   "Access clearance",
+   "mm",
+   "nonneg"
+  ],
+  [
+   "bore",
+   45,
+   "Finished opening",
+   "mm",
+   "pos"
+  ],
+  [
+   "minGap",
+   46,
+   "Minimum installed gap",
+   "mm",
+   "signed"
+  ],
+  [
+   "maxGap",
+   47,
+   "Maximum installed gap",
+   "mm",
+   "signed"
+  ],
+  [
+   "tol",
+   48,
+   "Fit and tolerances",
+   "Text",
+   "text"
+  ],
+  [
+   "planes",
+   49,
+   "Contact geometry",
+   "Ref.",
+   "text"
+  ],
+  [
+   "datum",
+   50,
+   "3D location and orientation",
+   "Ref.",
+   "text"
+  ],
+  [
+   "jacket",
+   51,
+   "Insulation treatment",
+   "Select",
+   [
+    "No insulation",
+    "Cut back",
+    "Continuous",
+    "Load insert",
+    "Local shoe",
+    "Other"
+   ]
+  ],
+  [
+   "detail",
+   52,
+   "Insulation detail",
+   "Ref.",
+   "text"
+  ],
+  [
+   "layer",
+   53,
+   "Actual packing",
+   "Select",
+   [
+    "None",
+    "Liner",
+    "Pad",
+    "Load insert",
+    "Other"
+   ]
+  ],
+  [
+   "part",
+   58,
+   "Packing identification",
+   "Code",
+   "text"
+  ],
+  [
+   "packGrade",
+   59,
+   "Packing material",
+   "Grade",
+   "text"
+  ],
+  [
+   "packStrength",
+   60,
+   "Bearing and compression",
+   "Ref.",
+   "text"
+  ],
+  [
+   "free",
+   61,
+   "Free thickness",
+   "mm",
+   "pos"
+  ],
+  [
+   "fitted",
+   62,
+   "Installed thickness",
+   "mm",
+   "pos"
+  ],
+  [
+   "length",
+   63,
+   "Bearing length",
+   "mm",
+   "pos"
+  ],
+  [
+   "pieces",
+   64,
+   "Pieces per assembly",
+   "Qty",
+   "qty"
+  ],
+  [
+   "shape",
+   65,
+   "Profile and retention",
+   "Ref.",
+   "text"
+  ]
+ ],
+ "family": {
+  "PA7": [
+   [
+    "special",
+    70,
+    "Special design reference",
+    "Ref.",
+    "text"
+   ],
+   [
+    "group",
+    71,
+    "Riser selection",
+    "Code",
+    "text"
+   ],
+   [
+    "eye",
+    72,
+    "Hole diameter A",
+    "mm",
+    "pos"
+   ],
+   [
+    "plate",
+    73,
+    "Plate thickness B",
+    "mm",
+    "pos"
+   ],
+   [
+    "axisC",
+    74,
+    "Signed dimension C",
+    "mm",
+    "signed"
+   ],
+   [
+    "dimD",
+    75,
+    "Dimension D",
+    "mm",
+    "pos"
+   ],
+   [
+    "depth",
+    76,
+    "Installed depth E",
+    "mm",
+    "pos"
+   ],
+   [
+    "spacing",
+    77,
+    "Rod centres F",
+    "mm",
+    "pos"
+   ],
+   [
+    "lug",
+    78,
+    "Vertical load transfer",
+    "Ref.",
+    "text"
+   ],
+   [
+    "weld",
+    79,
+    "Lugs and welds",
+    "Ref.",
+    "text"
+   ],
+   [
+    "travel",
+    80,
+    "Riser movement",
+    "Ref.",
+    "text"
+   ]
+  ],
+  "PA8": [
+   [
+    "type",
+    70,
+    "Bolt function",
+    "Select",
+    [
+     "Grip PA8",
+     "Loose PA9",
+     "Other"
+    ]
+   ],
+   [
+    "thread",
+    71,
+    "Thread and rod",
+    "Text",
+    "text"
+   ],
+   [
+    "pitch",
+    72,
+    "Leg centres B",
+    "mm",
+    "pos"
+   ],
+   [
+    "reach",
+    73,
+    "Reach C",
+    "mm",
+    "pos"
+   ],
+   [
+    "threaded",
+    74,
+    "Thread length D",
+    "mm",
+    "pos"
+   ],
+   [
+    "bend",
+    75,
+    "Inside bend radius",
+    "mm",
+    "pos"
+   ],
+   [
+    "back",
+    76,
+    "Backing member",
+    "Ref.",
+    "text"
+   ],
+   [
+    "stack",
+    77,
+    "Grip and nut stack",
+    "Ref.",
+    "text"
+   ],
+   [
+    "forces",
+    78,
+    "Directional ratings",
+    "Ref.",
+    "text"
+   ]
+  ],
+  "PA20": [
+   [
+    "clip",
+    70,
+    "Mating clip",
+    "Code",
+    "text"
+   ],
+   [
+    "clipbore",
+    71,
+    "Clip inside diameter",
+    "mm",
+    "pos"
+   ],
+   [
+    "section",
+    72,
+    "Clip section and joint",
+    "Ref.",
+    "text"
+   ],
+   [
+    "fix",
+    73,
+    "Base attachment",
+    "Ref.",
+    "text"
+   ],
+   [
+    "pitch",
+    74,
+    "Anchor pitch A",
+    "mm",
+    "pos"
+   ],
+   [
+    "base",
+    75,
+    "Base length B",
+    "mm",
+    "pos"
+   ],
+   [
+    "rise",
+    76,
+    "Centre height C",
+    "mm",
+    "pos"
+   ],
+   [
+    "breadth",
+    77,
+    "Base width D",
+    "mm",
+    "pos"
+   ],
+   [
+    "plate",
+    78,
+    "Plate thickness E",
+    "mm",
+    "pos"
+   ],
+   [
+    "hole",
+    79,
+    "Hole diameter F",
+    "mm",
+    "pos"
+   ],
+   [
+    "offset",
+    80,
+    "Offset and web",
+    "Ref.",
+    "text"
+   ]
+  ],
+  "PCL": [
+   [
+    "special",
+    70,
+    "Base selection basis",
+    "Ref.",
+    "text"
+   ],
+   [
+    "clip",
+    71,
+    "Mating clip",
+    "Code",
+    "text"
+   ],
+   [
+    "clipbore",
+    72,
+    "Clip inside diameter",
+    "mm",
+    "pos"
+   ],
+   [
+    "section",
+    73,
+    "Clip section and joint",
+    "Ref.",
+    "text"
+   ],
+   [
+    "fix",
+    74,
+    "Base attachment",
+    "Ref.",
+    "text"
+   ],
+   [
+    "pbl",
+    75,
+    "Base member",
+    "Code",
+    "text"
+   ],
+   [
+    "clips",
+    76,
+    "Number of clips",
+    "Qty",
+    "qty"
+   ],
+   [
+    "centre",
+    77,
+    "Clip spacing",
+    "mm",
+    "pos"
+   ],
+   [
+    "turn",
+    78,
+    "Clip rotation",
+    "degrees",
+    "signed"
+   ],
+   [
+    "rise",
+    79,
+    "Centre height A",
+    "mm",
+    "pos"
+   ],
+   [
+    "base",
+    80,
+    "Actual base length",
+    "mm",
+    "pos"
+   ],
+   [
+    "share",
+    81,
+    "Load distribution",
+    "Ref.",
+    "text"
+   ]
+  ]
+ },
+ "ids": {
+  "PA7": [
+   "G094",
+   "G095",
+   "G096",
+   "G097",
+   "G098"
+  ],
+  "PA8": [
+   "G099",
+   "G100",
+   "G101",
+   "G102"
+  ],
+  "PA20": [
+   "G080",
+   "G081",
+   "G082",
+   "G083"
+  ],
+  "PCL": [
+   "G111",
+   "G112",
+   "G113",
+   "G114"
+  ]
+ },
+ "test": {
+  "G097": [
+   142,
+   18,
+   1.1994505494505319
+  ],
+  "G101": [
+   92,
+   18,
+   4.4611898988353005
+  ],
+  "G098": [
+   192,
+   26,
+   1.7532967032966553
+  ],
+  "G102": [
+   127,
+   26,
+   6.521143823721246
+  ],
+  "G094": [
+   157,
+   20,
+   1.3675824175823976
+  ],
+  "G099": [
+   102,
+   20,
+   5.0865330546042316
+  ],
+  "G095": [
+   82,
+   10,
+   0.6280219780219767
+  ],
+  "G096": [
+   142,
+   18,
+   1.2159340659340359
+  ],
+  "G100": [
+   97,
+   18,
+   4.522498051361666
+  ],
+  "G082": [
+   77,
+   18,
+   3.533289588801381
+  ],
+  "G113": [
+   227,
+   18,
+   3.533289588801381
+  ],
+  "G083": [
+   102,
+   26,
+   5.1647856517935224
+  ],
+  "G114": [
+   312,
+   26,
+   5.1647856517935224
+  ],
+  "G080": [
+   82,
+   20,
+   4.0285651793525545
+  ],
+  "G111": [
+   252,
+   20,
+   4.0285651793525545
+  ],
+  "G081": [
+   77,
+   18,
+   3.5818460192475783
+  ],
+  "G112": [
+   232,
+   18,
+   3.5818460192475783
+  ]
+ }
+}

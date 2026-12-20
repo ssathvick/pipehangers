@@ -1,0 +1,127 @@
+.pluginDemo .pdHeading h1{margin:6px 0}
+.pluginDemo .pdHeading p{margin:4px 0 16px}
+.pluginDemo{padding-top:23px}
+.cvAnchor{scroll-margin-top:124px}
+.cvBox{margin-top:6px;overflow:hidden;border:1px solid #c8dbe5;border-radius:16px;background:white;box-shadow:0 9px 28px #102d4310}
+.cvBox button,.pdTable .pdPass{font-family:inherit;cursor:pointer;border:0}
+.cvBox button:focus-visible,.cvBox input:focus-visible,.pdPass:focus-visible{outline:3px solid #ff9e4d;outline-offset:-3px}
+.cvTabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));padding:0 16px;border-bottom:1px solid #d3e1e9}
+.cvTabs button{font-size:16px;line-height:1.25;font-weight:650;padding:17px 8px 14px;color:#486075;background:white;border-bottom:3px solid transparent}
+.cvTabs button:hover{background:#f4f9fc;color:#03585c}
+.cvTabs button[aria-pressed=true]{color:#075d66;border-bottom-color:#078d91;background:linear-gradient(transparent,#e8f8f6)}
+.cvMain{display:grid;grid-template-columns:minmax(0,1fr) 324px;grid-template-areas:"visual data"}
+.cvInfo{grid-area:data;padding:18px 24px;color:#102b41;min-width:0}
+.cvCount,.cvCount>div,.cvLegend,.cvValues>div,.cvBadges,.cvTransport,.cvPill,.cvViewTools,.cvTips,.cvPhase,.cvBack,.cvSwap,.cvLoading{display:flex;align-items:center}
+.cvCount,.cvValues>div,.cvViewTools{justify-content:space-between}
+.cvCount b,.cvReadback b{font-size:14px;font-weight:650;color:#415f78}
+.cvCount button{width:34px;height:32px;border:1px solid #d3dee5;color:#153f57;background:#fff;display:grid;place-items:center;border-radius:7px}
+.cvCount button:hover{background:#eff6f9}
+.cvCount>div{gap:5px}
+.cvCount .cvTour{width:auto;padding:0 9px;font-size:13px;font-weight:650;color:#00695f;background:#e5f8f4;border-color:#afdfd6}
+.cvCount .cvTour[aria-pressed=true]{background:#065c64;color:white}
+.cvCount button:disabled{opacity:.55;cursor:default}
+.cvPick{display:block;position:relative;margin:11px 0 15px}
+.cvPick select{width:100%;padding:11px 34px 11px 12px;background:#f5f9fb;color:#103853;border:1px solid #bfd2dd;border-radius:8px;font-family:inherit;font-weight:700;font-size:16px;cursor:pointer;appearance:none}
+.cvPick svg{position:absolute;right:10px;top:calc(50% - 9px);pointer-events:none;color:#345c6e}
+.cvInfo h2{line-height:1.22;letter-spacing:-.03em;overflow-wrap:anywhere;font-size:1.34rem}
+.cvBadges{gap:6px;margin:10px 0 15px;flex-wrap:wrap}
+.cvBadges span{color:#1a5763;background:#e2f4f3;font-size:13px;border-radius:5px;font-weight:600;padding:4px 8px}
+.cvValues{margin:0 0 14px}
+.cvValues>div{padding:10px 0;border-block-start:1px solid #e1eaf0;gap:6px;font-size:14px}
+.cvValues dd{margin:0;text-align:right;font-weight:650}
+.cvValues dt,.cvReadback span{color:#466178}
+.cvReadback{display:grid;gap:4px;padding:11px 13px;background:#f0f6f9;border-radius:8px;font-variant-numeric:tabular-nums;font-size:14px}
+.cvLegend{gap:9px 12px;flex-wrap:wrap;margin-top:18px;font-size:13px;color:#33536a}
+.cvLegend span{display:inline-flex;align-items:center;gap:6px}
+.cvLegend span:before{content:"";width:10px;height:10px;border-radius:3px;background:#588bb0}
+.cvLegend span:nth-child(2):before{background:#f98328}
+.cvLegend span:nth-child(3):before{background:#15b99a}
+.cvNote .cvMountTour{display:inline-flex;align-items:center;justify-content:center;gap:5px;background:#dcf4f0;border:1px solid #acd9d3;color:#06565b;padding:9px 13px;border-radius:8px;font-size:14px;font-weight:650;white-space:nowrap}
+.cvNote .cvMountTour:hover{background:#b6ebe2}
+.cvNote .cvMountTour:disabled{opacity:.55;cursor:progress}
+.cvNote{display:flex;align-items:center;gap:15px;font-size:.9rem;color:#425e71;padding:12px 20px;border-top:1px solid #d5e3eb;line-height:1.5}
+.cvStage,.cvLoading{grid-area:visual;background:#0b2033;color:#fff;min-width:0;min-height:clamp(470px,57vh,660px)}
+.cvStage{position:relative;display:flex;flex-direction:column;isolation:isolate}
+.cvStage.cvLarge{position:fixed;inset:0;z-index:1001;min-height:0!important;max-height:100dvh}
+.cvStage.cvWaiting{visibility:hidden;pointer-events:none}
+.cvLoading{z-index:1;justify-content:center;flex-direction:column;text-align:center;padding:24px;gap:12px}
+.cvLoading span{font-size:15px;color:#c2dbe6}
+.cvModel{flex:1;position:relative;overflow:hidden;background:radial-gradient(ellipse at 45% 34%,#284964,#132c44 61%,#081c30)}
+.cvCanvas{display:block;position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:grab}
+.cvCanvas:active{cursor:grabbing}
+.cvViewTools{position:absolute;top:16px;left:17px;right:17px;pointer-events:none}
+.cvPill{gap:2px;pointer-events:auto;background:#092036de;border:1px solid #accfe038;padding:3px;border-radius:9px;color:white}
+.cvStage button{color:#e5f3fb;background:none;border-radius:6px;font-size:14px;display:inline-flex;align-items:center;justify-content:center;padding:7px 10px;min-height:34px;font-weight:600}
+.cvStage button:hover{background:#224a65}
+.cvStage button[aria-pressed=true]{color:#082737;background:#c9f5ec}
+.cvScale{position:absolute;right:17px;top:50%;transform:translateY(-50%);flex-direction:column}
+.cvScale button{padding:7px}
+.cvTips,.cvCode{position:absolute;bottom:12px;pointer-events:none;font-size:13px;color:#e3f3ff;text-shadow:0 1px 5px #0c2136;background:#0a233ab0;border-radius:5px;padding:5px 8px}
+.cvTips{right:14px;gap:6px}
+.cvCode{left:14px;font-weight:600;letter-spacing:.02em}
+.cvCode span{color:#79ead8;margin:0 5px}
+.cvError{position:absolute;top:35%;left:12%;right:12%;line-height:1.6}
+.cvTransport{background:#0c2133;gap:15px;padding:10px 16px;min-height:70px;border-top:1px solid #ffffff20}
+.cvTransport .cvPlay{background:#d0f7ef;color:#073447;border-radius:50%;width:38px;height:38px;padding:0;flex-shrink:0}
+.cvTransport .cvPlay:hover{background:#54e1c0;color:#07293d}
+.cvTransport input[type=range]{appearance:none;cursor:pointer;min-width:30px;width:auto;flex:1;height:5px;border-radius:5px;margin:10px 0;accent-color:#7eedd6;border:none;padding:0}
+.cvTransport input::-webkit-slider-thumb{appearance:none;width:13px;height:13px;border-radius:50%;background:#dafff7}
+.cvPhase,.cvBack{gap:6px;color:#91f1d9;font-weight:600;font-size:14px;min-width:112px}
+.cvTransport .cvSwap{gap:6px;font-size:13px;text-align:left;line-height:1.17;padding:0 11px 0 0;margin-left:auto;border:1px solid #7399af75;overflow:hidden;background:#1d3c52}
+.cvSwap canvas{display:block;width:68px;height:47px;pointer-events:none}
+.cvTransport .cvSwap:hover{background:#2c516a}
+.cvTransport .cvSwap.cvViewing{background:#183952;color:#c9f5ec}
+@media(max-width:485px){
+ .cvViewTools .cvPill button{padding:4px 6px;font-size:12px}
+}
+.pdTable button.pdPass{background:none;line-height:1.4;padding:6px 0;flex-wrap:wrap;font-size:14px;justify-content:flex-start;text-align:left}
+.pdPass span{border:1px solid #aad9d3;padding:1px 4px;font-size:12px;border-radius:4px}
+.pdTable button.pdPass:hover{text-decoration:underline}
+@media(max-width:1020px){
+ .cvMain{grid-template-columns:minmax(0,1fr) 282px}
+ .cvInfo{padding:15px 18px}
+ .cvTransport{gap:10px}
+ .cvTransport .cvSwap{padding-right:0}
+ .cvSwap span{display:none}
+}
+@media(max-width:820px){
+ .cvMain{grid-template-areas:"data" "visual";grid-template-columns:minmax(0,1fr)}
+ .cvInfo{display:grid;grid-template-columns:1fr auto;gap:9px 12px;align-items:center}
+ .cvCount{grid-column:2;grid-row:1}
+ .cvCount b{display:none}
+ .cvCount .cvTour{padding:0 7px}
+ .cvPick select{font-size:14px;padding:10px 24px 10px 8px}
+ .cvPick svg{right:5px}
+ .cvPick{grid-column:1;grid-row:1;margin:0;min-width:0}
+ .cvInfo h2,.cvValues,.cvLegend{grid-column:1/-1}
+ .cvInfo h2{font-size:1.14rem}
+ .cvBadges,.cvReadback{display:none}
+ .cvValues{display:flex;flex-wrap:wrap;gap:4px 14px;margin:0}
+ .cvValues>div{border:0;padding:0;gap:5px;font-size:13px}
+ .cvValues>div:first-child dt,.cvValues>div:last-child:not(.cvWidth){display:none}
+ .cvLegend{margin:0}
+ .cvStage,.cvLoading{min-height:clamp(360px,62svh,540px)}
+ .cvViewTools{top:10px;left:9px;right:9px}
+ .cvPill button{font-size:13px;padding:5px 8px;min-height:32px}
+ .cvScale{right:10px}
+ .cvScale button{padding:5px}
+ .cvTransport{padding:8px 10px;min-height:60px;gap:9px}
+ .cvPhase{min-width:0;font-size:13px}
+ .cvCode{bottom:8px;left:9px}
+ .cvTips{display:none}
+ .cvSwap canvas{width:54px;height:39px}
+ .cvTabs{padding:0 4px}
+ .cvTabs button{font-size:14px;padding:11px 3px}
+ .cvAnchor{scroll-margin-top:8px}
+ .cvNote{flex-direction:column;align-items:flex-start;gap:6px;padding:10px 14px;font-size:14px}
+ .cvBox{margin-top:18px}
+ .pluginDemo .teamButtons button{font-size:14px}
+}
+@media(max-height:470px) and (orientation:landscape){
+ .cvLarge .cvTransport{padding-block:4px;min-height:50px}
+ .cvLarge .cvTips,.cvLarge .cvCode{display:none}
+}
+.cvBlender{color:#224963;font-size:13px;line-height:1.5;padding:9px 0 12px;border-block-start:1px solid #dae6ee;overflow-wrap:anywhere}
+.cvBlender summary{cursor:pointer;color:#026863;font-weight:700}
+.cvBlender span,.cvBlender b{display:block;margin-top:5px}
+.cvBlender[open]{margin-bottom:8px}

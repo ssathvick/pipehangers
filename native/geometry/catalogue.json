@@ -1,0 +1,13 @@
+{
+  "books": {
+    "source.pdf": "071dd74b5f4b1acb8c24b75f7f36b25f98f56ed10eebb8a3746ba1436e12daff",
+    "clamps.pdf": "417abcea79e1d0dc485ea1d318960f27ee39068df58c3ec0c9e5f85df1b26cc2",
+    "tables.json": "82d760b4f8ed993fb49c93227feb29e09d46d788483e33876f56529740260dba"
+  },
+  "complete_pdf_page_offset": 117,
+  "matched": {
+    "PA2": 210,
+    "PA3": 1043
+  },
+  "held": {}
+}

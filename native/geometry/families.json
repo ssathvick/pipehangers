@@ -1,0 +1,893 @@
+{
+  "VS": {
+    "name": "Variable Spring Hanger",
+    "source": "V1_1_24.blend",
+    "kind": "Blender",
+    "page": 3,
+    "book": "variable-effort-supports",
+    "sizing": true,
+    "hold": ""
+  },
+  "H1": {
+    "name": "Constant Spring Hanger",
+    "source": "constant_effort_suspended.blend",
+    "kind": "Blender",
+    "page": 3,
+    "book": "constant",
+    "sizing": true,
+    "hold": ""
+  },
+  "RS": {
+    "name": "Rigid Strut",
+    "source": "rigid_strut.blend",
+    "kind": "Blender",
+    "page": 3,
+    "book": "rigidstruts",
+    "sizing": true,
+    "hold": ""
+  },
+  "PA2": {
+    "name": "Two-Bolt Pipe Clamp",
+    "source": "PHS clamp tables + Blender fasteners",
+    "kind": "Parametric",
+    "page": 14,
+    "book": "pipeclamps-ancillaries-load-group",
+    "sizing": true,
+    "hold": ""
+  },
+  "HS": {
+    "name": "Hydraulic Snubber",
+    "source": "HS.glb",
+    "kind": "PHS GLB",
+    "page": 3,
+    "book": "dynamic-restraints",
+    "sizing": false,
+    "hold": "PHS must supply snubber models, dynamic ratings, stroke, lock-up velocity and end connections."
+  },
+  "CGS-A": {
+    "name": "Cryogenic Pipe Shoe",
+    "source": "PHS Three.js / CGS-A",
+    "kind": "Illustration",
+    "page": 1,
+    "book": "phspl-cryogenic",
+    "sizing": true,
+    "hold": ""
+  },
+  "VSF": {
+    "name": "Variable Spring Support",
+    "source": "VES_typeF.blend",
+    "kind": "Blender",
+    "page": 3,
+    "book": "variable-effort-supports",
+    "sizing": true,
+    "hold": ""
+  },
+  "SL07": {
+    "name": "PTFE Slide Bearing",
+    "source": "SL07.glb",
+    "kind": "PHS GLB",
+    "page": 3,
+    "book": "low-friction-barings",
+    "sizing": true,
+    "hold": ""
+  },
+  "SWB": {
+    "name": "Spring Sway Brace",
+    "source": "PHS Three.js / SWB",
+    "kind": "Illustration",
+    "page": 22,
+    "book": "variable-effort-supports",
+    "sizing": true,
+    "hold": ""
+  },
+  "VSH": {
+    "name": "High Load Spring Support",
+    "source": "PHS Three.js / VSH",
+    "kind": "Illustration",
+    "page": 19,
+    "book": "variable-effort-supports",
+    "sizing": true,
+    "hold": ""
+  },
+  "V1": {
+    "name": "Vertical Constant Hanger",
+    "source": "PHS Three.js / V1",
+    "kind": "Illustration",
+    "page": 3,
+    "book": "constant",
+    "sizing": true,
+    "hold": ""
+  },
+  "HFMT": {
+    "name": "Base-Mounted Constant Support",
+    "source": "CEF_Hfmt.blend",
+    "kind": "Blender",
+    "page": 3,
+    "book": "constant",
+    "sizing": false,
+    "hold": "Confirm the permitted frame, mounting, travel and pivot dimensions for this constant support."
+  },
+  "RSA": {
+    "name": "Short Rigid Strut",
+    "source": "PHS Three.js / RSA",
+    "kind": "Illustration",
+    "page": 8,
+    "book": "rigidstruts",
+    "sizing": true,
+    "hold": ""
+  },
+  "RWC": {
+    "name": "Welding Clevis",
+    "source": "PHS Three.js / RWC",
+    "kind": "Illustration",
+    "page": 6,
+    "book": "rigidstruts",
+    "sizing": true,
+    "hold": ""
+  },
+  "RY3": {
+    "name": "Strut Clamp · RY3",
+    "source": "PHS Three.js / RY3",
+    "kind": "Illustration",
+    "page": 10,
+    "book": "dynamic-restraints",
+    "sizing": true,
+    "hold": ""
+  },
+  "RY4": {
+    "name": "Strut Clamp · RY4",
+    "source": "PHS Three.js / RY4",
+    "kind": "Illustration",
+    "page": 10,
+    "book": "dynamic-restraints",
+    "sizing": true,
+    "hold": ""
+  },
+  "RP5": {
+    "name": "Strut Clamp · RP5",
+    "source": "PHS Three.js / RP5",
+    "kind": "Illustration",
+    "page": 10,
+    "book": "dynamic-restraints",
+    "sizing": true,
+    "hold": ""
+  },
+  "SL07DS": {
+    "name": "Sealed Slide Bearing",
+    "source": "PHS Three.js / SL07DS",
+    "kind": "Illustration",
+    "page": 3,
+    "book": "low-friction-barings",
+    "sizing": true,
+    "hold": ""
+  },
+  "CGS-B": {
+    "name": "Anti-Lift Cryogenic Shoe",
+    "source": "PHS Three.js / CGS-B",
+    "kind": "Illustration",
+    "page": 1,
+    "book": "phspl-cryogenic",
+    "sizing": true,
+    "hold": ""
+  },
+  "CGS-C": {
+    "name": "Guided Cryogenic Shoe",
+    "source": "PHS Three.js / CGS-C",
+    "kind": "Illustration",
+    "page": 1,
+    "book": "phspl-cryogenic",
+    "sizing": true,
+    "hold": ""
+  },
+  "CGS-D": {
+    "name": "Guided Anti-Lift Cryogenic Shoe",
+    "source": "PHS Three.js / CGS-D",
+    "kind": "Illustration",
+    "page": 1,
+    "book": "phspl-cryogenic",
+    "sizing": true,
+    "hold": ""
+  },
+  "TR": {
+    "name": "Cryogenic Trunnion Support",
+    "source": "PHS Three.js / TR",
+    "kind": "Illustration",
+    "page": 1,
+    "book": "phspl-cryogenic",
+    "sizing": false,
+    "hold": "Trunnions need an approved branch, moment, insulation and weld schedule."
+  },
+  "PA3": {
+    "name": "Three-Bolt Pipe Clamp",
+    "source": "PHS clamp tables + Blender fasteners",
+    "kind": "Parametric",
+    "page": 21,
+    "book": "pipeclamps-ancillaries-load-group",
+    "sizing": true,
+    "hold": ""
+  },
+  "PA4": {
+    "name": "Four-Bolt Riser Clamp",
+    "source": "PHS Three.js / PA4",
+    "kind": "Illustration",
+    "page": 43,
+    "book": "pipeclamps-ancillaries-load-group",
+    "sizing": true,
+    "hold": ""
+  },
+  "PA6": {
+    "name": "Six-Bolt Riser Clamp",
+    "source": "PHS Three.js / PA6",
+    "kind": "Illustration",
+    "page": 46,
+    "book": "pipeclamps-ancillaries-load-group",
+    "sizing": true,
+    "hold": ""
+  },
+  "PA7": {
+    "name": "Flat Plate Riser Clamp",
+    "source": "PHS Three.js / PA7",
+    "kind": "Illustration",
+    "page": 61,
+    "book": "pipeclamps-ancillaries-load-group",
+    "sizing": true,
+    "hold": ""
+  },
+  "PS": {
+    "name": "Pipe Clamp Base",
+    "source": "PHS Three.js / PS",
+    "kind": "Illustration",
+    "page": 77,
+    "book": "pipeclamps-ancillaries-load-group",
+    "sizing": true,
+    "hold": ""
+  },
+  "PA8": {
+    "name": "Grip & Non-Grip U-Bolts",
+    "source": "PHS Three.js / PA8",
+    "kind": "Illustration",
+    "page": 90,
+    "book": "pipeclamps-ancillaries-load-group",
+    "sizing": true,
+    "hold": ""
+  },
+  "PA10": {
+    "name": "Clevis Hanger",
+    "source": "PHS Three.js / PA10",
+    "kind": "Illustration",
+    "page": 91,
+    "book": "pipeclamps-ancillaries-load-group",
+    "sizing": true,
+    "hold": ""
+  },
+  "PA20": {
+    "name": "Offset Pipe Clamp",
+    "source": "PHS Three.js / PA20",
+    "kind": "Illustration",
+    "page": 95,
+    "book": "pipeclamps-ancillaries-load-group",
+    "sizing": true,
+    "hold": ""
+  },
+  "PA22": {
+    "name": "Hold-Down & Anchor Clamps",
+    "source": "PHS Three.js / PA22",
+    "kind": "Illustration",
+    "page": 96,
+    "book": "pipeclamps-ancillaries-load-group",
+    "sizing": true,
+    "hold": ""
+  },
+  "PCL": {
+    "name": "Light Duty Clamp Base",
+    "source": "pipe_clamp_baseholder.blend",
+    "kind": "Blender",
+    "page": 97,
+    "book": "pipeclamps-ancillaries-load-group",
+    "sizing": true,
+    "hold": ""
+  },
+  "UA1": {
+    "name": "Lug Attachment",
+    "source": "UA1.glb",
+    "kind": "Blender",
+    "page": 8,
+    "book": "pipeclamps-ancillaries-load-group",
+    "sizing": true,
+    "hold": ""
+  },
+  "UA2": {
+    "name": "Beam Welding Attachment",
+    "source": "UA2.glb",
+    "kind": "Blender",
+    "page": 8,
+    "book": "pipeclamps-ancillaries-load-group",
+    "sizing": true,
+    "hold": ""
+  },
+  "UA3": {
+    "name": "Rocking Washer Attachment",
+    "source": "UA3.glb",
+    "kind": "Blender",
+    "page": 8,
+    "book": "pipeclamps-ancillaries-load-group",
+    "sizing": true,
+    "hold": ""
+  },
+  "UA4": {
+    "name": "Inverted Beam Attachment",
+    "source": "UA4.glb",
+    "kind": "Blender",
+    "page": 9,
+    "book": "pipeclamps-ancillaries-load-group",
+    "sizing": true,
+    "hold": ""
+  },
+  "UA5": {
+    "name": "Ceiling Plate",
+    "source": "UA5.glb",
+    "kind": "Blender",
+    "page": 9,
+    "book": "pipeclamps-ancillaries-load-group",
+    "sizing": true,
+    "hold": ""
+  },
+  "UA6": {
+    "name": "Beam Clamp",
+    "source": "PHS Three.js / UA6",
+    "kind": "Illustration",
+    "page": 88,
+    "book": "pipeclamps-ancillaries-load-group",
+    "sizing": true,
+    "hold": ""
+  },
+  "RA1": {
+    "name": "Eye Rod",
+    "source": "RA1.glb",
+    "kind": "Blender",
+    "page": 9,
+    "book": "pipeclamps-ancillaries-load-group",
+    "sizing": true,
+    "hold": ""
+  },
+  "RA2": {
+    "name": "Hanger & All-Thread Rods",
+    "source": "RA2.glb",
+    "kind": "Blender",
+    "page": 10,
+    "book": "pipeclamps-ancillaries-load-group",
+    "sizing": true,
+    "hold": ""
+  },
+  "RA4": {
+    "name": "Locknut, Nut & Flat Washer",
+    "source": "RA4.glb",
+    "kind": "Blender",
+    "page": 10,
+    "book": "pipeclamps-ancillaries-load-group",
+    "sizing": true,
+    "hold": ""
+  },
+  "RA7": {
+    "name": "Rod Couplings",
+    "source": "RA7.glb",
+    "kind": "Blender",
+    "page": 125,
+    "book": "complete",
+    "sizing": true,
+    "hold": ""
+  },
+  "RA8": {
+    "name": "Turnbuckles",
+    "source": "RA8.glb",
+    "kind": "Blender",
+    "page": 126,
+    "book": "complete",
+    "sizing": true,
+    "hold": ""
+  },
+  "RA9": {
+    "name": "Spherical Washer & Cup",
+    "source": "RA9.glb",
+    "kind": "Blender",
+    "page": 127,
+    "book": "complete",
+    "sizing": true,
+    "hold": ""
+  },
+  "RA11": {
+    "name": "Dual-Faced Rocking Washer",
+    "source": "PHS Three.js / RA11",
+    "kind": "Illustration",
+    "page": 12,
+    "book": "pipeclamps-ancillaries-load-group",
+    "sizing": true,
+    "hold": ""
+  },
+  "RA13": {
+    "name": "Rod Clevis",
+    "source": "RA13.glb",
+    "kind": "Blender",
+    "page": 128,
+    "book": "complete",
+    "sizing": true,
+    "hold": ""
+  },
+  "RA14": {
+    "name": "Clevis Pin",
+    "source": "PHS Three.js / RA14",
+    "kind": "Illustration",
+    "page": 13,
+    "book": "pipeclamps-ancillaries-load-group",
+    "sizing": true,
+    "hold": ""
+  },
+  "RA15": {
+    "name": "Weldless Eye Nut & Spade End",
+    "source": "PHS Three.js / RA15",
+    "kind": "Illustration",
+    "page": 130,
+    "book": "complete",
+    "sizing": true,
+    "hold": ""
+  },
+  "RA16": {
+    "name": "Forged Eyebolt",
+    "source": "PHS Three.js / RA16",
+    "kind": "Illustration",
+    "page": 88,
+    "book": "pipeclamps-ancillaries-load-group",
+    "sizing": true,
+    "hold": ""
+  },
+  "RA17": {
+    "name": "Eye Rods",
+    "source": "PHS Three.js / RA17",
+    "kind": "Illustration",
+    "page": 88,
+    "book": "pipeclamps-ancillaries-load-group",
+    "sizing": true,
+    "hold": ""
+  },
+  "RA19": {
+    "name": "Double Bent Eye Rod",
+    "source": "PHS Three.js / RA19",
+    "kind": "Illustration",
+    "page": 88,
+    "book": "pipeclamps-ancillaries-load-group",
+    "sizing": true,
+    "hold": ""
+  },
+  "TB6": {
+    "name": "I-Beam Spreader",
+    "source": "PHS Three.js / TB6",
+    "kind": "Illustration",
+    "page": 84,
+    "book": "pipeclamps-ancillaries-load-group",
+    "sizing": true,
+    "hold": ""
+  },
+  "TB7": {
+    "name": "Twin Channel Spreader",
+    "source": "PHS Three.js / TB7",
+    "kind": "Illustration",
+    "page": 85,
+    "book": "pipeclamps-ancillaries-load-group",
+    "sizing": true,
+    "hold": ""
+  },
+  "ANCHOR": {
+    "name": "Expansion & Adhesive Anchors",
+    "source": "PHS Three.js / ANCHOR",
+    "kind": "Illustration",
+    "page": 89,
+    "book": "pipeclamps-ancillaries-load-group",
+    "sizing": false,
+    "hold": "Current anchor approval and a project concrete, embedment and load check are required."
+  },
+  "PA11": {
+    "name": "Welded Overstraps · 2A & 2B",
+    "source": "PHS Three.js / PA11",
+    "kind": "Illustration",
+    "page": 91,
+    "book": "pipeclamps-ancillaries-load-group",
+    "sizing": true,
+    "hold": ""
+  },
+  "PA13": {
+    "name": "Welded Overstraps · 3A & 3B",
+    "source": "PHS Three.js / PA13",
+    "kind": "Illustration",
+    "page": 92,
+    "book": "pipeclamps-ancillaries-load-group",
+    "sizing": true,
+    "hold": ""
+  },
+  "PA15": {
+    "name": "Welded Overstraps · 4 & 5",
+    "source": "PHS Three.js / PA15",
+    "kind": "Illustration",
+    "page": 93,
+    "book": "pipeclamps-ancillaries-load-group",
+    "sizing": true,
+    "hold": ""
+  },
+  "PA17": {
+    "name": "Welded Overstraps · 6, 1A & 1B",
+    "source": "PHS Three.js / PA17",
+    "kind": "Illustration",
+    "page": 94,
+    "book": "pipeclamps-ancillaries-load-group",
+    "sizing": true,
+    "hold": ""
+  },
+  "PA21": {
+    "name": "Adjustable Pedestal",
+    "source": "PHS Three.js / PA21",
+    "kind": "Illustration",
+    "page": 95,
+    "book": "pipeclamps-ancillaries-load-group",
+    "sizing": true,
+    "hold": ""
+  },
+  "PBL": {
+    "name": "Light & Heavy Duty Bases",
+    "source": "pipe_base_holder.blend",
+    "kind": "Blender",
+    "page": 97,
+    "book": "pipeclamps-ancillaries-load-group",
+    "sizing": true,
+    "hold": ""
+  },
+  "PTB": {
+    "name": "Tubular & Sectional Bases",
+    "source": "PHS Three.js / PTB",
+    "kind": "Illustration",
+    "page": 98,
+    "book": "pipeclamps-ancillaries-load-group",
+    "sizing": false,
+    "hold": "Confirm the member, pipe stress check, weld and height-dependent rating."
+  },
+  "LUG": {
+    "name": "Pipe Lug Attachment",
+    "source": "PHS Three.js / LUG",
+    "kind": "Illustration",
+    "page": 99,
+    "book": "pipeclamps-ancillaries-load-group",
+    "sizing": true,
+    "hold": ""
+  },
+  "PCS": {
+    "name": "Insulation Protection Saddles",
+    "source": "PHS Three.js / PCS",
+    "kind": "Illustration",
+    "page": 100,
+    "book": "pipeclamps-ancillaries-load-group",
+    "sizing": true,
+    "hold": ""
+  },
+  "PR1": {
+    "name": "Short Pattern Pipe Roller",
+    "source": "PHS Three.js / PR1",
+    "kind": "Illustration",
+    "page": 102,
+    "book": "pipeclamps-ancillaries-load-group",
+    "sizing": true,
+    "hold": ""
+  },
+  "PR2": {
+    "name": "Adjustable Roller Stand",
+    "source": "PHS Three.js / PR2",
+    "kind": "Illustration",
+    "page": 102,
+    "book": "pipeclamps-ancillaries-load-group",
+    "sizing": true,
+    "hold": ""
+  },
+  "PR3": {
+    "name": "Pipe Roller & Stand",
+    "source": "PHS Three.js / PR3",
+    "kind": "Illustration",
+    "page": 103,
+    "book": "pipeclamps-ancillaries-load-group",
+    "sizing": true,
+    "hold": ""
+  },
+  "PR4": {
+    "name": "Pipe Roller",
+    "source": "PHS Three.js / PR4",
+    "kind": "Illustration",
+    "page": 103,
+    "book": "pipeclamps-ancillaries-load-group",
+    "sizing": true,
+    "hold": ""
+  },
+  "PR5": {
+    "name": "Adjustable Roller Chair",
+    "source": "PHS Three.js / PR5",
+    "kind": "Illustration",
+    "page": 104,
+    "book": "pipeclamps-ancillaries-load-group",
+    "sizing": true,
+    "hold": ""
+  },
+  "PR6": {
+    "name": "Support Roller Chair",
+    "source": "PHS Three.js / PR6",
+    "kind": "Illustration",
+    "page": 104,
+    "book": "pipeclamps-ancillaries-load-group",
+    "sizing": true,
+    "hold": ""
+  },
+  "PAL": {
+    "name": "Pipe Alignment Guide",
+    "source": "PHS Three.js / PAL",
+    "kind": "Illustration",
+    "page": 105,
+    "book": "pipeclamps-ancillaries-load-group",
+    "sizing": true,
+    "hold": ""
+  },
+  "VU1": {
+    "name": "Inverted Vertical Constant Hanger · VU1",
+    "source": "PHS Three.js / VU1",
+    "kind": "Illustration",
+    "page": 11,
+    "book": "constant",
+    "sizing": false,
+    "hold": "Confirm the permitted frame, mounting, travel and pivot dimensions for this constant support."
+  },
+  "VSG": {
+    "name": "Trapeze Variable Spring Support",
+    "source": "variable_VS1_19b-typeG.blend",
+    "kind": "Blender",
+    "page": 9,
+    "book": "variable-effort-supports",
+    "sizing": false,
+    "hold": "Confirm the paired spring reactions, beam and connection schedule for Type G."
+  },
+  "VU2": {
+    "name": "Inverted Vertical Constant Hanger · VU2",
+    "source": "PHS Three.js / VU2",
+    "kind": "Illustration",
+    "page": 11,
+    "book": "constant",
+    "sizing": false,
+    "hold": "Confirm the permitted frame, mounting, travel and pivot dimensions for this constant support."
+  },
+  "VUB": {
+    "name": "Inverted Vertical Constant Support · VUB",
+    "source": "PHS Three.js / VUB",
+    "kind": "Illustration",
+    "page": 34,
+    "book": "constant",
+    "sizing": false,
+    "hold": "Confirm the permitted frame, mounting, travel and pivot dimensions for this constant support."
+  },
+  "PS4": {
+    "name": "Two-Way Guide Pipe Clamp Base",
+    "source": "PHS Three.js / PS4",
+    "kind": "Illustration",
+    "page": 194,
+    "book": "complete",
+    "sizing": true,
+    "hold": ""
+  },
+  "COUNTERWEIGHT": {
+    "name": "Counterweight Support",
+    "source": "PHS Three.js / COUNTERWEIGHT",
+    "kind": "Illustration",
+    "page": 217,
+    "book": "complete",
+    "sizing": false,
+    "hold": "A project-specific lever and counterweight design is required."
+  },
+  "RA18A": {
+    "name": "Left-Hand Welded Eye Rod",
+    "source": "PHS Three.js / RA18A",
+    "kind": "Illustration",
+    "page": 88,
+    "book": "pipeclamps-ancillaries-load-group",
+    "sizing": true,
+    "hold": ""
+  },
+  "RA17A": {
+    "name": "Left-Hand Bent Eye Rod",
+    "source": "PHS Three.js / RA17A",
+    "kind": "Illustration",
+    "page": 88,
+    "book": "pipeclamps-ancillaries-load-group",
+    "sizing": true,
+    "hold": ""
+  },
+  "HST": {
+    "name": "Hilti HST Concrete Anchor",
+    "source": "PHS Three.js / ANCHOR",
+    "kind": "Illustration",
+    "page": 89,
+    "book": "pipeclamps-ancillaries-load-group",
+    "sizing": false,
+    "hold": "Current anchor approval and a project concrete, embedment and load check are required."
+  },
+  "HVA": {
+    "name": "Hilti HVA Adhesive Anchor",
+    "source": "PHS Three.js / HVA",
+    "kind": "Illustration",
+    "page": 89,
+    "book": "pipeclamps-ancillaries-load-group",
+    "sizing": false,
+    "hold": "Current anchor approval and a project concrete, embedment and load check are required."
+  },
+  "HUC": {
+    "name": "Hilti HUC Undercut Anchor",
+    "source": "PHS Three.js / HUC",
+    "kind": "Illustration",
+    "page": 89,
+    "book": "pipeclamps-ancillaries-load-group",
+    "sizing": false,
+    "hold": "Current anchor approval and a project concrete, embedment and load check are required."
+  },
+  "HSL-TZ": {
+    "name": "Hilti HSL-TZ Sleeve Anchor",
+    "source": "PHS Three.js / HSL-TZ",
+    "kind": "Illustration",
+    "page": 89,
+    "book": "pipeclamps-ancillaries-load-group",
+    "sizing": false,
+    "hold": "Current anchor approval and a project concrete, embedment and load check are required."
+  },
+  "STRUT-RISER": {
+    "name": "Riser Clamp for Rigid Struts",
+    "source": "PHS Three.js / PA4",
+    "kind": "Illustration",
+    "page": 4,
+    "book": "dynamic-restraints",
+    "sizing": false,
+    "hold": "Special strut clamp. Supply a signed load direction, pin and capacity schedule."
+  },
+  "STRUT-SS": {
+    "name": "Stainless Steel Strut Clamp",
+    "source": "PHS Three.js / RY3",
+    "kind": "Illustration",
+    "page": 4,
+    "book": "dynamic-restraints",
+    "sizing": false,
+    "hold": "Special strut clamp. Supply a signed load direction, pin and capacity schedule."
+  },
+  "STRUT-INCLINED": {
+    "name": "Inclined-Load Strut Clamp",
+    "source": "PHS Three.js / RY4",
+    "kind": "Illustration",
+    "page": 4,
+    "book": "dynamic-restraints",
+    "sizing": false,
+    "hold": "Special strut clamp. Supply a signed load direction, pin and capacity schedule."
+  },
+  "STRUT-DOUBLE": {
+    "name": "Double Clamp for Rigid Struts",
+    "source": "PHS Three.js / STRUT-DOUBLE",
+    "kind": "Illustration",
+    "page": 4,
+    "book": "dynamic-restraints",
+    "sizing": false,
+    "hold": "Special strut clamp. Supply a signed load direction, pin and capacity schedule."
+  },
+  "SLIDE-BRONZE": {
+    "name": "Bronze Slide Bearing",
+    "source": "PHS Three.js / SLIDE-BRONZE",
+    "kind": "Illustration",
+    "page": 4,
+    "book": "low-friction-barings",
+    "sizing": false,
+    "hold": "A separate temperature, pressure and travel chart is required for this sliding material."
+  },
+  "SLIDE-GRAPHITE": {
+    "name": "Graphite Slide Bearing",
+    "source": "PHS Three.js / SLIDE-GRAPHITE",
+    "kind": "Illustration",
+    "page": 4,
+    "book": "low-friction-barings",
+    "sizing": false,
+    "hold": "A separate temperature, pressure and travel chart is required for this sliding material."
+  },
+  "RA8-PROFILE": {
+    "name": "Profiled Turnbuckle",
+    "source": "PHS Three.js / RA8-PROFILE",
+    "kind": "Illustration",
+    "page": 126,
+    "book": "complete",
+    "sizing": true,
+    "hold": ""
+  },
+  "RA8-PIPE": {
+    "name": "Pipe Turnbuckle",
+    "source": "PHS Three.js / RA8-PIPE",
+    "kind": "Illustration",
+    "page": 126,
+    "book": "complete",
+    "sizing": true,
+    "hold": ""
+  },
+  "TB8": {
+    "name": "Spreader Beam Batten Plate",
+    "source": "PHS Three.js / TB8",
+    "kind": "Illustration",
+    "page": 85,
+    "book": "pipeclamps-ancillaries-load-group",
+    "sizing": false,
+    "hold": "TB7 includes two batten plates. Confirm the spare plate code and quantity before separate insertion."
+  },
+  "PA18": {
+    "name": "Welded Overstrap · Type 1A",
+    "source": "PHS Three.js / PA18",
+    "kind": "Illustration",
+    "page": 94,
+    "book": "pipeclamps-ancillaries-load-group",
+    "sizing": true,
+    "hold": ""
+  },
+  "PA16-STRAP": {
+    "name": "Welded Overstrap · Type 5",
+    "source": "PHS Three.js / PA16-STRAP",
+    "kind": "Illustration",
+    "page": 93,
+    "book": "pipeclamps-ancillaries-load-group",
+    "sizing": true,
+    "hold": ""
+  },
+  "PCS-A": {
+    "name": "Pipe Protection Saddle · 25 mm",
+    "source": "PHS Three.js / PCS",
+    "kind": "Illustration",
+    "page": 100,
+    "book": "pipeclamps-ancillaries-load-group",
+    "sizing": true,
+    "hold": ""
+  },
+  "PCS-B": {
+    "name": "Pipe Protection Saddle · 40 mm",
+    "source": "PHS Three.js / PCS",
+    "kind": "Illustration",
+    "page": 100,
+    "book": "pipeclamps-ancillaries-load-group",
+    "sizing": true,
+    "hold": ""
+  },
+  "PCS-C": {
+    "name": "Pipe Protection Saddle · 50 mm",
+    "source": "PHS Three.js / PCS",
+    "kind": "Illustration",
+    "page": 100,
+    "book": "pipeclamps-ancillaries-load-group",
+    "sizing": true,
+    "hold": ""
+  },
+  "PCS-D": {
+    "name": "Pipe Protection Saddle · 65 mm",
+    "source": "PHS Three.js / PCS",
+    "kind": "Illustration",
+    "page": 101,
+    "book": "pipeclamps-ancillaries-load-group",
+    "sizing": true,
+    "hold": ""
+  },
+  "PCS-E": {
+    "name": "Pipe Protection Saddle · 80 mm",
+    "source": "PHS Three.js / PCS",
+    "kind": "Illustration",
+    "page": 101,
+    "book": "pipeclamps-ancillaries-load-group",
+    "sizing": true,
+    "hold": ""
+  },
+  "PCS-F": {
+    "name": "Pipe Protection Saddle · 100 mm",
+    "source": "PHS Three.js / PCS",
+    "kind": "Illustration",
+    "page": 101,
+    "book": "pipeclamps-ancillaries-load-group",
+    "sizing": true,
+    "hold": ""
+  }
+}

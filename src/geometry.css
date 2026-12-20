@@ -1,0 +1,12 @@
+.gpCard{margin:18px 0 26px;background:white;border:1px solid #cbdde6;border-radius:16px;overflow:hidden;padding:20px;color:#123447;font-size:14px;line-height:1.55}
+.gpTop,.gpSearch,.gpCounts,.gpFile{display:flex;flex-wrap:wrap;align-items:center;gap:12px}.gpTop{justify-content:space-between}
+.gpCard .gpTop h3{font-size:21px;letter-spacing:-.4px;margin:3px 0}.gpTop small{font-weight:800;letter-spacing:.13em;color:#08756a}.gpCard p{margin:5px 0 12px;max-width:88ch}
+.gpCounts{margin:6px 0 14px;gap:8px}.gpCounts span{background:#eaf2f7;color:#1c4c65;padding:5px 10px;border-radius:6px;font-weight:600}.gpCounts span:first-child{color:#8a5312;background:#fff3da}
+.gpList{max-height:380px;overflow:auto;border:1px solid #d5e3e9;border-radius:10px;margin:12px 0;overflow-wrap:anywhere}
+.gpList>div{padding:13px 16px;border-bottom:1px solid #e4eef3}.gpList p{margin:3px 0}.gpList a{display:block;color:#007368;text-decoration:underline;font-weight:700;margin-top:4px}
+.gpCard summary{cursor:pointer;color:#08675e;font-weight:700;margin:14px 0 4px}.gpCard summary svg{vertical-align:middle}
+.gpCard .gpFile{border:1px dashed #8fbec2;border-radius:10px;background:#f4fafb;padding:12px;font-weight:600;cursor:pointer}
+.gpFile input,.gpActions input,.gpSearch input,.gpSearch select{font:inherit;padding:9px;max-width:100%;min-width:0;border-radius:7px;border:1px solid #adc4ce;background:white}
+.gpActions{display:grid;gap:12px;margin:16px 0}.gpActions input:not([type=checkbox]){display:block;width:100%;margin-top:5px}
+.gpEvidence code{overflow-wrap:anywhere}.gpSearch{margin-top:10px}.gpSearch input{flex:auto}.gpActions input[type=checkbox]{width:16px;height:16px;vertical-align:middle}
+@media(max-width:600px){.gpCard{padding:14px}.gpCard .outline{max-width:100%;white-space:normal}.gpSearch input{width:100%}}

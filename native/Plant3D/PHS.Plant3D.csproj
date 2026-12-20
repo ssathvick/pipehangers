@@ -1,0 +1,37 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <UseWPF>true</UseWPF>
+    <PlatformTarget>x64</PlatformTarget>
+    <AssemblyName>PHS.Plant3D</AssemblyName>
+    <Version>0.11.0</Version>
+    <GenerateDependencyFile>false</GenerateDependencyFile>
+    <NuGetAudit>false</NuGetAudit>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../Shared/*.cs" />
+    <EmbeddedResource WithCulture="false" Include="../geometry/tour.bin.gz" LogicalName="PHS.tour.bin.gz"/>
+    <EmbeddedResource WithCulture="false" Include="../geometry/family-art.bin.gz" LogicalName="PHS.family-art.bin.gz"/>
+    <EmbeddedResource WithCulture="false" Include="../geometry/catalogue-art.bin.gz" LogicalName="PHS.catalogue-art.bin.gz"/>
+    <EmbeddedResource WithCulture="false" Include="../geometry/library.bin.gz" LogicalName="PHS.products.bin.gz"/>
+    <EmbeddedResource WithCulture="false" Include="../geometry/bases.csv" LogicalName="PHS.bases.csv"/>
+    <EmbeddedResource WithCulture="false" Include="../geometry/contacts.csv" LogicalName="PHS.contacts.csv"/>
+    <EmbeddedResource WithCulture="false" Include="../geometry/demo-sizes.csv" LogicalName="PHS.demo-sizes.csv"/>
+    <EmbeddedResource WithCulture="false" Include="../geometry/clamps.csv" LogicalName="PHS.clamps.csv"/>
+    <PackageReference Include="AutoCAD.NET" Version="25.1.0" ExcludeAssets="runtime" />
+    <Reference Include="PnP3dDataLinkManager" HintPath="$(PlantSdk)/inc-x64/PnP3dDataLinkManager.dll" Private="false" />
+    <Reference Include="PnP3dACPUtils" HintPath="$(PlantSdk)/inc-x64/PnP3dACPUtils.dll" Private="false" />
+    <Reference Include="PnP3dPipeUI" HintPath="$(PlantSdk)/inc-x64/PnP3dPipeUI.dll" Private="false" />
+    <Reference Include="PnP3dConnectionManager" HintPath="$(PlantSdk)/inc-x64/PnP3dConnectionManager.dll" Private="false" />
+    <Reference Include="PnP3dObjectsMgd" HintPath="$(PlantSdk)/inc-x64/PnP3dObjectsMgd.dll" Private="false" />
+    <Reference Include="PnPDataLinks" HintPath="$(PlantSdk)/inc-x64/PnPDataLinks.dll" Private="false" />
+    <Reference Include="PnPDataObjects" HintPath="$(PlantSdk)/inc-x64/PnPDataObjects.dll" Private="false" />
+    <Reference Include="PnPProjectManagerMgd" HintPath="$(PlantSdk)/inc-x64/PnPProjectManagerMgd.dll" Private="false" />
+    <Reference Include="PnP3dProjectPartsMgd" HintPath="$(PlantSdk)/inc-x64/PnP3dProjectPartsMgd.dll" Private="false" />
+    <Reference Include="PnP3dMain" HintPath="$(PlantSdk)/inc-x64/PnP3dMain.dll" Private="false" />
+    <Reference Include="PnP3dPartsRepository" HintPath="$(PlantSdk)/inc-x64/PnP3dPartsRepository.dll" Private="false" />
+    <Reference Include="PnPCommonDbxMgd" HintPath="$(PlantSdk)/inc-x64/PnPCommonDbxMgd.dll" Private="false" />
+    <Reference Include="PnPCommonMgd" HintPath="$(PlantSdk)/inc-x64/PnPCommonMgd.dll" Private="false" />
+  </ItemGroup>
+</Project>

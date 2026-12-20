@@ -1,0 +1,85 @@
+.atLesson{padding-block:28px 65px;color:#123452;--edge:#d2e1e9;--teal:#006a60;--pale:#e6f7f3}
+.atLesson>*{min-width:0}
+.atLesson>header{position:static;background:none;border:0;box-shadow:none}
+.atLesson :is(.atStage,.atBill,.atCoach,.runLink){scroll-margin-top:140px}
+.atJump{display:flex;gap:12px;flex-wrap:wrap;margin-top:13px}
+.atPick{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 16px;font-size:14px;background:#ffedcf}
+.atJump button,.atPick button,.atBill button.atJump{font-size:13px;color:var(--teal);font-weight:650;background:none;border:none;text-decoration:underline;text-underline-offset:3px;padding:5px}
+.atBetween,.atActions,.atKicker,.atStage b,.atChecks>span,.atLesson a.primary,.atLesson a.outline{display:flex;align-items:center;gap:9px;flex-wrap:wrap}
+.atBetween{justify-content:space-between}
+.atKicker{color:var(--teal);font-size:12px;font-weight:750;letter-spacing:1.35px;text-transform:uppercase}
+.atLesson h1{font-size:clamp(26px,3vw,39px);line-height:1.2;letter-spacing:-1.25px;margin:6px 0 0}
+.atLesson h2{font-size:21px;line-height:1.3;letter-spacing:-.5px;margin:0}
+.atLesson .outline,.atLesson .primary{font-size:14px;text-decoration:none;justify-content:center}
+.atTrack{list-style:none;display:flex;align-items:center;margin:21px 0;gap:6px;padding:0;color:#567189;font-size:14px;font-weight:650}
+.atTrack li{display:flex;align-items:center;gap:8px;flex:1}
+.atTrack li:last-child{flex:0 0 auto}
+.atTrack li:not(:last-child):after{content:'';flex:1;height:1px;background:var(--edge);margin-right:6px}
+.atTrack span{border-radius:50%;display:grid;place-items:center;width:26px;height:26px;background:#e3ecf4}
+.atTrack li[aria-current]{color:#0d3656}
+.atTrack li[aria-current] span{color:#fff;background:#123e61;box-shadow:0 0 0 3px #fba654}
+.atTrack li.finished span{background:var(--teal);color:white;box-shadow:none}
+.atGrid{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,1fr);gap:16px 21px;align-items:start;grid-template-areas:"stage guide" "bill guide" ". guide";grid-template-rows:auto auto 1fr}
+.atPanel{border:1px solid var(--edge);border-radius:14px;background:white;box-shadow:0 5px 16px #0b395609;overflow:hidden}
+.atStage{grid-area:stage}
+.atStage .atBetween{background:#123654;padding:14px 18px;color:white;font-size:15px}
+.atStage .atBetween span{font-size:13px;color:#a3e9dd}
+.atStage .viewer.assembly:not(:fullscreen){height:clamp(325px,40vh,480px)}
+.atMetrics{display:grid;grid-template-columns:repeat(3,1fr);text-align:center;padding:13px 0;border-top:1px solid var(--edge);font-size:13px;color:#566e86}
+.atMetrics>div+div{border-left:1px solid var(--edge)}
+.atMetrics strong{display:block;color:#123654;font-size:17px;margin-top:3px}
+.atGuide{grid-area:guide;min-width:0}
+.atCoach{padding:22px;border-top:4px solid #008678}
+.atCoach h2{margin:9px 0;font-size:24px}
+.atCoach p,.atBill p{margin:6px 0 0;line-height:1.55;font-size:15px;color:#455e75}
+.atCoach p[role=alert],.atLesson>p[role=alert]{color:#993a0d}
+.atActions:not(:empty),.atChecks{margin-top:18px}
+.atChecks{display:grid;grid-template-columns:1fr 1fr;gap:6px;font-weight:650;color:#566e86;font-size:13px}
+.atChecks>span{padding:7px 9px;border-radius:6px;background:#f2f6f9;flex-wrap:nowrap}
+.atChecks>span>span{width:14px;height:14px;border-radius:50%;border:1px solid #93aabd;flex:none}
+.atChecks [data-done=true]{color:var(--teal);background:var(--pale)}
+.atGuide aside{font-size:13px;line-height:1.55;color:#526b80;margin:14px 6px}
+.atGuide .runLink{margin-top:14px}
+.atGuide .rlCards{gap:5px}
+.atGuide .rlCards>div{padding:9px;gap:5px;align-content:start}
+.atGuide .rlCards b,.atGuide .rlCards span{font-size:13px;line-height:1.4}
+.atGuide .rlFields{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.atGuide .field{display:grid;gap:4px;color:#284964;font-size:13px;font-weight:600}
+.atGuide .field :is(input,select){width:100%;background:white;border:1px solid #b4c9d8;border-radius:7px;padding:8px;color:#123654;font-size:15px}
+.lessonEdit{background:#fff6e8;border-left:3px solid #f39436;padding:12px;border-radius:7px;font-size:15px}
+.lessonEdit p{line-height:1.45}
+.lessonEdit button{margin-top:12px}
+.atBill{grid-area:bill;padding:17px}
+.atBill .atBetween b{font-size:14px;color:var(--teal)}
+.atBill table{width:100%;text-align:left;border-collapse:collapse;font-size:14px;line-height:1.35;margin-top:12px}
+.atBill :is(td,th){border-top:1px solid #dfebf1;padding:8px 5px;overflow-wrap:anywhere;white-space:normal}
+.atBill th{font-size:12px;color:#536a7b;background:#f2f6fa}
+.atBill :is(td,th):last-child{white-space:nowrap;min-width:38px}
+.atBill td span{background:#d8f7eb;color:var(--teal);font-weight:700;font-size:12px;border-radius:4px;padding:2px 4px;margin-left:4px}
+.atBill button{border:none;background:none;text-align:left;padding:0;text-decoration:underline;text-underline-offset:3px;color:#125c85;font:inherit;font-weight:650}
+.atBill tr.atSelected{background:#ffedcf}
+.atBill p,.atDelta{font-size:13px}
+.atDelta{border-top:1px solid var(--edge);padding-top:13px;margin-top:6px}
+@media(max-width:980px){
+ .atGrid{grid-template-areas:"stage" "guide" "bill";grid-template-columns:minmax(0,1fr)}
+ .atLesson{max-width:740px}
+ .atTrack li:not([aria-current]){font-size:0;gap:2px}
+ .atTrack li[aria-current]{flex:auto}
+ .atTrack li:last-child:not([aria-current]){flex:0}
+}
+@media(max-width:560px){
+ .atLesson{padding-block:18px 45px}
+ .atLesson h1{font-size:25px}
+ .atStage .viewer.assembly:not(:fullscreen){height:282px}
+ .atStage .viewer.assembly:not(:fullscreen) .caption{top:8px;bottom:auto;font-size:11px}
+ .atStage .atBetween{font-size:13px;padding:12px}
+ .atMetrics,.atChecks{font-size:12px}
+ .atMetrics strong{font-size:15px}
+ .atTrack{font-size:13px;gap:3px;margin:16px 0}
+ .atTrack span{width:21px;height:21px}
+ .atCoach,.atBill{padding:14px}
+ .atCoach h2{font-size:20px}
+ .atBill table{font-size:12px}
+ .atGuide .rlFields{grid-template-columns:minmax(0,1fr)}
+ .atGuide .field :is(input,select){font-size:16px}
+}

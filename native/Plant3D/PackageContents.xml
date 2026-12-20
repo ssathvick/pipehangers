@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ApplicationPackage SchemaVersion="1.0" AutodeskProduct="AutoCAD" ProductType="Application"
+  Name="PHS Plant Link 2026 Pilot" AppVersion="0.11.0" Author="Pipe Hangers &amp; Supports"
+  Description="Link existing Plant 3D supports with PHS Draw and CAD"
+  ProductCode="{367E61FF-84A8-47C5-988F-CBE42FA89BAC}" UpgradeCode="{E98F8592-B4F7-45B3-9DE9-38B75ED93BE9}">
+  <CompanyDetails Name="Pipe Hangers &amp; Supports" Url="https://pipehangers.co.in/"/>
+  <Components>
+    <RuntimeRequirements OS="Win64" Platform="Plant3D" SeriesMin="R25.1" SeriesMax="R25.1"/>
+    <ComponentEntry AppName="PHSPlantLink2026" AppType=".Net" Version="0.11.0"
+      ModuleName="./Contents/PHS.Plant3D.dll" AppDescription="PHS Plant Link pilot"
+      LoadOnAutoCADStartup="False" LoadOnCommandInvocation="True">
+      <Commands GroupName="PHSPlantLink">
+        <Command Global="PHSPLANT" Local="PHSPLANT"/>
+      </Commands>
+    </ComponentEntry>
+  </Components>
+</ApplicationPackage>

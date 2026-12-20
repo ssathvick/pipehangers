@@ -1,0 +1,24 @@
+.returnBox{background:white;border:1px solid #cddde8;border-radius:14px;padding:1.2rem;margin:1rem 0;font-size:1rem;overflow-wrap:anywhere;color:#16394f}
+.returnHead,.returnHead h3,.returnBox .teamButtons{display:flex;align-items:center;gap:.9rem;flex-wrap:wrap}
+.returnHead>div,.returnHead>b{flex:1 1 320px}
+.returnHead h3{margin:0;font-size:1.14rem;gap:.5rem}
+.returnHead p,.returnBox>p{color:#466478;line-height:1.52;margin:.5rem 0}
+.returnHead+.returnHead{border-top:1px solid #dde6ee;padding-top:1rem;margin-top:1rem}
+.returnHead a{color:#005d82;font-size:.94rem;font-weight:600;text-decoration:underline}
+.returnHead label.primary{position:relative;overflow:hidden;cursor:pointer;display:inline-flex;align-items:center;gap:.55rem}
+.returnHead label.primary:focus-within{outline:3px solid #067399;outline-offset:4px}
+.returnHead input[type=file]{position:absolute;inset:0;opacity:0;width:100%;height:100%;cursor:pointer}
+.returnList{max-height:62vh;overflow:auto;border-block:1px solid #ccdde8;margin:1rem 0}
+.returnList>details{border-bottom:1px solid #e2eaf1;padding:.85rem}
+.returnList>details[open]{background:#f2f7fa}
+.returnList summary,.returnDetails summary{cursor:pointer;color:#0f5573;font-size:1rem}
+.returnList summary span{float:right;font-size:.91rem;color:#315467}
+.returnList fieldset{border:1px solid #bcced9;padding:1rem;border-radius:.5rem;min-width:0;margin:1rem 0}
+.returnList legend{font-weight:600}
+.returnList .teamFields label{font-size:.94rem;display:grid;gap:.4rem;min-width:0}
+.returnList .teamFields input,.returnList .teamFields select{padding:.65rem;border:1px solid #a9bfcd;border-radius:6px;color:#19374c;background:white;font:inherit;min-width:0;width:100%}
+.returnDetails{overflow-wrap:anywhere;margin:1rem 0}
+.returnDetails .engDiff dt,.returnDetails .engDiff dd,.returnBox .teamFeedback{font-size:.95rem;line-height:1.5}
+.returnDetails .engDiff dd{white-space:pre-wrap}
+.returnBox li{margin:.45rem 0}
+@media(max-width:640px){.returnList summary span{display:block;float:none;margin:.4rem 0}.returnHead label.primary{width:100%;justify-content:center}.returnBox{padding:.85rem}.returnList .teamFields{display:grid;grid-template-columns:1fr}}

@@ -1,0 +1,2180 @@
+{
+  "PS4": {
+    "file": "Demo-PS4.blend",
+    "origin": "New Blender model for the F22 demo",
+    "sources": [],
+    "parts": [
+      {
+        "name": "Guide quadrant",
+        "triangles": 292
+      },
+      {
+        "name": "Guide quadrant.001",
+        "triangles": 292
+      },
+      {
+        "name": "Guide quadrant.002",
+        "triangles": 292
+      },
+      {
+        "name": "Guide quadrant.003",
+        "triangles": 292
+      },
+      {
+        "name": "Guide quadrant.004",
+        "triangles": 292
+      },
+      {
+        "name": "Guide quadrant.005",
+        "triangles": 292
+      },
+      {
+        "name": "Guide quadrant.006",
+        "triangles": 292
+      },
+      {
+        "name": "Guide quadrant.007",
+        "triangles": 292
+      },
+      {
+        "name": "Guide shoe",
+        "triangles": 108
+      },
+      {
+        "name": "Guide shoe.001",
+        "triangles": 108
+      },
+      {
+        "name": "Guide shoe.002",
+        "triangles": 108
+      },
+      {
+        "name": "Guide shoe.003",
+        "triangles": 108
+      },
+      {
+        "name": "Guide web",
+        "triangles": 108
+      },
+      {
+        "name": "Guide web.001",
+        "triangles": 108
+      },
+      {
+        "name": "Guide web.002",
+        "triangles": 108
+      },
+      {
+        "name": "Guide web.003",
+        "triangles": 108
+      },
+      {
+        "name": "Guide web.004",
+        "triangles": 108
+      },
+      {
+        "name": "Guide web.005",
+        "triangles": 108
+      },
+      {
+        "name": "Guide web.006",
+        "triangles": 108
+      },
+      {
+        "name": "Guide web.007",
+        "triangles": 108
+      },
+      {
+        "name": "Lug",
+        "triangles": 108
+      },
+      {
+        "name": "Lug.001",
+        "triangles": 108
+      },
+      {
+        "name": "Lug.002",
+        "triangles": 108
+      },
+      {
+        "name": "Lug.003",
+        "triangles": 108
+      },
+      {
+        "name": "Lug.004",
+        "triangles": 108
+      },
+      {
+        "name": "Lug.005",
+        "triangles": 108
+      },
+      {
+        "name": "Lug.006",
+        "triangles": 108
+      },
+      {
+        "name": "Lug.007",
+        "triangles": 108
+      },
+      {
+        "name": "Lug.008",
+        "triangles": 108
+      },
+      {
+        "name": "Lug.009",
+        "triangles": 108
+      },
+      {
+        "name": "Lug.010",
+        "triangles": 108
+      },
+      {
+        "name": "Lug.011",
+        "triangles": 108
+      },
+      {
+        "name": "Lug.012",
+        "triangles": 108
+      },
+      {
+        "name": "Lug.013",
+        "triangles": 108
+      },
+      {
+        "name": "Lug.014",
+        "triangles": 108
+      },
+      {
+        "name": "Lug.015",
+        "triangles": 108
+      },
+      {
+        "name": "Quadrant fastener",
+        "triangles": 68
+      },
+      {
+        "name": "Quadrant fastener.001",
+        "triangles": 20
+      },
+      {
+        "name": "Quadrant fastener.002",
+        "triangles": 20
+      },
+      {
+        "name": "Quadrant fastener.003",
+        "triangles": 68
+      },
+      {
+        "name": "Quadrant fastener.004",
+        "triangles": 20
+      },
+      {
+        "name": "Quadrant fastener.005",
+        "triangles": 20
+      },
+      {
+        "name": "Quadrant fastener.006",
+        "triangles": 68
+      },
+      {
+        "name": "Quadrant fastener.007",
+        "triangles": 20
+      },
+      {
+        "name": "Quadrant fastener.008",
+        "triangles": 20
+      },
+      {
+        "name": "Quadrant fastener.009",
+        "triangles": 68
+      },
+      {
+        "name": "Quadrant fastener.010",
+        "triangles": 20
+      },
+      {
+        "name": "Quadrant fastener.011",
+        "triangles": 20
+      },
+      {
+        "name": "Quadrant fastener.012",
+        "triangles": 68
+      },
+      {
+        "name": "Quadrant fastener.013",
+        "triangles": 20
+      },
+      {
+        "name": "Quadrant fastener.014",
+        "triangles": 20
+      },
+      {
+        "name": "Quadrant fastener.015",
+        "triangles": 68
+      },
+      {
+        "name": "Quadrant fastener.016",
+        "triangles": 20
+      },
+      {
+        "name": "Quadrant fastener.017",
+        "triangles": 20
+      },
+      {
+        "name": "Quadrant fastener.018",
+        "triangles": 68
+      },
+      {
+        "name": "Quadrant fastener.019",
+        "triangles": 20
+      },
+      {
+        "name": "Quadrant fastener.020",
+        "triangles": 20
+      },
+      {
+        "name": "Quadrant fastener.021",
+        "triangles": 68
+      },
+      {
+        "name": "Quadrant fastener.022",
+        "triangles": 20
+      },
+      {
+        "name": "Quadrant fastener.023",
+        "triangles": 20
+      },
+      {
+        "name": "Slide liner",
+        "triangles": 108
+      },
+      {
+        "name": "Slide liner.001",
+        "triangles": 108
+      },
+      {
+        "name": "Slide liner.002",
+        "triangles": 108
+      },
+      {
+        "name": "Slide liner.003",
+        "triangles": 108
+      }
+    ]
+  },
+  "PA22": {
+    "file": "Demo-PA22.blend",
+    "origin": "New Blender model for the F22 demo",
+    "sources": [
+      "RA4_5_6_lock_full_washer.blend / RA5M12",
+      "RA4_5_6_lock_full_washer.blend / RA6M12"
+    ],
+    "parts": [
+      {
+        "name": "Bent foot",
+        "triangles": 164
+      },
+      {
+        "name": "Bent foot.001",
+        "triangles": 164
+      },
+      {
+        "name": "Bolt head",
+        "triangles": 20
+      },
+      {
+        "name": "Bolt head.001",
+        "triangles": 20
+      },
+      {
+        "name": "Fixing stud",
+        "triangles": 124
+      },
+      {
+        "name": "Fixing stud.001",
+        "triangles": 124
+      },
+      {
+        "name": "Foot",
+        "triangles": 496
+      },
+      {
+        "name": "Foot.001",
+        "triangles": 496
+      },
+      {
+        "name": "Illustrative removable liner",
+        "triangles": 516
+      },
+      {
+        "name": "RA5M12",
+        "triangles": 3622
+      },
+      {
+        "name": "RA5M12.001",
+        "triangles": 3622
+      },
+      {
+        "name": "RA6M12",
+        "triangles": 256
+      },
+      {
+        "name": "RA6M12.001",
+        "triangles": 256
+      },
+      {
+        "name": "Straight shank",
+        "triangles": 108
+      },
+      {
+        "name": "Straight shank.001",
+        "triangles": 108
+      },
+      {
+        "name": "Strap crown",
+        "triangles": 516
+      }
+    ]
+  },
+  "PAL": {
+    "file": "Demo-PAL.blend",
+    "origin": "New Blender model for the F22 demo",
+    "sources": [],
+    "parts": [
+      {
+        "name": "Bolt head",
+        "triangles": 20
+      },
+      {
+        "name": "Bolt head.001",
+        "triangles": 20
+      },
+      {
+        "name": "Bolt head.002",
+        "triangles": 20
+      },
+      {
+        "name": "Bolt head.003",
+        "triangles": 20
+      },
+      {
+        "name": "Bolt head.004",
+        "triangles": 20
+      },
+      {
+        "name": "Bolt head.005",
+        "triangles": 20
+      },
+      {
+        "name": "Bolt head.006",
+        "triangles": 20
+      },
+      {
+        "name": "Bolt head.007",
+        "triangles": 20
+      },
+      {
+        "name": "Casing flange",
+        "triangles": 108
+      },
+      {
+        "name": "Casing flange.001",
+        "triangles": 108
+      },
+      {
+        "name": "Casing flange.002",
+        "triangles": 108
+      },
+      {
+        "name": "Casing flange.003",
+        "triangles": 108
+      },
+      {
+        "name": "Guide base",
+        "triangles": 108
+      },
+      {
+        "name": "Hex nut",
+        "triangles": 20
+      },
+      {
+        "name": "Hex nut.001",
+        "triangles": 20
+      },
+      {
+        "name": "Hex nut.002",
+        "triangles": 20
+      },
+      {
+        "name": "Hex nut.003",
+        "triangles": 20
+      },
+      {
+        "name": "Hex nut.004",
+        "triangles": 20
+      },
+      {
+        "name": "Hex nut.005",
+        "triangles": 20
+      },
+      {
+        "name": "Hex nut.006",
+        "triangles": 20
+      },
+      {
+        "name": "Hex nut.007",
+        "triangles": 20
+      },
+      {
+        "name": "Radial guide",
+        "triangles": 108
+      },
+      {
+        "name": "Radial guide.001",
+        "triangles": 108
+      },
+      {
+        "name": "Radial guide.002",
+        "triangles": 108
+      },
+      {
+        "name": "Radial guide.003",
+        "triangles": 108
+      },
+      {
+        "name": "Radial guide.004",
+        "triangles": 108
+      },
+      {
+        "name": "Radial guide.005",
+        "triangles": 108
+      },
+      {
+        "name": "Radial guide.006",
+        "triangles": 108
+      },
+      {
+        "name": "Radial guide.007",
+        "triangles": 108
+      },
+      {
+        "name": "Shank",
+        "triangles": 68
+      },
+      {
+        "name": "Shank.001",
+        "triangles": 68
+      },
+      {
+        "name": "Shank.002",
+        "triangles": 68
+      },
+      {
+        "name": "Shank.003",
+        "triangles": 68
+      },
+      {
+        "name": "Shank.004",
+        "triangles": 68
+      },
+      {
+        "name": "Shank.005",
+        "triangles": 68
+      },
+      {
+        "name": "Shank.006",
+        "triangles": 68
+      },
+      {
+        "name": "Shank.007",
+        "triangles": 68
+      },
+      {
+        "name": "Split band",
+        "triangles": 516
+      },
+      {
+        "name": "Split band.001",
+        "triangles": 516
+      },
+      {
+        "name": "Split band.002",
+        "triangles": 516
+      },
+      {
+        "name": "Split band.003",
+        "triangles": 516
+      },
+      {
+        "name": "Split ear",
+        "triangles": 108
+      },
+      {
+        "name": "Split ear.001",
+        "triangles": 108
+      },
+      {
+        "name": "Split ear.002",
+        "triangles": 108
+      },
+      {
+        "name": "Split ear.003",
+        "triangles": 108
+      },
+      {
+        "name": "Split ear.004",
+        "triangles": 108
+      },
+      {
+        "name": "Split ear.005",
+        "triangles": 108
+      },
+      {
+        "name": "Split ear.006",
+        "triangles": 108
+      },
+      {
+        "name": "Split ear.007",
+        "triangles": 108
+      },
+      {
+        "name": "Split outer sleeve",
+        "triangles": 772
+      },
+      {
+        "name": "Split outer sleeve.001",
+        "triangles": 772
+      },
+      {
+        "name": "Support rail",
+        "triangles": 108
+      },
+      {
+        "name": "Support rail.001",
+        "triangles": 108
+      },
+      {
+        "name": "Washer",
+        "triangles": 92
+      },
+      {
+        "name": "Washer.001",
+        "triangles": 92
+      },
+      {
+        "name": "Washer.002",
+        "triangles": 92
+      },
+      {
+        "name": "Washer.003",
+        "triangles": 92
+      },
+      {
+        "name": "Washer.004",
+        "triangles": 92
+      },
+      {
+        "name": "Washer.005",
+        "triangles": 92
+      },
+      {
+        "name": "Washer.006",
+        "triangles": 92
+      },
+      {
+        "name": "Washer.007",
+        "triangles": 92
+      }
+    ]
+  },
+  "PTB": {
+    "file": "Demo-PTB.blend",
+    "origin": "New Blender model for the F22 demo",
+    "sources": [],
+    "parts": [
+      {
+        "name": "Base plate",
+        "triangles": 1660
+      },
+      {
+        "name": "Bolt head",
+        "triangles": 20
+      },
+      {
+        "name": "Bolt head.001",
+        "triangles": 20
+      },
+      {
+        "name": "Bolt head.002",
+        "triangles": 20
+      },
+      {
+        "name": "Bolt head.003",
+        "triangles": 20
+      },
+      {
+        "name": "Coped tubular post",
+        "triangles": 288
+      },
+      {
+        "name": "Curved pipe seat",
+        "triangles": 516
+      },
+      {
+        "name": "Foot weld",
+        "triangles": 288
+      },
+      {
+        "name": "Gusset",
+        "triangles": 8
+      },
+      {
+        "name": "Gusset.001",
+        "triangles": 8
+      },
+      {
+        "name": "Hex nut",
+        "triangles": 20
+      },
+      {
+        "name": "Hex nut.001",
+        "triangles": 20
+      },
+      {
+        "name": "Hex nut.002",
+        "triangles": 20
+      },
+      {
+        "name": "Hex nut.003",
+        "triangles": 20
+      },
+      {
+        "name": "Shank",
+        "triangles": 68
+      },
+      {
+        "name": "Shank.001",
+        "triangles": 68
+      },
+      {
+        "name": "Shank.002",
+        "triangles": 68
+      },
+      {
+        "name": "Shank.003",
+        "triangles": 68
+      },
+      {
+        "name": "Vent boss",
+        "triangles": 92
+      },
+      {
+        "name": "Vent opening",
+        "triangles": 92
+      },
+      {
+        "name": "Washer",
+        "triangles": 92
+      },
+      {
+        "name": "Washer.001",
+        "triangles": 92
+      },
+      {
+        "name": "Washer.002",
+        "triangles": 92
+      },
+      {
+        "name": "Washer.003",
+        "triangles": 92
+      }
+    ]
+  },
+  "TR": {
+    "file": "Demo-TR.blend",
+    "origin": "New Blender model for the F22 demo",
+    "sources": [],
+    "parts": [
+      {
+        "name": "Base plate",
+        "triangles": 1660
+      },
+      {
+        "name": "Bolt head",
+        "triangles": 20
+      },
+      {
+        "name": "Bolt head.001",
+        "triangles": 20
+      },
+      {
+        "name": "Bolt head.002",
+        "triangles": 20
+      },
+      {
+        "name": "Bolt head.003",
+        "triangles": 20
+      },
+      {
+        "name": "Bolt head.004",
+        "triangles": 20
+      },
+      {
+        "name": "Bolt head.005",
+        "triangles": 20
+      },
+      {
+        "name": "Bolt head.006",
+        "triangles": 20
+      },
+      {
+        "name": "Bolt head.007",
+        "triangles": 20
+      },
+      {
+        "name": "Bolt head.008",
+        "triangles": 20
+      },
+      {
+        "name": "Bolt head.009",
+        "triangles": 20
+      },
+      {
+        "name": "Bolt head.010",
+        "triangles": 20
+      },
+      {
+        "name": "Bolt head.011",
+        "triangles": 20
+      },
+      {
+        "name": "Coped tubular post",
+        "triangles": 288
+      },
+      {
+        "name": "Curved pipe seat",
+        "triangles": 516
+      },
+      {
+        "name": "Flange",
+        "triangles": 252
+      },
+      {
+        "name": "Flange.001",
+        "triangles": 252
+      },
+      {
+        "name": "Foot weld",
+        "triangles": 288
+      },
+      {
+        "name": "Hex nut",
+        "triangles": 20
+      },
+      {
+        "name": "Hex nut.001",
+        "triangles": 20
+      },
+      {
+        "name": "Hex nut.002",
+        "triangles": 20
+      },
+      {
+        "name": "Hex nut.003",
+        "triangles": 20
+      },
+      {
+        "name": "Hex nut.004",
+        "triangles": 20
+      },
+      {
+        "name": "Hex nut.005",
+        "triangles": 20
+      },
+      {
+        "name": "Hex nut.006",
+        "triangles": 20
+      },
+      {
+        "name": "Hex nut.007",
+        "triangles": 20
+      },
+      {
+        "name": "Hex nut.008",
+        "triangles": 20
+      },
+      {
+        "name": "Hex nut.009",
+        "triangles": 20
+      },
+      {
+        "name": "Hex nut.010",
+        "triangles": 20
+      },
+      {
+        "name": "Hex nut.011",
+        "triangles": 20
+      },
+      {
+        "name": "Isolation pad",
+        "triangles": 220
+      },
+      {
+        "name": "Neck",
+        "triangles": 124
+      },
+      {
+        "name": "Retention ring",
+        "triangles": 288
+      },
+      {
+        "name": "Retention ring.001",
+        "triangles": 288
+      },
+      {
+        "name": "Shank",
+        "triangles": 68
+      },
+      {
+        "name": "Shank.001",
+        "triangles": 68
+      },
+      {
+        "name": "Shank.002",
+        "triangles": 68
+      },
+      {
+        "name": "Shank.003",
+        "triangles": 68
+      },
+      {
+        "name": "Shank.004",
+        "triangles": 68
+      },
+      {
+        "name": "Shank.005",
+        "triangles": 68
+      },
+      {
+        "name": "Shank.006",
+        "triangles": 68
+      },
+      {
+        "name": "Shank.007",
+        "triangles": 68
+      },
+      {
+        "name": "Shank.008",
+        "triangles": 68
+      },
+      {
+        "name": "Shank.009",
+        "triangles": 68
+      },
+      {
+        "name": "Shank.010",
+        "triangles": 68
+      },
+      {
+        "name": "Shank.011",
+        "triangles": 68
+      },
+      {
+        "name": "Thermal break collar",
+        "triangles": 288
+      },
+      {
+        "name": "Washer",
+        "triangles": 92
+      },
+      {
+        "name": "Washer.001",
+        "triangles": 92
+      },
+      {
+        "name": "Washer.002",
+        "triangles": 92
+      },
+      {
+        "name": "Washer.003",
+        "triangles": 92
+      },
+      {
+        "name": "Washer.004",
+        "triangles": 92
+      },
+      {
+        "name": "Washer.005",
+        "triangles": 92
+      },
+      {
+        "name": "Washer.006",
+        "triangles": 92
+      },
+      {
+        "name": "Washer.007",
+        "triangles": 92
+      },
+      {
+        "name": "Washer.008",
+        "triangles": 92
+      },
+      {
+        "name": "Washer.009",
+        "triangles": 92
+      },
+      {
+        "name": "Washer.010",
+        "triangles": 92
+      },
+      {
+        "name": "Washer.011",
+        "triangles": 92
+      }
+    ]
+  },
+  "TB8": {
+    "file": "Demo-TB8.blend",
+    "origin": "New Blender model for the F22 demo",
+    "sources": [
+      "RA4_5_6_lock_full_washer.blend / RA5M12",
+      "RA4_5_6_lock_full_washer.blend / RA6M12"
+    ],
+    "parts": [
+      {
+        "name": "Beam flange",
+        "triangles": 108
+      },
+      {
+        "name": "Beam flange.001",
+        "triangles": 108
+      },
+      {
+        "name": "Beam flange.002",
+        "triangles": 108
+      },
+      {
+        "name": "Beam flange.003",
+        "triangles": 108
+      },
+      {
+        "name": "Beam web",
+        "triangles": 108
+      },
+      {
+        "name": "Beam web.001",
+        "triangles": 108
+      },
+      {
+        "name": "Bolt head",
+        "triangles": 20
+      },
+      {
+        "name": "Bolt head.001",
+        "triangles": 20
+      },
+      {
+        "name": "Bolt head.002",
+        "triangles": 20
+      },
+      {
+        "name": "Bolt head.003",
+        "triangles": 20
+      },
+      {
+        "name": "Cradle spine",
+        "triangles": 108
+      },
+      {
+        "name": "Curved pipe seat",
+        "triangles": 516
+      },
+      {
+        "name": "Hex nut",
+        "triangles": 20
+      },
+      {
+        "name": "Hex nut.001",
+        "triangles": 20
+      },
+      {
+        "name": "Hex nut.002",
+        "triangles": 20
+      },
+      {
+        "name": "Hex nut.003",
+        "triangles": 20
+      },
+      {
+        "name": "RA5M12",
+        "triangles": 3622
+      },
+      {
+        "name": "RA5M12.001",
+        "triangles": 3622
+      },
+      {
+        "name": "RA5M12.002",
+        "triangles": 3622
+      },
+      {
+        "name": "RA5M12.003",
+        "triangles": 3622
+      },
+      {
+        "name": "RA6M12",
+        "triangles": 256
+      },
+      {
+        "name": "RA6M12.001",
+        "triangles": 256
+      },
+      {
+        "name": "RA6M12.002",
+        "triangles": 256
+      },
+      {
+        "name": "RA6M12.003",
+        "triangles": 256
+      },
+      {
+        "name": "Rod ferrule",
+        "triangles": 20
+      },
+      {
+        "name": "Rod ferrule.001",
+        "triangles": 20
+      },
+      {
+        "name": "Shank",
+        "triangles": 68
+      },
+      {
+        "name": "Shank.001",
+        "triangles": 68
+      },
+      {
+        "name": "Shank.002",
+        "triangles": 68
+      },
+      {
+        "name": "Shank.003",
+        "triangles": 68
+      },
+      {
+        "name": "TB8 batten plate",
+        "triangles": 496
+      },
+      {
+        "name": "TB8 batten plate.001",
+        "triangles": 496
+      },
+      {
+        "name": "TB8 batten plate.002",
+        "triangles": 496
+      },
+      {
+        "name": "TB8 batten plate.003",
+        "triangles": 496
+      },
+      {
+        "name": "Tie rod",
+        "triangles": 124
+      },
+      {
+        "name": "Tie rod.001",
+        "triangles": 124
+      },
+      {
+        "name": "Washer",
+        "triangles": 92
+      },
+      {
+        "name": "Washer.001",
+        "triangles": 92
+      },
+      {
+        "name": "Washer.002",
+        "triangles": 92
+      },
+      {
+        "name": "Washer.003",
+        "triangles": 92
+      }
+    ]
+  },
+  "COUNTERWEIGHT": {
+    "file": "Demo-COUNTERWEIGHT.blend",
+    "origin": "New Blender model for the F22 demo",
+    "sources": [
+      "RA4_5_6_lock_full_washer.blend / RA5M12",
+      "RA4_5_6_lock_full_washer.blend / RA6M12"
+    ],
+    "parts": [
+      {
+        "name": "Bolt head",
+        "triangles": 20
+      },
+      {
+        "name": "Bolt head.001",
+        "triangles": 20
+      },
+      {
+        "name": "Bolt head.002",
+        "triangles": 20
+      },
+      {
+        "name": "Bolt head.003",
+        "triangles": 20
+      },
+      {
+        "name": "Bolt head.004",
+        "triangles": 20
+      },
+      {
+        "name": "Bolt head.005",
+        "triangles": 20
+      },
+      {
+        "name": "Counterweight disc",
+        "triangles": 480
+      },
+      {
+        "name": "Counterweight disc.001",
+        "triangles": 480
+      },
+      {
+        "name": "Counterweight disc.002",
+        "triangles": 480
+      },
+      {
+        "name": "Counterweight disc.003",
+        "triangles": 480
+      },
+      {
+        "name": "Counterweight disc.004",
+        "triangles": 480
+      },
+      {
+        "name": "Counterweight disc.005",
+        "triangles": 480
+      },
+      {
+        "name": "Counterweight disc.006",
+        "triangles": 480
+      },
+      {
+        "name": "Fulcrum plate",
+        "triangles": 108
+      },
+      {
+        "name": "Hex nut",
+        "triangles": 20
+      },
+      {
+        "name": "Hex nut.001",
+        "triangles": 20
+      },
+      {
+        "name": "Hex nut.002",
+        "triangles": 20
+      },
+      {
+        "name": "Hex nut.003",
+        "triangles": 20
+      },
+      {
+        "name": "Hex nut.004",
+        "triangles": 20
+      },
+      {
+        "name": "Hex nut.005",
+        "triangles": 20
+      },
+      {
+        "name": "Keeper",
+        "triangles": 20
+      },
+      {
+        "name": "Keeper.001",
+        "triangles": 20
+      },
+      {
+        "name": "Keeper.002",
+        "triangles": 20
+      },
+      {
+        "name": "Keeper.003",
+        "triangles": 20
+      },
+      {
+        "name": "Keeper.004",
+        "triangles": 20
+      },
+      {
+        "name": "Keeper.005",
+        "triangles": 20
+      },
+      {
+        "name": "Lever cheek",
+        "triangles": 108
+      },
+      {
+        "name": "Lever cheek.001",
+        "triangles": 108
+      },
+      {
+        "name": "Lower clevis",
+        "triangles": 108
+      },
+      {
+        "name": "Pivot ear",
+        "triangles": 108
+      },
+      {
+        "name": "Pivot ear.001",
+        "triangles": 108
+      },
+      {
+        "name": "Pivot pin",
+        "triangles": 140
+      },
+      {
+        "name": "Pivot pin.001",
+        "triangles": 140
+      },
+      {
+        "name": "Pivot pin.002",
+        "triangles": 140
+      },
+      {
+        "name": "RA5M12",
+        "triangles": 3622
+      },
+      {
+        "name": "RA5M12.001",
+        "triangles": 3622
+      },
+      {
+        "name": "RA5M12.002",
+        "triangles": 3622
+      },
+      {
+        "name": "RA6M12",
+        "triangles": 256
+      },
+      {
+        "name": "RA6M12.001",
+        "triangles": 256
+      },
+      {
+        "name": "RA6M12.002",
+        "triangles": 256
+      },
+      {
+        "name": "Retainer",
+        "triangles": 20
+      },
+      {
+        "name": "Rod adjuster",
+        "triangles": 288
+      },
+      {
+        "name": "Shank",
+        "triangles": 68
+      },
+      {
+        "name": "Shank.001",
+        "triangles": 68
+      },
+      {
+        "name": "Shank.002",
+        "triangles": 68
+      },
+      {
+        "name": "Shank.003",
+        "triangles": 68
+      },
+      {
+        "name": "Shank.004",
+        "triangles": 68
+      },
+      {
+        "name": "Shank.005",
+        "triangles": 68
+      },
+      {
+        "name": "Split band",
+        "triangles": 516
+      },
+      {
+        "name": "Split band.001",
+        "triangles": 516
+      },
+      {
+        "name": "Split ear",
+        "triangles": 108
+      },
+      {
+        "name": "Split ear.001",
+        "triangles": 108
+      },
+      {
+        "name": "Split ear.002",
+        "triangles": 108
+      },
+      {
+        "name": "Split ear.003",
+        "triangles": 108
+      },
+      {
+        "name": "Suspension rod",
+        "triangles": 124
+      },
+      {
+        "name": "Washer",
+        "triangles": 92
+      },
+      {
+        "name": "Washer.001",
+        "triangles": 92
+      },
+      {
+        "name": "Washer.002",
+        "triangles": 92
+      },
+      {
+        "name": "Washer.003",
+        "triangles": 92
+      },
+      {
+        "name": "Washer.004",
+        "triangles": 92
+      },
+      {
+        "name": "Washer.005",
+        "triangles": 92
+      },
+      {
+        "name": "Weight rod",
+        "triangles": 124
+      }
+    ]
+  },
+  "ANCHOR": {
+    "file": "Demo-ANCHOR.blend",
+    "origin": "New Blender model for the F22 demo",
+    "sources": [
+      "RA4_5_6_lock_full_washer.blend / RA5M12",
+      "RA4_5_6_lock_full_washer.blend / RA6M12"
+    ],
+    "parts": [
+      {
+        "name": "Bond layer cutaway",
+        "triangles": 340
+      },
+      {
+        "name": "Cone",
+        "triangles": 156
+      },
+      {
+        "name": "Curved pipe seat",
+        "triangles": 516
+      },
+      {
+        "name": "Expansion clip",
+        "triangles": 100
+      },
+      {
+        "name": "Expansion clip.001",
+        "triangles": 100
+      },
+      {
+        "name": "Expansion clip.002",
+        "triangles": 100
+      },
+      {
+        "name": "Mounting plate",
+        "triangles": 932
+      },
+      {
+        "name": "RA5M12",
+        "triangles": 3622
+      },
+      {
+        "name": "RA5M12.001",
+        "triangles": 3622
+      },
+      {
+        "name": "RA6M12",
+        "triangles": 256
+      },
+      {
+        "name": "RA6M12.001",
+        "triangles": 256
+      },
+      {
+        "name": "Resin end",
+        "triangles": 124
+      },
+      {
+        "name": "Seat rib",
+        "triangles": 108
+      },
+      {
+        "name": "Seat rib.001",
+        "triangles": 108
+      },
+      {
+        "name": "Stud",
+        "triangles": 124
+      },
+      {
+        "name": "Stud.001",
+        "triangles": 124
+      },
+      {
+        "name": "Thread",
+        "triangles": 218
+      },
+      {
+        "name": "Thread.001",
+        "triangles": 1616
+      },
+      {
+        "name": "Thread.002",
+        "triangles": 218
+      },
+      {
+        "name": "Thread.003",
+        "triangles": 3674
+      },
+      {
+        "name": "Wedge retainer",
+        "triangles": 288
+      }
+    ]
+  },
+  "HST": {
+    "file": "Demo-HST.blend",
+    "origin": "New Blender model for the F22 demo",
+    "sources": [
+      "RA4_5_6_lock_full_washer.blend / RA5M12",
+      "RA4_5_6_lock_full_washer.blend / RA6M12"
+    ],
+    "parts": [
+      {
+        "name": "Cone",
+        "triangles": 156
+      },
+      {
+        "name": "Cone.001",
+        "triangles": 156
+      },
+      {
+        "name": "Curved pipe seat",
+        "triangles": 516
+      },
+      {
+        "name": "Expansion clip",
+        "triangles": 100
+      },
+      {
+        "name": "Expansion clip.001",
+        "triangles": 100
+      },
+      {
+        "name": "Expansion clip.002",
+        "triangles": 100
+      },
+      {
+        "name": "Expansion clip.003",
+        "triangles": 100
+      },
+      {
+        "name": "Expansion clip.004",
+        "triangles": 100
+      },
+      {
+        "name": "Expansion clip.005",
+        "triangles": 100
+      },
+      {
+        "name": "Mounting plate",
+        "triangles": 932
+      },
+      {
+        "name": "RA5M12",
+        "triangles": 3622
+      },
+      {
+        "name": "RA5M12.001",
+        "triangles": 3622
+      },
+      {
+        "name": "RA6M12",
+        "triangles": 256
+      },
+      {
+        "name": "RA6M12.001",
+        "triangles": 256
+      },
+      {
+        "name": "Seat rib",
+        "triangles": 108
+      },
+      {
+        "name": "Seat rib.001",
+        "triangles": 108
+      },
+      {
+        "name": "Stud",
+        "triangles": 124
+      },
+      {
+        "name": "Stud.001",
+        "triangles": 124
+      },
+      {
+        "name": "Thread",
+        "triangles": 218
+      },
+      {
+        "name": "Thread.001",
+        "triangles": 1616
+      },
+      {
+        "name": "Thread.002",
+        "triangles": 218
+      },
+      {
+        "name": "Thread.003",
+        "triangles": 1616
+      },
+      {
+        "name": "Wedge retainer",
+        "triangles": 288
+      },
+      {
+        "name": "Wedge retainer.001",
+        "triangles": 288
+      }
+    ]
+  },
+  "HVA": {
+    "file": "Demo-HVA.blend",
+    "origin": "New Blender model for the F22 demo",
+    "sources": [
+      "RA4_5_6_lock_full_washer.blend / RA5M12",
+      "RA4_5_6_lock_full_washer.blend / RA6M12"
+    ],
+    "parts": [
+      {
+        "name": "Bond layer cutaway",
+        "triangles": 340
+      },
+      {
+        "name": "Bond layer cutaway.001",
+        "triangles": 340
+      },
+      {
+        "name": "Curved pipe seat",
+        "triangles": 516
+      },
+      {
+        "name": "Mounting plate",
+        "triangles": 932
+      },
+      {
+        "name": "RA5M12",
+        "triangles": 3622
+      },
+      {
+        "name": "RA5M12.001",
+        "triangles": 3622
+      },
+      {
+        "name": "RA6M12",
+        "triangles": 256
+      },
+      {
+        "name": "RA6M12.001",
+        "triangles": 256
+      },
+      {
+        "name": "Resin end",
+        "triangles": 124
+      },
+      {
+        "name": "Resin end.001",
+        "triangles": 124
+      },
+      {
+        "name": "Seat rib",
+        "triangles": 108
+      },
+      {
+        "name": "Seat rib.001",
+        "triangles": 108
+      },
+      {
+        "name": "Stud",
+        "triangles": 124
+      },
+      {
+        "name": "Stud.001",
+        "triangles": 124
+      },
+      {
+        "name": "Thread",
+        "triangles": 218
+      },
+      {
+        "name": "Thread.001",
+        "triangles": 3674
+      },
+      {
+        "name": "Thread.002",
+        "triangles": 218
+      },
+      {
+        "name": "Thread.003",
+        "triangles": 3674
+      }
+    ]
+  },
+  "HUC": {
+    "file": "Demo-HUC.blend",
+    "origin": "New Blender model for the F22 demo",
+    "sources": [
+      "RA4_5_6_lock_full_washer.blend / RA5M12",
+      "RA4_5_6_lock_full_washer.blend / RA6M12"
+    ],
+    "parts": [
+      {
+        "name": "Curved pipe seat",
+        "triangles": 516
+      },
+      {
+        "name": "Expansion cone",
+        "triangles": 140
+      },
+      {
+        "name": "Expansion cone.001",
+        "triangles": 140
+      },
+      {
+        "name": "Mounting plate",
+        "triangles": 932
+      },
+      {
+        "name": "RA5M12",
+        "triangles": 3622
+      },
+      {
+        "name": "RA5M12.001",
+        "triangles": 3622
+      },
+      {
+        "name": "RA6M12",
+        "triangles": 256
+      },
+      {
+        "name": "RA6M12.001",
+        "triangles": 256
+      },
+      {
+        "name": "Seat rib",
+        "triangles": 108
+      },
+      {
+        "name": "Seat rib.001",
+        "triangles": 108
+      },
+      {
+        "name": "Sleeve",
+        "triangles": 288
+      },
+      {
+        "name": "Sleeve band",
+        "triangles": 288
+      },
+      {
+        "name": "Sleeve band.001",
+        "triangles": 288
+      },
+      {
+        "name": "Sleeve band.002",
+        "triangles": 288
+      },
+      {
+        "name": "Sleeve band.003",
+        "triangles": 288
+      },
+      {
+        "name": "Sleeve band.004",
+        "triangles": 288
+      },
+      {
+        "name": "Sleeve band.005",
+        "triangles": 288
+      },
+      {
+        "name": "Sleeve.001",
+        "triangles": 288
+      },
+      {
+        "name": "Stud",
+        "triangles": 124
+      },
+      {
+        "name": "Stud.001",
+        "triangles": 124
+      },
+      {
+        "name": "Thread",
+        "triangles": 218
+      },
+      {
+        "name": "Thread.001",
+        "triangles": 218
+      },
+      {
+        "name": "Undercut segment",
+        "triangles": 128
+      },
+      {
+        "name": "Undercut segment.001",
+        "triangles": 128
+      },
+      {
+        "name": "Undercut segment.002",
+        "triangles": 128
+      },
+      {
+        "name": "Undercut segment.003",
+        "triangles": 128
+      },
+      {
+        "name": "Undercut segment.004",
+        "triangles": 128
+      },
+      {
+        "name": "Undercut segment.005",
+        "triangles": 128
+      },
+      {
+        "name": "Undercut segment.006",
+        "triangles": 128
+      },
+      {
+        "name": "Undercut segment.007",
+        "triangles": 128
+      }
+    ]
+  },
+  "HSL-TZ": {
+    "file": "Demo-HSL-TZ.blend",
+    "origin": "New Blender model for the F22 demo",
+    "sources": [
+      "RA4_5_6_lock_full_washer.blend / RA5M12",
+      "RA4_5_6_lock_full_washer.blend / RA6M12"
+    ],
+    "parts": [
+      {
+        "name": "Curved pipe seat",
+        "triangles": 516
+      },
+      {
+        "name": "Expansion cone",
+        "triangles": 140
+      },
+      {
+        "name": "Expansion cone.001",
+        "triangles": 140
+      },
+      {
+        "name": "Mounting plate",
+        "triangles": 932
+      },
+      {
+        "name": "RA5M12",
+        "triangles": 3622
+      },
+      {
+        "name": "RA5M12.001",
+        "triangles": 3622
+      },
+      {
+        "name": "RA6M12",
+        "triangles": 256
+      },
+      {
+        "name": "RA6M12.001",
+        "triangles": 256
+      },
+      {
+        "name": "Seat rib",
+        "triangles": 108
+      },
+      {
+        "name": "Seat rib.001",
+        "triangles": 108
+      },
+      {
+        "name": "Sleeve",
+        "triangles": 288
+      },
+      {
+        "name": "Sleeve band",
+        "triangles": 288
+      },
+      {
+        "name": "Sleeve band.001",
+        "triangles": 288
+      },
+      {
+        "name": "Sleeve band.002",
+        "triangles": 288
+      },
+      {
+        "name": "Sleeve band.003",
+        "triangles": 288
+      },
+      {
+        "name": "Sleeve band.004",
+        "triangles": 288
+      },
+      {
+        "name": "Sleeve band.005",
+        "triangles": 288
+      },
+      {
+        "name": "Sleeve segment",
+        "triangles": 128
+      },
+      {
+        "name": "Sleeve segment.001",
+        "triangles": 128
+      },
+      {
+        "name": "Sleeve segment.002",
+        "triangles": 128
+      },
+      {
+        "name": "Sleeve segment.003",
+        "triangles": 128
+      },
+      {
+        "name": "Sleeve segment.004",
+        "triangles": 128
+      },
+      {
+        "name": "Sleeve segment.005",
+        "triangles": 128
+      },
+      {
+        "name": "Sleeve segment.006",
+        "triangles": 128
+      },
+      {
+        "name": "Sleeve segment.007",
+        "triangles": 128
+      },
+      {
+        "name": "Sleeve.001",
+        "triangles": 288
+      },
+      {
+        "name": "Spacer",
+        "triangles": 288
+      },
+      {
+        "name": "Spacer.001",
+        "triangles": 288
+      },
+      {
+        "name": "Stud",
+        "triangles": 124
+      },
+      {
+        "name": "Stud.001",
+        "triangles": 124
+      },
+      {
+        "name": "Thread",
+        "triangles": 218
+      },
+      {
+        "name": "Thread.001",
+        "triangles": 218
+      }
+    ]
+  },
+  "SLIDE-BRONZE": {
+    "file": "Demo-SLIDE-BRONZE.blend",
+    "origin": "New Blender model for the F22 demo",
+    "sources": [],
+    "parts": [
+      {
+        "name": "Backing plate",
+        "triangles": 108
+      },
+      {
+        "name": "Bolt head",
+        "triangles": 20
+      },
+      {
+        "name": "Bolt head.001",
+        "triangles": 20
+      },
+      {
+        "name": "Bolt head.002",
+        "triangles": 20
+      },
+      {
+        "name": "Bolt head.003",
+        "triangles": 20
+      },
+      {
+        "name": "Bronze insert",
+        "triangles": 108
+      },
+      {
+        "name": "Curved pipe seat",
+        "triangles": 516
+      },
+      {
+        "name": "Edge retainer",
+        "triangles": 108
+      },
+      {
+        "name": "Edge retainer.001",
+        "triangles": 108
+      },
+      {
+        "name": "Hex nut",
+        "triangles": 20
+      },
+      {
+        "name": "Hex nut.001",
+        "triangles": 20
+      },
+      {
+        "name": "Hex nut.002",
+        "triangles": 20
+      },
+      {
+        "name": "Hex nut.003",
+        "triangles": 20
+      },
+      {
+        "name": "Load web",
+        "triangles": 108
+      },
+      {
+        "name": "Load web.001",
+        "triangles": 108
+      },
+      {
+        "name": "Load web.002",
+        "triangles": 108
+      },
+      {
+        "name": "Load web.003",
+        "triangles": 108
+      },
+      {
+        "name": "Lubrication port",
+        "triangles": 68
+      },
+      {
+        "name": "Lubrication port.001",
+        "triangles": 68
+      },
+      {
+        "name": "Lubrication port.002",
+        "triangles": 68
+      },
+      {
+        "name": "Polished mating plate",
+        "triangles": 108
+      },
+      {
+        "name": "Shank",
+        "triangles": 68
+      },
+      {
+        "name": "Shank.001",
+        "triangles": 68
+      },
+      {
+        "name": "Shank.002",
+        "triangles": 68
+      },
+      {
+        "name": "Shank.003",
+        "triangles": 68
+      },
+      {
+        "name": "Sole plate",
+        "triangles": 108
+      },
+      {
+        "name": "Tie plate",
+        "triangles": 108
+      },
+      {
+        "name": "Tie plate.001",
+        "triangles": 108
+      },
+      {
+        "name": "Washer",
+        "triangles": 92
+      },
+      {
+        "name": "Washer.001",
+        "triangles": 92
+      },
+      {
+        "name": "Washer.002",
+        "triangles": 92
+      },
+      {
+        "name": "Washer.003",
+        "triangles": 92
+      }
+    ]
+  },
+  "SLIDE-GRAPHITE": {
+    "file": "Demo-SLIDE-GRAPHITE.blend",
+    "origin": "New Blender model for the F22 demo",
+    "sources": [],
+    "parts": [
+      {
+        "name": "Backing plate",
+        "triangles": 108
+      },
+      {
+        "name": "Bolt head",
+        "triangles": 20
+      },
+      {
+        "name": "Bolt head.001",
+        "triangles": 20
+      },
+      {
+        "name": "Bolt head.002",
+        "triangles": 20
+      },
+      {
+        "name": "Bolt head.003",
+        "triangles": 20
+      },
+      {
+        "name": "Curved pipe seat",
+        "triangles": 516
+      },
+      {
+        "name": "Edge retainer",
+        "triangles": 108
+      },
+      {
+        "name": "Edge retainer.001",
+        "triangles": 108
+      },
+      {
+        "name": "Graphite insert",
+        "triangles": 108
+      },
+      {
+        "name": "Hex nut",
+        "triangles": 20
+      },
+      {
+        "name": "Hex nut.001",
+        "triangles": 20
+      },
+      {
+        "name": "Hex nut.002",
+        "triangles": 20
+      },
+      {
+        "name": "Hex nut.003",
+        "triangles": 20
+      },
+      {
+        "name": "Load web",
+        "triangles": 108
+      },
+      {
+        "name": "Load web.001",
+        "triangles": 108
+      },
+      {
+        "name": "Load web.002",
+        "triangles": 108
+      },
+      {
+        "name": "Load web.003",
+        "triangles": 108
+      },
+      {
+        "name": "Pad joint",
+        "triangles": 108
+      },
+      {
+        "name": "Pad joint.001",
+        "triangles": 108
+      },
+      {
+        "name": "Polished mating plate",
+        "triangles": 108
+      },
+      {
+        "name": "Shank",
+        "triangles": 68
+      },
+      {
+        "name": "Shank.001",
+        "triangles": 68
+      },
+      {
+        "name": "Shank.002",
+        "triangles": 68
+      },
+      {
+        "name": "Shank.003",
+        "triangles": 68
+      },
+      {
+        "name": "Sole plate",
+        "triangles": 108
+      },
+      {
+        "name": "Tie plate",
+        "triangles": 108
+      },
+      {
+        "name": "Tie plate.001",
+        "triangles": 108
+      },
+      {
+        "name": "Washer",
+        "triangles": 92
+      },
+      {
+        "name": "Washer.001",
+        "triangles": 92
+      },
+      {
+        "name": "Washer.002",
+        "triangles": 92
+      },
+      {
+        "name": "Washer.003",
+        "triangles": 92
+      }
+    ]
+  }
+}

@@ -1,0 +1,63 @@
+.bench{width:min(96vw,960px);border-radius:13px;max-height:92dvh;color:#102c48;background:#fff;overflow:hidden}
+.bench[open]{display:flex;flex-direction:column}
+.benchHead,.benchTabs,.benchLine,.checkline,.savedSet label,.coldList button{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.benchHead{padding:21px 28px;justify-content:space-between;background:#122e49;color:white;flex-wrap:nowrap}
+.benchHead small{color:#cee1f1;font-weight:550;overflow-wrap:anywhere}
+.bench .benchHead h2{color:#fff;margin:4px 0 0;font-size:1.55rem}
+.benchHead .icon{border:1px solid #7890a7;background:transparent;color:white}
+.benchHead .icon:hover{background:#304e69}
+.benchTabs{padding:0 28px;gap:24px;border-bottom:1px solid #d2dce4;background:#f4f7fa}
+.benchTabs button,.benchLine .outline,.benchLine .primary,.bench .primary,.bench .outline{display:inline-flex;align-items:center;gap:8px}
+.benchTabs button{padding:16px 1px;border-bottom:3px solid transparent;color:#3f5872;font-weight:650;font-size:.9rem}
+.benchTabs button[aria-pressed=true]{border-color:#f77119;color:#102c49}
+.benchTabs svg,.benchHead svg,.bench .outline svg,.bench .primary svg{width:18px;height:18px}
+.benchMain{padding:25px 28px 30px;overflow:auto;min-inline-size:0;min-height:0;overscroll-behavior:contain;margin:0;border:0}
+.bench .benchMain h3{font-size:1.13rem;margin:0}
+.bench .benchMain h3:not(:first-child){margin-top:25px}
+.bench .benchMain p{font-size:.89rem;line-height:1.57;margin:8px 0 16px;color:#465d71}
+.benchMain details{margin:16px 0 18px;border:1px solid #d3dee7;border-radius:8px;padding:12px 17px}
+.benchMain summary{font-weight:680;cursor:pointer;font-size:.92rem}
+.benchMain details[open] summary{margin-bottom:14px}
+.benchGrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:18px 0;align-items:end}
+.benchGrid .field{font-size:.84rem;gap:6px;overflow-wrap:anywhere}
+.benchGrid input,.benchGrid select,.benchFind{width:100%;padding:11px 12px;border:1px solid #c3d1dd;border-radius:6px;background:white;font-size:.91rem;box-shadow:none;min-width:0}
+.benchGrid select{padding-right:28px;appearance:none}
+.benchGrid .select{width:100%}
+.bench .benchGrid .select svg{position:absolute;right:10px;pointer-events:none}
+.benchMetric{font-size:.92rem;font-weight:650;padding:12px}
+.caseResult{border-left:3px solid #e7701c;padding:15px 18px;display:grid;justify-items:start;gap:7px;background:#f1f6fa;margin:16px 0;font-size:.89rem;line-height:1.5}
+.caseResult:empty{display:none}
+.benchLine,.checkline{margin:15px 0;gap:9px}
+.benchLine h3{margin-right:auto!important}
+.bench .outline,.bench .primary{font-size:.84rem;padding:10px 13px}
+.bench .primary{background:#163958;border-color:#163958}
+.bench .primary:not(:disabled):hover{background:#225780}
+.bench .reset{display:inline-flex;font-size:.84rem;align-items:center;gap:6px;color:#954013;font-weight:650}
+.bench .reset:hover{text-decoration:underline}
+.benchAlert,.benchStatus{padding:12px 28px;background:#fef1df;color:#813200;font-size:.89rem;font-weight:600;overflow-wrap:anywhere}
+.benchStatus{background:#e1f4f0;color:#115849}
+.coldList,.savedSet,.setRows,.bench .mapping{max-height:260px;overflow:auto}
+.coldList button,.savedSet label,.setRows>div{width:100%;text-align:left;justify-content:space-between;padding:13px 10px;border-top:1px solid #e2e9ee;font-size:.88rem;gap:10px;overflow-wrap:anywhere}
+.savedSet label{justify-content:flex-start;cursor:pointer}
+.coldList button:hover,.savedSet label:hover,.setRows>div:hover{background:#f2f6fa}
+.coldList button span:last-child{font-weight:680;color:#9b4207}
+.setRows>div{display:grid;align-items:center;grid-template-columns:auto minmax(90px,.55fr) 1.5fr 80px}
+.setRows{border:1px solid #dde4ec;max-height:350px;border-radius:6px}
+.setRows small{display:block;line-height:1.44;margin-top:4px}
+.setRows .setHold{background:#ffefe1;color:#8c3907}
+.checkline label{display:flex;gap:6px;align-items:center;font-size:.86rem}
+.bench input[type=checkbox]{accent-color:#12375b;width:16px;height:16px}
+@media(max-width:700px){
+ .benchHead{padding:17px}
+ .benchTabs{display:grid;grid-template-columns:1fr 1fr;gap:0 14px;padding:0 15px}
+ .benchTabs button{font-size:.82rem;padding:11px 1px}
+ .benchMain{padding:18px 16px}
+ .benchGrid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .benchMain details{padding:12px}
+ .setRows>div{grid-template-columns:22px 1fr auto}
+ .setRows>div>div:nth-child(3){grid-column:2/-1}
+ .setRows .reset{grid-area:1/3}
+ .benchLine h3{width:100%}
+ .benchLine .outline,.benchLine .primary{white-space:normal}
+}
+@media(max-width:430px){.benchGrid{grid-template-columns:1fr}.bench .benchHead h2{font-size:1.32rem}.bench .benchMain h3{font-size:1rem}.bench .outline{font-size:.8rem}}

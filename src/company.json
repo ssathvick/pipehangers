@@ -1,0 +1,165 @@
+{
+  "name": "Pipe Hangers & Supports Private Limited",
+  "intro": "Pipe Hangers & Supports (PHS) manufactures spring hangers, pipe supports and accessories in Tamil Nadu, India. The company supplies power plants, refineries, nuclear facilities and process plants in India and overseas.",
+  "sections": [
+    {
+      "title": "Our values",
+      "body": "We bring engineers, production teams and site specialists together to solve pipe support problems. Their experience shapes how we design products and improve manufacturing.",
+      "items": [
+        "Develop technical skills and leadership through teamwork.",
+        "Design products and services around customer needs.",
+        "Protect employees, respect local communities and act ethically."
+      ],
+      "url": "https://pipehangers.in/values.php",
+      "image": "our-people.jpg"
+    },
+    {
+      "title": "Manufacturing facilities",
+      "body": "Our teams work in Chennai and Thanjavur. The Thanjavur factory is in the SIDCO Industrial Estate at Nanjikottai, about 30 km from BHEL in Tiruchirappalli.",
+      "items": [
+        "Production planning, purchasing and contract management",
+        "CNC cutting, welding and surface preparation",
+        "Inspection, painting and packing"
+      ],
+      "url": "https://pipehangers.in/resources.php",
+      "image": "cnc-cutting.jpg"
+    },
+    {
+      "title": "Engineering services",
+      "body": "Our engineers help project teams design support arrangements and review existing installations.",
+      "items": [
+        "Pipe stress analysis and detailed support design",
+        "Surveys and inspections before commissioning",
+        "Training on pipe hangers and supports"
+      ],
+      "url": "https://pipehangers.in/other-services.php",
+      "image": "Other-Services2.jpg"
+    },
+    {
+      "title": "Site inspections",
+      "body": "The site team assesses spring supports from any manufacturer. Regular surveys help plant operators track corrosion, damage and changes in support position.",
+      "items": [
+        "Condition assessments of installed supports",
+        "Engineering review and load adjustment",
+        "Quality checks and inspection records"
+      ],
+      "url": "https://pipehangers.in/site-services.php",
+      "image": "site-services.jpg"
+    },
+    {
+      "title": "Quality assurance",
+      "body": "Our quality control team checks finished products against project requirements. We prepare inspection records for clients, consultants and third-party inspectors.",
+      "items": [
+        "Pipe support references include BS 3974, MSS SP-69 and MSS SP-89.",
+        "Piping references include B31.1 and B31.3.",
+        "We track supplier performance, product quality, delivery and customer satisfaction."
+      ],
+      "url": "https://pipehangers.in/quality.php",
+      "image": "liquid-penetrant-test.jpg"
+    },
+    {
+      "title": "Safety, health and environment",
+      "body": "Our environmental and workplace policy covers how we manufacture and supply products and services.",
+      "items": [
+        "Keep work areas clean and safe, and consider ergonomics.",
+        "Reduce waste and conserve natural resources.",
+        "Reduce the climate impact of our operations."
+      ],
+      "url": "https://pipehangers.in/safety.php",
+      "image": "welding.jpg"
+    }
+  ],
+  "contacts": [
+    {
+      "title": "Chennai corporate office",
+      "address": "Plot No. 29, Industrial Estate, Perungudi, Chennai 600 096, Tamil Nadu, India",
+      "phones": ["+91 44 2496 7711", "+91 44 2496 1003", "+91 94450 22643"],
+      "emails": ["sales@pipehangers.in"],
+      "url": "https://pipehangers.in/group-contact.php"
+    },
+    {
+      "title": "Thanjavur factory",
+      "address": "Plots 18–20, 22 and 23, SIDCO Industrial Estate, Nanjikottai, Thanjavur 613 006, Tamil Nadu, India",
+      "phones": ["+91 44 2496 7711"],
+      "emails": ["sales@pipehangers.in"],
+      "url": "https://pipehangers.in/manufacturing-contact.php"
+    },
+    {
+      "title": "New Delhi, India",
+      "address": "Sandeep Gupta, USG International",
+      "phones": [],
+      "emails": [],
+      "url": "https://pipehangers.in/sales-contact.php"
+    },
+    {
+      "title": "Pune, India",
+      "address": "P.J. Kale, A.P. Enterprises",
+      "phones": [],
+      "emails": [],
+      "url": "https://pipehangers.in/sales-contact.php"
+    },
+    {
+      "title": "Abu Dhabi, UAE",
+      "address": "Prabhu K A, Hatta Trading & Services Est.",
+      "phones": [],
+      "emails": ["ka.prabhu@hatta.ae"],
+      "url": "https://pipehangers.in/sales-contact.php"
+    },
+    {
+      "title": "Singapore",
+      "address": "Terence Lim, Kenson Enterprise Pte Ltd, Joo Koon",
+      "phones": [],
+      "emails": ["terence@kenson.com.sg"],
+      "url": "https://pipehangers.in/sales-contact.php"
+    },
+    {
+      "title": "Thailand",
+      "address": "Chaiwat, CAE Asia",
+      "phones": [],
+      "emails": ["chaiwat@caeasia.com"],
+      "url": "https://pipehangers.in/sales-contact.php"
+    },
+    {
+      "title": "Kuala Lumpur, Malaysia",
+      "address": "Halim Zainal Abidin, Olio Resources SDN BHD",
+      "phones": [],
+      "emails": [],
+      "url": "https://pipehangers.in/sales-contact.php"
+    },
+    {
+      "title": "Seoul, South Korea",
+      "address": "Jay Kim, KaRam Hynet Corp (KHC)",
+      "phones": [],
+      "emails": [],
+      "url": "https://pipehangers.in/sales-contact.php"
+    },
+    {
+      "title": "Muttrah, Oman",
+      "address": "Krishnakumar B, Sohar Industrial Supplies & Trading LLC",
+      "phones": [],
+      "emails": [],
+      "url": "https://pipehangers.in/sales-contact.php"
+    },
+    {
+      "title": "Hanoi, Vietnam",
+      "address": "Nguyen Thanh Dang, Business Promotion & Electrical Technical Services Co. Ltd.",
+      "phones": [],
+      "emails": [],
+      "url": "https://pipehangers.in/sales-contact.php"
+    },
+    {
+      "title": "Istanbul, Turkey",
+      "address": "Dimitrios Daniilidis, TOP ENERJI Ltd.",
+      "phones": [],
+      "emails": [],
+      "url": "https://pipehangers.in/sales-contact.php"
+    },
+    {
+      "title": "Athens, Greece",
+      "address": "Yannis Panagopoulos, 3D Consultancy Co.",
+      "phones": [],
+      "emails": [],
+      "url": "https://pipehangers.in/sales-contact.php"
+    }
+  ]
+}

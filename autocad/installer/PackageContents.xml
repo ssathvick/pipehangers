@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ApplicationPackage SchemaVersion="1.0" AutodeskProduct="AutoCAD" ProductType="Application"
+  Name="PHS Link for AutoCAD 2026" AppVersion="1.2.0"
+  Description="Synchronise PHS CAD components and private project revisions."
+  Author="Pipe Hangers &amp; Supports"
+  ProductCode="{AF7C3884-2788-4952-BEBA-0A02E9643EC4}"
+  UpgradeCode="{9F126CB8-2A65-42BD-BF4B-1470883E6099}">
+  <CompanyDetails Name="Pipe Hangers &amp; Supports" Url="https://pipehangers.co.in/" />
+  <Components>
+    <RuntimeRequirements OS="Win64" Platform="AutoCAD" SeriesMin="R25.1" SeriesMax="R25.1" />
+    <ComponentEntry AppName="PHSLink2026" AppType=".Net" Version="1.2.0"
+      ModuleName="./Contents/Windows/2026/1.2.0/PHSLink.dll" AppDescription="PHS Link"
+      LoadOnAutoCADStartup="True" LoadOnAppearance="False" LoadOnCommandInvocation="False" />
+  </Components>
+</ApplicationPackage>

@@ -1,0 +1,20 @@
+.demoTop{background:#0b3045;color:white;position:sticky;top:0;z-index:65;font-size:14px;line-height:1.45}
+.demoRibbon,.demoTools,.demoLabel,.demoRibbon a,.demoTools button,.demoTools a,.demoTools>div{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.demoRibbon{padding-block:10px;gap:6px 17px;color:#dbecf4}
+.demoLabel{color:#ffdc86}
+.demoLabel b{font-size:16px}
+.demoLabel span{color:#fff0cc;border:1px solid #947d4f;font-size:12px;letter-spacing:.05em;padding:2px 7px;border-radius:5px}
+.demoRibbon a{margin-left:auto;color:#fff;font-weight:600;text-decoration:underline;text-underline-offset:4px}
+.demoTools{justify-content:space-between;border-top:1px solid #ffffff30;padding-block:8px}
+.demoTools button,.demoTools a{background:transparent;font:inherit;color:white;font-weight:600;text-decoration:none;padding:8px 12px;border-radius:7px;border:1px solid transparent;cursor:pointer}
+.demoTools button{border-color:#ffffff47}
+.demoTools a[aria-current]{background:#dff6f3;color:#073948}
+.demoTools button:hover,.demoTools a:not([aria-current]):hover{background:#1c536d}
+@media(max-width:850px){
+ .demoRibbon>span{order:3;width:100%}
+ .demoTools>div{gap:3px;width:100%;justify-content:space-between}
+ .demoTools button,.demoTools a{font-size:12px;gap:4px;padding:7px 4px}
+ .demoTools>.demoLinks{justify-content:start;gap:4px 8px}
+ .demoTop{position:relative;font-size:13px}
+}
+@media print{.demoTop{position:static;color:#111}.demoTools,.demoRibbon a{display:none}.demoLabel,.demoRibbon,.demoLabel span{color:#111}}

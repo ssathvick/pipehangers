@@ -1,0 +1,128 @@
+.discover{width:min(92%,680px);border-radius:13px;margin:9dvh auto auto;max-height:83dvh;color:#102b47;overflow:hidden}
+.discover form{display:flex;align-items:center;gap:15px;border-bottom:1px solid #dae2ec;padding:17px 21px}
+.discover input{border:0;flex:1;min-width:0;background:none;box-shadow:none;padding:5px 0;font-size:1.05rem}
+.discover input:focus-visible{outline:none}
+.discover form:focus-within{border-color:#567394}
+.discover form button{display:grid;place-items:center;border-radius:50%;background:#f2f6f9;width:33px;height:33px}
+.discover form button svg{width:19px}
+.findBody{padding:4px 10px 16px;overflow-y:auto;max-height:calc(83dvh - 77px);overscroll-behavior:contain}
+.findBody>p{padding:14px}
+.findBody h3{margin:14px 12px 5px;text-transform:uppercase;letter-spacing:.09em;font-size:.75rem;color:#586d85;font-family:inherit}
+.findBody a,.findBody button{display:flex;align-items:center;text-align:left;width:100%;padding:11px 13px;gap:15px;font-weight:620;font-size:.95rem;border-radius:6px;overflow-wrap:anywhere}
+.findBody img{width:62px;height:46px;background:#eef3f7;object-fit:contain;border-radius:5px;flex:none}
+.findBody small,.insertPick small{display:block;font-size:.78rem;font-weight:500;margin-top:4px}
+.findBody a:hover,.findBody button:hover,.insertPick button:hover{background:#edf3f9}
+.findBody svg{width:19px;height:19px;color:#315275}
+.findBody .findAll{color:#a24306;font-size:.88rem}
+.compareNav{display:block;color:#153c63;margin:0 19px 20px;font-weight:620;font-size:.885rem}
+.compareNav:hover,.compareCard a:hover,.compareTitle:hover{text-decoration:underline;text-underline-offset:3px}
+.compareCard{display:flex;justify-content:space-between;align-items:center;gap:7px;flex-wrap:wrap;margin-top:13px;color:#53677d;font-size:.78rem;font-weight:550}
+.compareToggle{position:relative;z-index:2;display:inline-flex;align-items:center;justify-content:center;gap:4px;color:#173c65;padding:6px 8px 6px 5px;border-radius:5px;border:1px solid #cbd7df;font-size:.79rem;font-weight:650}
+.compareToggle svg{width:15px;height:15px}
+.compareToggle:hover{background:#f2f7fb;border-color:#a6b5c7}
+.compareToggle[aria-pressed=true]{color:#fff;background:#163859;border-color:#163859}
+.tray{position:sticky;bottom:0;z-index:6;padding:12px 0 calc(12px + env(safe-area-inset-bottom));background:#102b47;color:white;box-shadow:0 -8px 24px #0a213122}
+.tray>div,.trayChips,.trayChips button,.tray a,.compareTop,.copyLink{display:flex;align-items:center;gap:12px}
+.tray>div{justify-content:flex-end}
+.trayChips{margin-right:auto;flex-wrap:wrap}
+.tray button{font-size:.85rem}
+.trayChips button{padding:9px 12px;border:1px solid #ffffff44;border-radius:4px;font-weight:610}
+.tray .clearAll{color:#e3edf6;padding:8px}
+.tray a{background:#ff822e;color:#102135;font-size:.93rem;font-weight:710;border-radius:6px;padding:11px 17px;gap:7px}
+.tray a:hover{background:#ff9c5a}
+.compareTop{justify-content:space-between;flex-wrap:wrap;margin-bottom:26px}
+.compareTop p{margin-top:8px}
+.compareTop .buttons{margin:0}
+.compareTop .primary{background:#133356;box-shadow:none;border-color:#133356}
+.compareTop .primary:hover{background:#224972}
+.comparePage>.check{padding:0;border-top:0;margin:10px 0 16px;color:#334d65}
+.compareScroll{overflow-x:auto;border:1px solid #dae3ec;border-radius:10px;background:#fff;overscroll-behavior-x:contain}
+.comparePage table{width:100%;white-space:normal;table-layout:fixed;border-spacing:0;text-align:left;border-collapse:separate}
+.comparePage td,.comparePage th{text-align:left;white-space:normal;border-bottom:1px solid #dfe6ec;border-right:1px solid #dfe6ec;padding:17px 20px;font-size:.92rem;line-height:1.55;vertical-align:top;color:#354d65;overflow-wrap:anywhere}
+.comparePage tr>*:last-child{border-right:0}
+.comparePage tbody tr:last-child>*{border-bottom:0}
+.comparePage tr>th:first-child{width:155px;background:#f3f7fb;color:#1a364f;font-weight:650}
+.comparePage thead th:first-child{vertical-align:middle;font-weight:540;text-align:center;color:#5a7084}
+.comparePage thead th:first-child span{display:block;font-size:.78rem}
+.comparePage thead small{display:block;margin:10px 0 5px;color:#9a4209;font-weight:650}
+.compareTitle{color:#132d49;font-size:1.08rem;font-weight:735;text-align:left;line-height:1.32}
+.compareProduct{background:radial-gradient(white,#edf3f7);position:relative;height:190px;border-radius:8px}
+.removeCompare{width:31px;height:31px;border:1px solid #d2dee7;display:grid;place-items:center;position:absolute;right:8px;top:8px;border-radius:50%;background:white;z-index:4}
+.comparePage td>a:not(.outline){color:#174d7f;text-decoration:underline;text-underline-offset:4px}
+.comparePage td .outline{display:inline-flex}
+.insertPick{margin-top:30px}
+.insertPick h2{font-size:1.29rem;margin-bottom:12px}
+.insertPick .search{height:49px;max-width:480px;margin:0 0 16px}
+.insertPick>div:last-child{display:grid;grid-template-columns:repeat(auto-fill,minmax(245px,1fr));gap:10px}
+.insertPick button{text-align:left;display:flex;align-items:center;gap:13px;background:#fff;border:1px solid #d0dce5;border-radius:6px;font-size:.88rem;line-height:1.3;font-weight:620;padding:14px}
+.insertPick button svg{color:#ac4c0f;width:18px}
+.comparePage .conditionRow{display:table-row}
+.comparePage .conditionRow td{background:#eef4fa}
+.conditionRow form{display:flex;align-items:end;gap:14px;flex-wrap:wrap}
+.conditionRow strong{margin-right:auto;align-self:center;color:#143352;font-size:1rem}
+.conditionRow label{font-size:.78rem;font-weight:640;display:grid;gap:4px}
+.conditionRow span{position:relative;display:flex;align-items:center}
+.conditionRow span svg{position:absolute;right:8px;pointer-events:none}
+.conditionRow input,.conditionRow select{width:106px;height:40px;border-radius:5px;background:#fff;border:1px solid #b4c4d5;font-size:.88rem;padding:8px 10px;appearance:none}
+.conditionRow button.primary{height:40px;background:#123557;border:0;font-size:.83rem;color:#fff;padding:10px 15px}
+.conditionRow p{font-size:.8rem;line-height:1.55;margin:12px 0 0}
+.checkedSizes small{display:block;margin-top:5px}
+.checkedSizes strong,.checkedSizes button{font-weight:740;color:#9f4206}
+.checkedSizes div,.checkedSizes button{margin-top:8px;margin-bottom:6px}
+.checkedSizes a{font-size:.87em}
+.compareNote{font-size:.86rem}
+.copyLink{margin:15px 0 20px;flex-wrap:wrap;font-size:.9rem}
+.copyLink input{padding:10px;background:white;border:1px solid #a3b3c3;border-radius:5px;width:min(100%,530px)}
+@media(max-width:890px){
+ .discover{margin-top:4dvh}
+ .discover form{gap:9px;padding-inline:12px}
+ .discover input{font-size:.89rem}
+ .comparePage.inside{padding-top:30px}
+ .compareTop .buttons{gap:8px}
+ .compareTop .buttons>*{padding:9px 10px;font-size:.79rem}
+ .comparePage table{min-width:0!important;display:block}
+ .comparePage tbody,.comparePage thead{display:block}
+ .comparePage tr{display:grid;grid-auto-flow:column;grid-template-columns:1fr;grid-template-rows:auto auto}
+ .comparePage tr:has(>:nth-child(3)){grid-template-columns:repeat(2,minmax(0,1fr))}
+ .comparePage tr:has(>:nth-child(4)){grid-template-columns:repeat(3,minmax(0,1fr))}
+ .comparePage tr>th:first-child{width:auto;grid-column:1/-1;grid-row:1;padding:8px 12px;border-right:0}
+ .comparePage .conditionRow{display:block}
+ .conditionRow form{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+ .conditionRow strong{grid-column:1/-1}
+ .conditionRow input,.conditionRow select{width:100%;min-width:0}
+ .comparePage .conditionRow td{display:block;padding:15px}
+ .comparePage tr>*:not(:first-child){grid-row:2;min-width:0;padding:12px 9px;font-size:.8rem}
+ .comparePage thead tr>th:first-child{display:none}
+ .comparePage .compareTop .buttons{display:grid;grid-template-columns:1fr 1fr;width:100%}
+ .comparePage thead tr{grid-template-rows:0 auto}
+ .compareTitle{font-size:.87rem}
+ .compareProduct{height:112px}
+ .comparePage td .outline{font-size:.79rem;white-space:normal;padding:8px;text-align:center}
+ .comparePage td .outline svg,.compareProduct .tag3d{display:none}
+ .removeCompare{top:-9px;right:-7px}
+ .tray>div{flex-wrap:wrap;gap:7px}
+ .tray .trayChips{gap:6px}
+ .trayChips button{gap:3px;font-size:.74rem;padding:8px 5px}
+ .tray a{font-size:.81rem;padding:9px 11px}
+ .tray button.clearAll{padding:6px}
+}
+@media(max-width:500px){
+ .tray .trayChips{width:100%}
+ .tray>div{justify-content:space-between}
+ .comparePage tr>*:not(:first-child){padding:11px 7px;font-size:.78rem}
+ .compareTitle{font-size:.8rem}
+ .compareProduct{height:90px}
+ .comparePage thead small{font-size:.73rem}
+}
+@media print{
+ .tray,.comparePage .noprint,.copyLink,.comparePage .check,.removeCompare,.compareProduct .tag3d{display:none!important}
+ .comparePage table{min-width:0!important;display:table}
+ .comparePage thead{display:table-header-group}
+ .comparePage tbody{display:table-row-group}
+ .comparePage tr{display:table-row;break-inside:avoid}
+ .comparePage td,.comparePage th,.comparePage tr>*:not(:first-child){font-size:9pt;padding:6px}
+ .comparePage tr>th:first-child{width:100px}
+ .comparePage thead tr>th:first-child{display:table-cell}
+ .compareProduct{height:115px}
+ .compareScroll{overflow:visible}
+}

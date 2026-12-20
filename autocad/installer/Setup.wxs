@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Wix xmlns="http://wixtoolset.org/schemas/v4/wxs">
+  <Package Name="PHS Link for AutoCAD 2026" Manufacturer="Pipe Hangers &amp; Supports"
+    Version="1.2.0" Language="1033" Scope="perMachine" InstallerVersion="500"
+    ProductCode="{AF7C3884-2788-4952-BEBA-0A02E9643EC4}"
+    UpgradeCode="{9F126CB8-2A65-42BD-BF4B-1470883E6099}">
+    <MajorUpgrade DowngradeErrorMessage="A newer version of PHS Link for AutoCAD 2026 is already installed." Schedule="afterInstallInitialize" />
+    <WixVariable Id="WixUIDialogBmp" Value="installer/Welcome.bmp" />
+    <WixVariable Id="WixUIBannerBmp" Value="installer/Banner.bmp" />
+    <Icon Id="Brand.ico" SourceFile="installer/Brand.ico"/>
+    <Property Id="ARPPRODUCTICON" Value="Brand.ico" />
+    <MediaTemplate EmbedCab="yes" />
+    <Launch Condition="Installed OR VersionNT64" Message="Use a 64-bit Windows computer with AutoCAD 2026." />
+    <Property Id="ARPURLINFOABOUT" Value="https://pipehangers.co.in/#cad" />
+    <Property Id="ARPNOMODIFY" Value="1" />
+    <Property Id="WIXUI_EXITDIALOGOPTIONALTEXT" Value="Start AutoCAD 2026 and open a drawing. Select the PHS Link ribbon tab. Use About to verify loading and Connect to link a project." />
+    <StandardDirectory Id="ProgramFiles64Folder">
+      <Directory Id="AutodeskFolder" Name="Autodesk">
+        <Directory Id="PluginsFolder" Name="ApplicationPlugins">
+          <Directory Id="BundleFolder" Name="PHSLink.bundle">
+            <Component Id="Manifest" Guid="{8EA5D184-7CED-4433-AEC9-38F29F87884F}">
+              <File Id="ManifestFile" Source="installer/PackageContents.xml" KeyPath="yes"/>
+            </Component>
+            <Directory Id="ContentFolder" Name="Contents">
+              <Component Id="Guide" Guid="{E9A476CD-95C4-48DE-A35B-918FF0E5CCDE}">
+                <File Id="UserGuide" Source="README.md" Name="PHS Link guide.txt" KeyPath="yes" />
+              </Component>
+              <Directory Id="WinFolder" Name="Windows">
+                <Directory Id="ReleaseFolder" Name="2026">
+                  <Directory Id="VersionFolder" Name="1.2.0">
+                    <Component Id="Connector" Guid="{B483F4A3-CCF5-471D-B33C-A2FA66BA548B}">
+                      <File Id="Plugin" Source="bin/Release/net8.0-windows/PHSLink.dll" KeyPath="yes" Checksum="yes" />
+                    </Component>
+                  </Directory>
+                </Directory>
+              </Directory>
+            </Directory>
+          </Directory>
+        </Directory>
+      </Directory>
+    </StandardDirectory>
+    <Feature Id="PHSLink" Title="PHS Link" Level="1">
+      <ComponentRef Id="Connector" /><ComponentRef Id="Guide" /><ComponentRef Id="Manifest" />
+    </Feature>
+    <UI>
+      <TextStyle Id="WixUI_Font_Normal" FaceName="Segoe UI" Size="8" />
+      <TextStyle Id="WixUI_Font_Bigger" FaceName="Segoe UI" Size="12" />
+      <TextStyle Id="WixUI_Font_Title" FaceName="Segoe UI" Size="9" Bold="yes" />
+      <Property Id="DefaultUIFont" Value="WixUI_Font_Normal" />
+      <DialogRef Id="ErrorDlg" /><DialogRef Id="FatalError" /><DialogRef Id="FilesInUse" />
+      <DialogRef Id="MsiRMFilesInUse" /><DialogRef Id="PrepareDlg" /><DialogRef Id="ProgressDlg" />
+      <DialogRef Id="ResumeDlg" /><DialogRef Id="UserExit" /><DialogRef Id="WelcomeDlg" />
+      <DialogRef Id="VerifyReadyDlg" /><DialogRef Id="MaintenanceWelcomeDlg" />
+      <DialogRef Id="MaintenanceTypeDlg" /><DialogRef Id="ExitDialog" />
+      <Publish Dialog="WelcomeDlg" Control="Next" Event="NewDialog" Value="VerifyReadyDlg" />
+      <Publish Dialog="VerifyReadyDlg" Control="Back" Event="NewDialog" Value="WelcomeDlg" Condition="NOT Installed" />
+      <Publish Dialog="VerifyReadyDlg" Control="Back" Event="NewDialog" Value="MaintenanceTypeDlg" Condition="Installed" />
+      <Publish Dialog="MaintenanceWelcomeDlg" Control="Next" Event="NewDialog" Value="MaintenanceTypeDlg" />
+      <Publish Dialog="MaintenanceTypeDlg" Control="RepairButton" Event="NewDialog" Value="VerifyReadyDlg" />
+      <Publish Dialog="MaintenanceTypeDlg" Control="RemoveButton" Event="NewDialog" Value="VerifyReadyDlg" />
+      <Publish Dialog="MaintenanceTypeDlg" Control="Back" Event="NewDialog" Value="MaintenanceWelcomeDlg" />
+      <Publish Dialog="ExitDialog" Control="Finish" Event="EndDialog" Value="Return" Order="999" />
+    </UI>
+    <UIRef Id="WixUI_Common" />
+  </Package>
+</Wix>

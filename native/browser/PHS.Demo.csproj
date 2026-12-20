@@ -1,0 +1,30 @@
+<Project Sdk="Microsoft.NET.Sdk.WebAssembly">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <OutputType>Exe</OutputType>
+    <StartupObject>DemoBridge</StartupObject>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <InvariantGlobalization>true</InvariantGlobalization>
+    <WasmEnableWebcil>true</WasmEnableWebcil>
+    <WasmBuildNative>false</WasmBuildNative>
+    <CompressionEnabled>false</CompressionEnabled>
+    <TrimMode>partial</TrimMode>
+    <NuGetAudit>false</NuGetAudit>
+    <DefineConstants>$(DefineConstants);PHS_BROWSER</DefineConstants>
+  </PropertyGroup>
+  <ItemGroup>
+    <TrimmerRootAssembly Include="PHS.Demo" />
+    <EmbeddedResource WithCulture="false" Include="../geometry/library.json" LogicalName="PHS.illustrations.json"/>
+    <EmbeddedResource WithCulture="false" Include="../geometry/demo-seats.json" LogicalName="PHS.demo-seats.json"/>
+    <EmbeddedResource WithCulture="false" Include="../geometry/frame-mounts.json" LogicalName="PHS.frame-mounts.json"/>
+    <EmbeddedResource WithCulture="false" Include="../geometry/tour.bin.gz" LogicalName="PHS.tour.bin.gz"/>
+    <EmbeddedResource WithCulture="false" Include="../geometry/family-art.bin.gz" LogicalName="PHS.family-art.bin.gz"/>
+    <EmbeddedResource WithCulture="false" Include="../geometry/catalogue-art.bin.gz" LogicalName="PHS.catalogue-art.bin.gz"/>
+    <EmbeddedResource WithCulture="false" Include="../geometry/library.bin.gz" LogicalName="PHS.products.bin.gz"/>
+    <EmbeddedResource WithCulture="false" Include="../geometry/bases.csv" LogicalName="PHS.bases.csv"/>
+    <EmbeddedResource WithCulture="false" Include="../geometry/contacts.csv" LogicalName="PHS.contacts.csv"/>
+    <EmbeddedResource WithCulture="false" Include="../geometry/demo-sizes.csv" LogicalName="PHS.demo-sizes.csv"/>
+    <EmbeddedResource WithCulture="false" Include="../geometry/clamps.csv" LogicalName="PHS.clamps.csv"/>
+    <Compile Exclude="../simulations/Wire.cs" Include="../simulations/*.cs;../Shared/Geometry.cs;../Shared/Mounting.cs;../Shared/Interfaces.cs;../Shared/DemoMounts.cs;../Shared/CatalogueTour.cs;../Shared/DemoFittings.cs;../Shared/Connections.cs;../Shared/Transport.cs;../Shared/Managed.cs;../Shared/Sync.cs;../Shared/Store.cs;../Adapters/*.cs;../Plant3D/Assembly.cs"/>
+  </ItemGroup>
+</Project>

@@ -1,0 +1,15 @@
+{
+ "PCS A-50": "Seat A does not clear the listed insulation and pipe. Verify the saddle section.",
+ "PCS B-32": "Seat A does not clear the listed insulation and pipe. Verify the saddle section.",
+ "PCS C-500": "The catalogue roller axis falls inside the seat. Confirm dimensions B and C with PHS.",
+ "PR2-100": "The printed minimum height exceeds the maximum. Confirm both settings.",
+ "PR2-450": "Roller and stand envelopes conflict. Confirm the mating roller code and mounting.",
+ "PR2-500": "Roller and stand envelopes conflict. Confirm the mating roller code and mounting.",
+ "PR2-600": "Roller and stand envelopes conflict. Confirm the mating roller code and mounting.",
+ "PR2-750": "Roller and stand envelopes conflict. Confirm the mating roller code and mounting.",
+ "PR2-900": "Roller and stand envelopes conflict. Confirm the mating roller code and mounting.",
+ "PR2-1050": "No matching roller dimensions. Supply the approved assembly drawing.",
+ "PR2-1200": "No matching roller dimensions. Supply the approved assembly drawing.",
+ "PR4-25": "Roller waist is outside the shaft and end diameter limits. Confirm the profile and OD.",
+ "PR4-32": "Roller waist is outside the shaft and end diameter limits. Confirm the profile and OD."
+}

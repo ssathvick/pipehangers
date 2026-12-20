@@ -1,0 +1,1784 @@
+{
+ "VS": {
+  "hash": "7df6aa9fa5d6075d",
+  "min": [
+   -87,
+   -68.5,
+   -64.16667175292969
+  ],
+  "max": [
+   87,
+   68.5,
+   474.1499938964844
+  ],
+  "od": 114.3,
+  "lag": 0,
+  "vertical": false,
+  "category": "Spring supports",
+  "contact": "Via clamp"
+ },
+ "H1": {
+  "hash": "dbb52c23fc1c0c08",
+  "min": [
+   -146,
+   -93.5,
+   -64.16667175292969
+  ],
+  "max": [
+   306,
+   93.5,
+   372.1499938964844
+  ],
+  "od": 114.3,
+  "lag": 0,
+  "vertical": false,
+  "category": "Spring supports",
+  "contact": "Via clamp"
+ },
+ "VSF": {
+  "hash": "e253bd3a7ce43eea",
+  "min": [
+   -95,
+   -77,
+   -366.6499938964844
+  ],
+  "max": [
+   95,
+   77,
+   -29.09553337097168
+  ],
+  "od": 114.3,
+  "lag": 0,
+  "vertical": false,
+  "category": "Spring supports",
+  "contact": "Via saddle"
+ },
+ "VSH": {
+  "hash": "1a2791acdfa94902",
+  "min": [
+   -130,
+   -77,
+   -366.6499938964844
+  ],
+  "max": [
+   130,
+   77,
+   -29.09553337097168
+  ],
+  "od": 114.3,
+  "lag": 0,
+  "vertical": false,
+  "category": "Spring supports",
+  "contact": "Via saddle"
+ },
+ "V1": {
+  "hash": "99e6a1a5c602e288",
+  "min": [
+   -88,
+   -65.5,
+   -64.16667175292969
+  ],
+  "max": [
+   87.20525360107422,
+   65.5,
+   477.7557373046875
+  ],
+  "od": 114.3,
+  "lag": 0,
+  "vertical": false,
+  "category": "Spring supports",
+  "contact": "Via clamp"
+ },
+ "HFMT": {
+  "hash": "6af2d3bbb1d65261",
+  "min": [
+   -481,
+   -93.5,
+   -332.1499938964844
+  ],
+  "max": [
+   95,
+   93.5,
+   -29.09553337097168
+  ],
+  "od": 114.3,
+  "lag": 0,
+  "vertical": false,
+  "category": "Spring supports",
+  "contact": "Via saddle"
+ },
+ "VU1": {
+  "hash": "186e7b3ad072157a",
+  "min": [
+   -84.02999877929688,
+   -57.5,
+   -64.16667175292969
+  ],
+  "max": [
+   180,
+   57.5,
+   474.614013671875
+  ],
+  "od": 114.3,
+  "lag": 0,
+  "vertical": false,
+  "category": "Spring supports",
+  "contact": "Via clamp"
+ },
+ "VSG": {
+  "hash": "3b11a670effd1443",
+  "min": [
+   -258,
+   -77,
+   -197.64999389648438
+  ],
+  "max": [
+   258,
+   77,
+   197.35000610351562
+  ],
+  "od": 114.3,
+  "lag": 0,
+  "vertical": false,
+  "category": "Spring supports",
+  "contact": "Via saddle"
+ },
+ "VU2": {
+  "hash": "47eda9c8bbed5afb",
+  "min": [
+   -84.02999877929688,
+   -57.5,
+   -64.16667175292969
+  ],
+  "max": [
+   180,
+   57.5,
+   474.614013671875
+  ],
+  "od": 114.3,
+  "lag": 0,
+  "vertical": false,
+  "category": "Spring supports",
+  "contact": "Via clamp"
+ },
+ "VUB": {
+  "hash": "3f63cd7e09caa456",
+  "min": [
+   -130,
+   -77,
+   -366.6499938964844
+  ],
+  "max": [
+   130,
+   77,
+   -29.09553337097168
+  ],
+  "od": 114.3,
+  "lag": 0,
+  "vertical": false,
+  "category": "Spring supports",
+  "contact": "Via saddle"
+ },
+ "RS": {
+  "hash": "73439e89478044d6",
+  "min": [
+   -65.33912658691406,
+   -75,
+   -88.53221130371094
+  ],
+  "max": [
+   519.0335083007812,
+   75,
+   88.53221130371094
+  ],
+  "od": 114.3,
+  "lag": 0,
+  "vertical": false,
+  "category": "Restraints",
+  "contact": "Via clamp"
+ },
+ "HS": {
+  "hash": "342b7801b785c469",
+  "min": [
+   -88.53221130371094,
+   -75,
+   -65.33912658691406
+  ],
+  "max": [
+   88.53221130371094,
+   75,
+   598.2735595703125
+  ],
+  "od": 114.3,
+  "lag": 0,
+  "vertical": false,
+  "category": "Restraints",
+  "contact": "Pipe attachment"
+ },
+ "SWB": {
+  "hash": "b3d8a674c0e78067",
+  "min": [
+   -64.16667175292969,
+   -61.5,
+   -84.02999877929688
+  ],
+  "max": [
+   426.0899963378906,
+   61.5,
+   84.02999877929688
+  ],
+  "od": 114.3,
+  "lag": 0,
+  "vertical": false,
+  "category": "Restraints",
+  "contact": "Via clamp"
+ },
+ "RSA": {
+  "hash": "d9b5e28af5d222d0",
+  "min": [
+   -64.16667175292969,
+   -61.5,
+   -84.02999877929688
+  ],
+  "max": [
+   318.0899963378906,
+   61.5,
+   84.02999877929688
+  ],
+  "od": 114.3,
+  "lag": 0,
+  "vertical": false,
+  "category": "Restraints",
+  "contact": "Via clamp"
+ },
+ "RWC": {
+  "hash": "5a74ddc55680a3b2",
+  "min": [
+   -64.16667175292969,
+   -41,
+   -84.02999877929688
+  ],
+  "max": [
+   245.14999389648438,
+   41,
+   84.02999877929688
+  ],
+  "od": 114.3,
+  "lag": 0,
+  "vertical": false,
+  "category": "Restraints",
+  "contact": "Via clamp"
+ },
+ "RY3": {
+  "hash": "328d7463ee4629bc",
+  "min": [
+   -87.5,
+   -12,
+   -62.16721725463867
+  ],
+  "max": [
+   87.5,
+   12,
+   159
+  ],
+  "od": 114.3,
+  "lag": 0,
+  "vertical": false,
+  "category": "Restraints",
+  "contact": "Pipe attachment"
+ },
+ "RY4": {
+  "hash": "c32a3fe61f6839e1",
+  "min": [
+   -110.5,
+   -18,
+   -62.16721725463867
+  ],
+  "max": [
+   110.5,
+   18,
+   158
+  ],
+  "od": 114.3,
+  "lag": 0,
+  "vertical": false,
+  "category": "Restraints",
+  "contact": "Pipe attachment"
+ },
+ "RP5": {
+  "hash": "b879abefc9c055a6",
+  "min": [
+   -62.16721725463867,
+   -25,
+   -75.64999389648438
+  ],
+  "max": [
+   62.16721725463867,
+   25,
+   155
+  ],
+  "od": 114.3,
+  "lag": 0,
+  "vertical": false,
+  "category": "Restraints",
+  "contact": "Pipe attachment"
+ },
+ "STRUT-RISER": {
+  "hash": "3afe1b5d620b820f",
+  "min": [
+   -65.33912658691406,
+   -88.53221130371094,
+   -75
+  ],
+  "max": [
+   492.7735290527344,
+   88.53221130371094,
+   75
+  ],
+  "od": 114.3,
+  "lag": 0,
+  "vertical": true,
+  "category": "Restraints",
+  "contact": "Via clamp"
+ },
+ "STRUT-SS": {
+  "hash": "b3f0f2d314d61804",
+  "min": [
+   -88.53221130371094,
+   -75,
+   -65.33912658691406
+  ],
+  "max": [
+   88.53221130371094,
+   75,
+   519.0335083007812
+  ],
+  "od": 114.3,
+  "lag": 0,
+  "vertical": false,
+  "category": "Restraints",
+  "contact": "Via clamp"
+ },
+ "STRUT-INCLINED": {
+  "hash": "d16a23be61eb3542",
+  "min": [
+   -87.04327392578125,
+   -75,
+   -65.3352279663086
+  ],
+  "max": [
+   263.7125549316406,
+   75,
+   502.4826354980469
+  ],
+  "od": 114.3,
+  "lag": 0,
+  "vertical": false,
+  "category": "Restraints",
+  "contact": "Via clamp"
+ },
+ "STRUT-DOUBLE": {
+  "hash": "df363edc72273809",
+  "min": [
+   -88.53221130371094,
+   -75,
+   -65.33912658691406
+  ],
+  "max": [
+   88.53221130371094,
+   75,
+   519.0335083007812
+  ],
+  "od": 114.3,
+  "lag": 0,
+  "vertical": false,
+  "category": "Restraints",
+  "contact": "Via clamp"
+ },
+ "COUNTERWEIGHT": {
+  "hash": "a613dbdd5411bba1",
+  "min": [
+   -313,
+   -59,
+   -64.1500015258789
+  ],
+  "max": [
+   88.5,
+   59,
+   245
+  ],
+  "od": 114.3,
+  "lag": 0,
+  "vertical": false,
+  "category": "Restraints",
+  "contact": "Via clamp"
+ },
+ "PA2": {
+  "hash": "f64290c769c7cd41",
+  "min": [
+   -63.55626678466797,
+   -20,
+   -91.94999694824219
+  ],
+  "max": [
+   63.55626678466797,
+   20,
+   119
+  ],
+  "od": 114.3,
+  "lag": 0,
+  "vertical": false,
+  "category": "Clamps and guides",
+  "contact": "Pipe attachment"
+ },
+ "PA3": {
+  "hash": "ea0ae0bd3b69d307",
+  "min": [
+   -63.55626678466797,
+   -20,
+   -91.94999694824219
+  ],
+  "max": [
+   63.55626678466797,
+   20,
+   204
+  ],
+  "od": 114.3,
+  "lag": 0,
+  "vertical": false,
+  "category": "Clamps and guides",
+  "contact": "Pipe attachment"
+ },
+ "PA4": {
+  "hash": "cb7df5906469442a",
+  "min": [
+   -169.1999969482422,
+   -63.76721954345703,
+   -30
+  ],
+  "max": [
+   169.1999969482422,
+   63.76721954345703,
+   30
+  ],
+  "od": 114.3,
+  "lag": 0,
+  "vertical": true,
+  "category": "Clamps and guides",
+  "contact": "Riser clamp"
+ },
+ "PA6": {
+  "hash": "a267d633f423e023",
+  "min": [
+   -194.1999969482422,
+   -90.77535247802734,
+   -40
+  ],
+  "max": [
+   194.1999969482422,
+   90.77535247802734,
+   40
+  ],
+  "od": 168.3,
+  "lag": 0,
+  "vertical": true,
+  "category": "Clamps and guides",
+  "contact": "Riser clamp"
+ },
+ "PA7": {
+  "hash": "1be7faee53faf610",
+  "min": [
+   -269,
+   -156,
+   -79
+  ],
+  "max": [
+   269,
+   156,
+   105.0084457397461
+  ],
+  "od": 273,
+  "lag": 0,
+  "vertical": true,
+  "category": "Clamps and guides",
+  "contact": "Riser clamp"
+ },
+ "PA8": {
+  "hash": "14dd0fdc8d9b9d32",
+  "min": [
+   -96.5,
+   -28.5,
+   -110.25
+  ],
+  "max": [
+   96.5,
+   28.5,
+   75.5
+  ],
+  "od": 114.3,
+  "lag": 0,
+  "vertical": false,
+  "category": "Clamps and guides",
+  "contact": "Pipe attachment"
+ },
+ "PA10": {
+  "hash": "cda4d799eb3d8e2e",
+  "min": [
+   -83.5,
+   -20,
+   -60.16732406616211
+  ],
+  "max": [
+   83.5,
+   20,
+   176
+  ],
+  "od": 114.3,
+  "lag": 0,
+  "vertical": false,
+  "category": "Clamps and guides",
+  "contact": "Pipe attachment"
+ },
+ "PA20": {
+  "hash": "ac741ca2d115b0d2",
+  "min": [
+   -95,
+   -22.5,
+   -115.5
+  ],
+  "max": [
+   95,
+   22.5,
+   67.01777648925781
+  ],
+  "od": 114.3,
+  "lag": 0,
+  "vertical": false,
+  "category": "Clamps and guides",
+  "contact": "Pipe attachment"
+ },
+ "PA22": {
+  "hash": "a51f69717b20c1c0",
+  "min": [
+   -130,
+   -22.5,
+   -82.5
+  ],
+  "max": [
+   130,
+   22.5,
+   69
+  ],
+  "od": 114.3,
+  "lag": 0,
+  "vertical": false,
+  "category": "Clamps and guides",
+  "contact": "Pipe attachment"
+ },
+ "PA11": {
+  "hash": "3260918fd0396617",
+  "min": [
+   -114.1500015258789,
+   -60,
+   -81.1500015258789
+  ],
+  "max": [
+   114.1500015258789,
+   60,
+   63.16721725463867
+  ],
+  "od": 114.3,
+  "lag": 0,
+  "vertical": false,
+  "category": "Clamps and guides",
+  "contact": "Pipe attachment"
+ },
+ "PA13": {
+  "hash": "b6f1d124817b542a",
+  "min": [
+   -114.1500015258789,
+   -62,
+   -88.1500015258789
+  ],
+  "max": [
+   114.1500015258789,
+   62,
+   63.81721878051758
+  ],
+  "od": 114.3,
+  "lag": 0,
+  "vertical": false,
+  "category": "Clamps and guides",
+  "contact": "Pipe attachment"
+ },
+ "PA15": {
+  "hash": "77f83eeb69c8867a",
+  "min": [
+   -114.1500015258789,
+   -64,
+   -95.1500015258789
+  ],
+  "max": [
+   114.1500015258789,
+   64,
+   64.46721649169922
+  ],
+  "od": 114.3,
+  "lag": 0,
+  "vertical": false,
+  "category": "Clamps and guides",
+  "contact": "Pipe attachment"
+ },
+ "PA17": {
+  "hash": "6fc660a70ee5d0b7",
+  "min": [
+   -114.1500015258789,
+   -68,
+   -109.1500015258789
+  ],
+  "max": [
+   114.1500015258789,
+   68,
+   67.75
+  ],
+  "od": 114.3,
+  "lag": 0,
+  "vertical": false,
+  "category": "Clamps and guides",
+  "contact": "Pipe attachment"
+ },
+ "PA18": {
+  "hash": "022d72c1c81b92aa",
+  "min": [
+   -114.1500015258789,
+   -70,
+   -116.1500015258789
+  ],
+  "max": [
+   114.1500015258789,
+   70,
+   68.4000015258789
+  ],
+  "od": 114.3,
+  "lag": 0,
+  "vertical": false,
+  "category": "Clamps and guides",
+  "contact": "Pipe attachment"
+ },
+ "PA16-STRAP": {
+  "hash": "00475ae206221813",
+  "min": [
+   -114.1500015258789,
+   -66,
+   -102.1500015258789
+  ],
+  "max": [
+   114.1500015258789,
+   66,
+   65.11721801757812
+  ],
+  "od": 114.3,
+  "lag": 0,
+  "vertical": false,
+  "category": "Clamps and guides",
+  "contact": "Pipe attachment"
+ },
+ "PAL": {
+  "hash": "3c6561ba3c4b16d2",
+  "min": [
+   -142,
+   -92.5,
+   -153
+  ],
+  "max": [
+   142,
+   92.5,
+   113
+  ],
+  "od": 114.3,
+  "lag": 0,
+  "vertical": false,
+  "category": "Clamps and guides",
+  "contact": "Pipe attachment"
+ },
+ "LUG": {
+  "hash": "d81ee3996a2236af",
+  "min": [
+   -46.76673126220703,
+   -47,
+   39.12505340576172
+  ],
+  "max": [
+   46.76673126220703,
+   47,
+   165
+  ],
+  "od": 114.3,
+  "lag": 0,
+  "vertical": false,
+  "category": "Clamps and guides",
+  "contact": "Pipe attachment"
+ },
+ "CGS-A": {
+  "hash": "9f7c8d9d580fb3df",
+  "min": [
+   -160.5500030517578,
+   -173,
+   -222.14999389648438
+  ],
+  "max": [
+   160.5500030517578,
+   173,
+   132.18563842773438
+  ],
+  "od": 114.3,
+  "lag": 65,
+  "vertical": false,
+  "category": "Shoes and bases",
+  "contact": "Insulated seat"
+ },
+ "CGS-B": {
+  "hash": "c4825bb588177e41",
+  "min": [
+   -160.5500030517578,
+   -173,
+   -222.14999389648438
+  ],
+  "max": [
+   160.5500030517578,
+   173,
+   132.18563842773438
+  ],
+  "od": 114.3,
+  "lag": 65,
+  "vertical": false,
+  "category": "Shoes and bases",
+  "contact": "Insulated seat"
+ },
+ "CGS-C": {
+  "hash": "3b61dcf1ad6f8bee",
+  "min": [
+   -160.5500030517578,
+   -173,
+   -222.14999389648438
+  ],
+  "max": [
+   160.5500030517578,
+   173,
+   132.18563842773438
+  ],
+  "od": 114.3,
+  "lag": 65,
+  "vertical": false,
+  "category": "Shoes and bases",
+  "contact": "Insulated seat"
+ },
+ "CGS-D": {
+  "hash": "2c58fa5eb57d9f75",
+  "min": [
+   -160.5500030517578,
+   -173,
+   -222.14999389648438
+  ],
+  "max": [
+   160.5500030517578,
+   173,
+   132.18563842773438
+  ],
+  "od": 114.3,
+  "lag": 65,
+  "vertical": false,
+  "category": "Shoes and bases",
+  "contact": "Insulated seat"
+ },
+ "TR": {
+  "hash": "6e0d8e57136e4380",
+  "min": [
+   -97,
+   -82,
+   -231
+  ],
+  "max": [
+   97,
+   82,
+   -27.94287109375
+  ],
+  "od": 114.3,
+  "lag": 45,
+  "vertical": false,
+  "category": "Shoes and bases",
+  "contact": "Branch pad"
+ },
+ "PS": {
+  "hash": "4e97e5f5b7114566",
+  "min": [
+   -137.16000366210938,
+   -112,
+   -186.27789306640625
+  ],
+  "max": [
+   137.16000366210938,
+   112,
+   63.38942337036133
+  ],
+  "od": 114.3,
+  "lag": 0,
+  "vertical": false,
+  "category": "Shoes and bases",
+  "contact": "Pipe attachment"
+ },
+ "PCL": {
+  "hash": "68c231cb01c7fbee",
+  "min": [
+   -79,
+   -75,
+   -139
+  ],
+  "max": [
+   79,
+   75,
+   64.01777648925781
+  ],
+  "od": 114.3,
+  "lag": 0,
+  "vertical": false,
+  "category": "Shoes and bases",
+  "contact": "Pipe attachment"
+ },
+ "PA21": {
+  "hash": "c65861e6efa7cf53",
+  "min": [
+   -71.3368911743164,
+   -64.5,
+   -316
+  ],
+  "max": [
+   71.3368911743164,
+   64.5,
+   -15.637969017028809
+  ],
+  "od": 114.3,
+  "lag": 0,
+  "vertical": false,
+  "category": "Shoes and bases",
+  "contact": "Via saddle"
+ },
+ "PBL": {
+  "hash": "6656627b288ac52d",
+  "min": [
+   -131.5,
+   -107,
+   -205.59982299804688
+  ],
+  "max": [
+   131.5,
+   107,
+   -2.5998284816741943
+  ],
+  "od": 114.3,
+  "lag": 0,
+  "vertical": false,
+  "category": "Shoes and bases",
+  "contact": "Via saddle"
+ },
+ "PTB": {
+  "hash": "6fb028376445c927",
+  "min": [
+   -97,
+   -80,
+   -232
+  ],
+  "max": [
+   97,
+   80,
+   -27.94287109375
+  ],
+  "od": 114.3,
+  "lag": 0,
+  "vertical": false,
+  "category": "Shoes and bases",
+  "contact": "Pipe attachment"
+ },
+ "PS4": {
+  "hash": "26d0279b9005c59e",
+  "min": [
+   -135,
+   -103.5,
+   -135
+  ],
+  "max": [
+   135,
+   103.5,
+   135
+  ],
+  "od": 114.3,
+  "lag": 0,
+  "vertical": false,
+  "category": "Shoes and bases",
+  "contact": "Pipe attachment"
+ },
+ "UA1": {
+  "hash": "ae6a37e122bb539a",
+  "min": [
+   -84.02999877929688,
+   -31,
+   -64.16667175292969
+  ],
+  "max": [
+   84.02999877929688,
+   31,
+   228.5
+  ],
+  "od": 114.3,
+  "lag": 0,
+  "vertical": false,
+  "category": "Structural attachments",
+  "contact": "Via clamp"
+ },
+ "UA2": {
+  "hash": "5e24d3c5655fbf58",
+  "min": [
+   -84.02999877929688,
+   -38.5,
+   -64.16667175292969
+  ],
+  "max": [
+   84.02999877929688,
+   38.5,
+   251
+  ],
+  "od": 114.3,
+  "lag": 0,
+  "vertical": false,
+  "category": "Structural attachments",
+  "contact": "Via clamp"
+ },
+ "UA3": {
+  "hash": "51e6d456ba7b8609",
+  "min": [
+   -84.02999877929688,
+   -38.5,
+   -64.16667175292969
+  ],
+  "max": [
+   84.02999877929688,
+   38.5,
+   274
+  ],
+  "od": 114.3,
+  "lag": 0,
+  "vertical": false,
+  "category": "Structural attachments",
+  "contact": "Via clamp"
+ },
+ "UA4": {
+  "hash": "3985ca945069d6cd",
+  "min": [
+   -84.02999877929688,
+   -38.5,
+   -64.16667175292969
+  ],
+  "max": [
+   84.02999877929688,
+   38.5,
+   234
+  ],
+  "od": 114.3,
+  "lag": 0,
+  "vertical": false,
+  "category": "Structural attachments",
+  "contact": "Via clamp"
+ },
+ "UA5": {
+  "hash": "533d7ef0089723f0",
+  "min": [
+   -99,
+   -99,
+   -64.16667175292969
+  ],
+  "max": [
+   99,
+   99,
+   167
+  ],
+  "od": 114.3,
+  "lag": 0,
+  "vertical": false,
+  "category": "Structural attachments",
+  "contact": "Via clamp"
+ },
+ "UA6": {
+  "hash": "9c1c59d3e2560184",
+  "min": [
+   -94.40845489501953,
+   -67.5,
+   -64.16667175292969
+  ],
+  "max": [
+   94.40845489501953,
+   67.5,
+   305
+  ],
+  "od": 114.3,
+  "lag": 0,
+  "vertical": false,
+  "category": "Structural attachments",
+  "contact": "Via clamp"
+ },
+ "TB6": {
+  "hash": "d835757a4380d1a2",
+  "min": [
+   -237.5,
+   -71,
+   -219.14999389648438
+  ],
+  "max": [
+   237.5,
+   71,
+   219
+  ],
+  "od": 114.3,
+  "lag": 0,
+  "vertical": false,
+  "category": "Structural attachments",
+  "contact": "Via saddle"
+ },
+ "TB7": {
+  "hash": "fc476c0ec7b0e5a1",
+  "min": [
+   -237.5,
+   -71,
+   -219.14999389648438
+  ],
+  "max": [
+   237.5,
+   71,
+   219
+  ],
+  "od": 114.3,
+  "lag": 0,
+  "vertical": false,
+  "category": "Structural attachments",
+  "contact": "Via saddle"
+ },
+ "TB8": {
+  "hash": "7c820bdc54b99796",
+  "min": [
+   -177,
+   -74,
+   -178
+  ],
+  "max": [
+   177,
+   74,
+   154
+  ],
+  "od": 114.3,
+  "lag": 0,
+  "vertical": false,
+  "category": "Structural attachments",
+  "contact": "Via saddle"
+ },
+ "ANCHOR": {
+  "hash": "7bc303c26db9f5f4",
+  "min": [
+   -108.5,
+   -61,
+   -251.5
+  ],
+  "max": [
+   108.5,
+   61,
+   -29.42570686340332
+  ],
+  "od": 114.3,
+  "lag": 0,
+  "vertical": false,
+  "category": "Structural attachments",
+  "contact": "Via saddle"
+ },
+ "HST": {
+  "hash": "16dbad668cc8d01a",
+  "min": [
+   -108.5,
+   -61,
+   -250
+  ],
+  "max": [
+   108.5,
+   61,
+   -29.42570686340332
+  ],
+  "od": 114.3,
+  "lag": 0,
+  "vertical": false,
+  "category": "Structural attachments",
+  "contact": "Via saddle"
+ },
+ "HVA": {
+  "hash": "cb89ee213312f73b",
+  "min": [
+   -108.5,
+   -61,
+   -251.5
+  ],
+  "max": [
+   108.5,
+   61,
+   -29.42570686340332
+  ],
+  "od": 114.3,
+  "lag": 0,
+  "vertical": false,
+  "category": "Structural attachments",
+  "contact": "Via saddle"
+ },
+ "HUC": {
+  "hash": "0664fe6b29c1a93d",
+  "min": [
+   -108.5,
+   -61,
+   -250
+  ],
+  "max": [
+   108.5,
+   61,
+   -29.42570686340332
+  ],
+  "od": 114.3,
+  "lag": 0,
+  "vertical": false,
+  "category": "Structural attachments",
+  "contact": "Via saddle"
+ },
+ "HSL-TZ": {
+  "hash": "f74bf53c212a399f",
+  "min": [
+   -108.5,
+   -61,
+   -250
+  ],
+  "max": [
+   108.5,
+   61,
+   -29.42570686340332
+  ],
+  "od": 114.3,
+  "lag": 0,
+  "vertical": false,
+  "category": "Structural attachments",
+  "contact": "Via saddle"
+ },
+ "RA1": {
+  "hash": "dac1f31ed57fe7f0",
+  "min": [
+   -84.02999877929688,
+   -24.5,
+   -64.16667175292969
+  ],
+  "max": [
+   84.02999877929688,
+   24.5,
+   353.0180969238281
+  ],
+  "od": 114.3,
+  "lag": 0,
+  "vertical": false,
+  "category": "Rod hardware",
+  "contact": "Via clamp"
+ },
+ "RA2": {
+  "hash": "bcbd35fd2e478a04",
+  "min": [
+   -84.02999877929688,
+   -24.5,
+   -64.16667175292969
+  ],
+  "max": [
+   84.02999877929688,
+   24.5,
+   409
+  ],
+  "od": 114.3,
+  "lag": 0,
+  "vertical": false,
+  "category": "Rod hardware",
+  "contact": "Via clamp"
+ },
+ "RA4": {
+  "hash": "174fe25946ccb1d9",
+  "min": [
+   -84.02999877929688,
+   -45,
+   -64.16667175292969
+  ],
+  "max": [
+   84.02999877929688,
+   45,
+   199
+  ],
+  "od": 114.3,
+  "lag": 0,
+  "vertical": false,
+  "category": "Rod hardware",
+  "contact": "Via clamp"
+ },
+ "RA7": {
+  "hash": "7939fb142f75923a",
+  "min": [
+   -84.02999877929688,
+   -24.5,
+   -64.16667175292969
+  ],
+  "max": [
+   84.02999877929688,
+   24.5,
+   280
+  ],
+  "od": 114.3,
+  "lag": 0,
+  "vertical": false,
+  "category": "Rod hardware",
+  "contact": "Via clamp"
+ },
+ "RA8": {
+  "hash": "0f140fc6cc06edd8",
+  "min": [
+   -84.02999877929688,
+   -24.5,
+   -64.16667175292969
+  ],
+  "max": [
+   84.02999877929688,
+   24.5,
+   393
+  ],
+  "od": 114.3,
+  "lag": 0,
+  "vertical": false,
+  "category": "Rod hardware",
+  "contact": "Via clamp"
+ },
+ "RA9": {
+  "hash": "d1399d58d4eeda49",
+  "min": [
+   -84.02999877929688,
+   -45,
+   -64.16667175292969
+  ],
+  "max": [
+   84.02999877929688,
+   45,
+   209
+  ],
+  "od": 114.3,
+  "lag": 0,
+  "vertical": false,
+  "category": "Rod hardware",
+  "contact": "Via clamp"
+ },
+ "RA11": {
+  "hash": "fc61df13b084ed26",
+  "min": [
+   -84.02999877929688,
+   -45,
+   -64.16667175292969
+  ],
+  "max": [
+   84.02999877929688,
+   45,
+   209
+  ],
+  "od": 114.3,
+  "lag": 0,
+  "vertical": false,
+  "category": "Rod hardware",
+  "contact": "Via clamp"
+ },
+ "RA13": {
+  "hash": "2252e997dae7183a",
+  "min": [
+   -84.02999877929688,
+   -53,
+   -64.16667175292969
+  ],
+  "max": [
+   84.02999877929688,
+   53,
+   315
+  ],
+  "od": 114.3,
+  "lag": 0,
+  "vertical": false,
+  "category": "Rod hardware",
+  "contact": "Via clamp"
+ },
+ "RA14": {
+  "hash": "33c9296095879d3d",
+  "min": [
+   -84.02999877929688,
+   -63.5,
+   -64.16667175292969
+  ],
+  "max": [
+   84.02999877929688,
+   63.5,
+   249
+  ],
+  "od": 114.3,
+  "lag": 0,
+  "vertical": false,
+  "category": "Rod hardware",
+  "contact": "Via clamp"
+ },
+ "RA15": {
+  "hash": "060773c3157da659",
+  "min": [
+   -84.02999877929688,
+   -59,
+   -64.16667175292969
+  ],
+  "max": [
+   84.02999877929688,
+   59,
+   232
+  ],
+  "od": 114.3,
+  "lag": 0,
+  "vertical": false,
+  "category": "Rod hardware",
+  "contact": "Via clamp"
+ },
+ "RA16": {
+  "hash": "46bce354f52a488e",
+  "min": [
+   -84.02999877929688,
+   -46,
+   -64.16667175292969
+  ],
+  "max": [
+   84.02999877929688,
+   46,
+   302.25
+  ],
+  "od": 114.3,
+  "lag": 0,
+  "vertical": false,
+  "category": "Rod hardware",
+  "contact": "Via clamp"
+ },
+ "RA17": {
+  "hash": "7376735a2770a8f3",
+  "min": [
+   -84.02999877929688,
+   -46,
+   -64.16667175292969
+  ],
+  "max": [
+   84.02999877929688,
+   46,
+   302.25
+  ],
+  "od": 114.3,
+  "lag": 0,
+  "vertical": false,
+  "category": "Rod hardware",
+  "contact": "Via clamp"
+ },
+ "RA19": {
+  "hash": "2d9132ba4e9c8512",
+  "min": [
+   -84.02999877929688,
+   -46,
+   -64.16667175292969
+  ],
+  "max": [
+   84.02999877929688,
+   46,
+   301.8221130371094
+  ],
+  "od": 114.3,
+  "lag": 0,
+  "vertical": false,
+  "category": "Rod hardware",
+  "contact": "Via clamp"
+ },
+ "RA18A": {
+  "hash": "5e7605285d3dac54",
+  "min": [
+   -84.02999877929688,
+   -46,
+   -64.16667175292969
+  ],
+  "max": [
+   84.02999877929688,
+   46,
+   302.25
+  ],
+  "od": 114.3,
+  "lag": 0,
+  "vertical": false,
+  "category": "Rod hardware",
+  "contact": "Via clamp"
+ },
+ "RA17A": {
+  "hash": "a779a692aabf15e6",
+  "min": [
+   -84.02999877929688,
+   -46,
+   -64.16667175292969
+  ],
+  "max": [
+   84.02999877929688,
+   46,
+   302.25
+  ],
+  "od": 114.3,
+  "lag": 0,
+  "vertical": false,
+  "category": "Rod hardware",
+  "contact": "Via clamp"
+ },
+ "RA8-PROFILE": {
+  "hash": "ef006ac0ded39635",
+  "min": [
+   -84.02999877929688,
+   -24.5,
+   -64.16667175292969
+  ],
+  "max": [
+   84.02999877929688,
+   24.5,
+   393
+  ],
+  "od": 114.3,
+  "lag": 0,
+  "vertical": false,
+  "category": "Rod hardware",
+  "contact": "Via clamp"
+ },
+ "RA8-PIPE": {
+  "hash": "57b66adae686720f",
+  "min": [
+   -84.02999877929688,
+   -26.774999618530273,
+   -64.16667175292969
+  ],
+  "max": [
+   84.02999877929688,
+   26.774999618530273,
+   393
+  ],
+  "od": 114.3,
+  "lag": 0,
+  "vertical": false,
+  "category": "Rod hardware",
+  "contact": "Via clamp"
+ },
+ "PR1": {
+  "hash": "ae8cd3645254e102",
+  "min": [
+   -107.5,
+   -57,
+   -148.14999389648438
+  ],
+  "max": [
+   107.5,
+   57,
+   -34.150001525878906
+  ],
+  "od": 114.3,
+  "lag": 0,
+  "vertical": false,
+  "category": "Rollers and slides",
+  "contact": "Roller seat"
+ },
+ "PR2": {
+  "hash": "6d130d5bb8313397",
+  "min": [
+   -160,
+   -75,
+   -369.1499938964844
+  ],
+  "max": [
+   160,
+   75,
+   -34.150001525878906
+  ],
+  "od": 114.3,
+  "lag": 0,
+  "vertical": false,
+  "category": "Rollers and slides",
+  "contact": "Roller seat"
+ },
+ "PR3": {
+  "hash": "c35ac61d8f2311c5",
+  "min": [
+   -158.5,
+   -75,
+   -198.14999389648438
+  ],
+  "max": [
+   158.5,
+   75,
+   -34.150001525878906
+  ],
+  "od": 114.3,
+  "lag": 0,
+  "vertical": false,
+  "category": "Rollers and slides",
+  "contact": "Roller seat"
+ },
+ "PR4": {
+  "hash": "c83b2d6960af8f19",
+  "min": [
+   -133,
+   -33,
+   -114.1500015258789
+  ],
+  "max": [
+   133,
+   33,
+   -48.150001525878906
+  ],
+  "od": 114.3,
+  "lag": 0,
+  "vertical": false,
+  "category": "Rollers and slides",
+  "contact": "Roller seat"
+ },
+ "PR5": {
+  "hash": "6dfd3c2377a38c6e",
+  "min": [
+   -160,
+   -75,
+   -298.1499938964844
+  ],
+  "max": [
+   160,
+   75,
+   -34.150001525878906
+  ],
+  "od": 114.3,
+  "lag": 0,
+  "vertical": false,
+  "category": "Rollers and slides",
+  "contact": "Roller seat"
+ },
+ "PR6": {
+  "hash": "2380b4f0185c9e65",
+  "min": [
+   -158.5,
+   -75,
+   -325.1499938964844
+  ],
+  "max": [
+   158.5,
+   75,
+   -34.150001525878906
+  ],
+  "od": 114.3,
+  "lag": 0,
+  "vertical": false,
+  "category": "Rollers and slides",
+  "contact": "Roller seat"
+ },
+ "SL07": {
+  "hash": "5780aba6c940c005",
+  "min": [
+   -122.5,
+   -79.5,
+   -147.14999389648438
+  ],
+  "max": [
+   122.5,
+   79.5,
+   -29.09553337097168
+  ],
+  "od": 114.3,
+  "lag": 0,
+  "vertical": false,
+  "category": "Rollers and slides",
+  "contact": "Via saddle"
+ },
+ "SL07DS": {
+  "hash": "6382ff7b95086d5d",
+  "min": [
+   -122.5,
+   -79.5,
+   -160.5
+  ],
+  "max": [
+   122.5,
+   79.5,
+   -29.09553337097168
+  ],
+  "od": 114.3,
+  "lag": 0,
+  "vertical": false,
+  "category": "Rollers and slides",
+  "contact": "Via saddle"
+ },
+ "SLIDE-BRONZE": {
+  "hash": "af5aabb873382130",
+  "min": [
+   -104,
+   -103,
+   -149.5
+  ],
+  "max": [
+   104,
+   103,
+   -29.42570686340332
+  ],
+  "od": 114.3,
+  "lag": 0,
+  "vertical": false,
+  "category": "Rollers and slides",
+  "contact": "Via saddle"
+ },
+ "SLIDE-GRAPHITE": {
+  "hash": "a3ee053480c24721",
+  "min": [
+   -104,
+   -103,
+   -149.5
+  ],
+  "max": [
+   104,
+   103,
+   -29.42570686340332
+  ],
+  "od": 114.3,
+  "lag": 0,
+  "vertical": false,
+  "category": "Rollers and slides",
+  "contact": "Via saddle"
+ },
+ "PCS": {
+  "hash": "87976f170c15d3a9",
+  "min": [
+   -82.21892547607422,
+   -80,
+   -133.14999389648438
+  ],
+  "max": [
+   82.21892547607422,
+   80,
+   82.21892547607422
+  ],
+  "od": 114.3,
+  "lag": 25,
+  "vertical": false,
+  "category": "Protection saddles",
+  "contact": "Insulated seat"
+ },
+ "PCS-A": {
+  "hash": "6f86c4eca191867b",
+  "min": [
+   -82.21892547607422,
+   -110,
+   -133.14999389648438
+  ],
+  "max": [
+   82.21892547607422,
+   110,
+   82.21892547607422
+  ],
+  "od": 114.3,
+  "lag": 25,
+  "vertical": false,
+  "category": "Protection saddles",
+  "contact": "Insulated seat"
+ },
+ "PCS-B": {
+  "hash": "c6cb21d678124082",
+  "min": [
+   -97.21892547607422,
+   -110,
+   -148.14999389648438
+  ],
+  "max": [
+   97.21892547607422,
+   110,
+   97.21892547607422
+  ],
+  "od": 114.3,
+  "lag": 40,
+  "vertical": false,
+  "category": "Protection saddles",
+  "contact": "Insulated seat"
+ },
+ "PCS-C": {
+  "hash": "877370d4cd3eaf1e",
+  "min": [
+   -107.21892547607422,
+   -110,
+   -158.14999389648438
+  ],
+  "max": [
+   107.21892547607422,
+   110,
+   107.21892547607422
+  ],
+  "od": 114.3,
+  "lag": 50,
+  "vertical": false,
+  "category": "Protection saddles",
+  "contact": "Insulated seat"
+ },
+ "PCS-D": {
+  "hash": "b1f829e0ecc02d71",
+  "min": [
+   -122.21892547607422,
+   -110,
+   -173.14999389648438
+  ],
+  "max": [
+   122.21892547607422,
+   110,
+   122.21892547607422
+  ],
+  "od": 114.3,
+  "lag": 65,
+  "vertical": false,
+  "category": "Protection saddles",
+  "contact": "Insulated seat"
+ },
+ "PCS-E": {
+  "hash": "1febbc500c35fec7",
+  "min": [
+   -137.2189178466797,
+   -110,
+   -188.14999389648438
+  ],
+  "max": [
+   137.2189178466797,
+   110,
+   137.2189178466797
+  ],
+  "od": 114.3,
+  "lag": 80,
+  "vertical": false,
+  "category": "Protection saddles",
+  "contact": "Insulated seat"
+ },
+ "PCS-F": {
+  "hash": "513565392c6c4da2",
+  "min": [
+   -157.2189178466797,
+   -110,
+   -208.14999389648438
+  ],
+  "max": [
+   157.2189178466797,
+   110,
+   157.2189178466797
+  ],
+  "od": 114.3,
+  "lag": 100,
+  "vertical": false,
+  "category": "Protection saddles",
+  "contact": "Insulated seat"
+ }
+}

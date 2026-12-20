@@ -1,0 +1,2440 @@
+[
+  {
+    "name": "Variable Spring Hanger",
+    "code": "VS1 – VS5",
+    "cat": 0,
+    "description": "Suspended variable effort supports for pipework with vertical thermal movement. Select the range, spring size and attachment from the hot and preset loads.",
+    "spec": "Travel up to 280 mm",
+    "model": "VS",
+    "book": "V",
+    "hasReference": true,
+    "start": 3,
+    "end": 18,
+    "attributes": [
+      {
+        "label": "Type A",
+        "value": "Top supported · threaded connection"
+      },
+      {
+        "label": "Type B",
+        "value": "Top supported · single lug"
+      },
+      {
+        "label": "Type C",
+        "value": "Top supported · double lug"
+      },
+      {
+        "label": "Type D",
+        "value": "Top adjustable variable spring hanger"
+      },
+      {
+        "label": "Type E",
+        "value": "Extended support · site weld"
+      },
+      {
+        "label": "Travel ranges",
+        "value": "VS1, VS2, VS3, VS4, VS5"
+      }
+    ],
+    "id": "VS",
+    "mode": 0,
+    "custom": false,
+    "img": "/models/variable.webp",
+    "visibility": "published"
+  },
+  {
+    "name": "Constant Spring Hanger",
+    "code": "H1 / H2",
+    "cat": 1,
+    "description": "A horizontal spring unit with a bell crank mechanism that maintains supporting effort through vertical travel. Check the suspension style and clearances.",
+    "spec": "Horizontal suspension",
+    "model": "H1",
+    "book": "C",
+    "hasReference": true,
+    "start": 3,
+    "end": 33,
+    "attributes": [
+      {
+        "label": "H1",
+        "value": "Horizontal single-point suspension"
+      },
+      {
+        "label": "H2",
+        "value": "Horizontal double-point suspension"
+      },
+      {
+        "label": "Suspension styles",
+        "value": "See S1, S2, S3, S4 and S5 on p. 11 for applicable types"
+      }
+    ],
+    "id": "H1",
+    "mode": 1,
+    "custom": false,
+    "img": "/models/constant.webp",
+    "visibility": "published"
+  },
+  {
+    "id": "RS",
+    "name": "Rigid Strut",
+    "cat": 2,
+    "code": "RS",
+    "book": "R",
+    "start": 3,
+    "end": 7,
+    "img": "/models/rigid.webp",
+    "description": "Adjustable axial restraint for transient loading in tension and compression. Capacity depends on installed pin-to-pin length.",
+    "spec": "11 sizes · Up to 890 kN",
+    "mode": 2,
+    "visibility": "published",
+    "model": "RS",
+    "custom": false,
+    "hasReference": true,
+    "attributes": []
+  },
+  {
+    "id": "PA2",
+    "name": "Two-Bolt Pipe Clamp",
+    "cat": 3,
+    "code": "PA2",
+    "book": "A",
+    "start": 14,
+    "end": 20,
+    "img": "/models/clamp.webp",
+    "description": "Carbon steel pipe clamp for unlagged pipe. Verify outside diameter and compatible rod size.",
+    "spec": "Rated at 350 °C",
+    "mode": 3,
+    "visibility": "published",
+    "model": "PA2",
+    "custom": false,
+    "hasReference": true,
+    "attributes": []
+  },
+  {
+    "id": "HS",
+    "name": "Hydraulic Snubber",
+    "cat": 5,
+    "code": "Hydraulic",
+    "book": "D",
+    "start": 3,
+    "end": 5,
+    "img": "/models/hydraulic.webp",
+    "description": "Allows slow thermal movement and restrains impulsive motion. The linked dynamic restraint book supplies clamp information. Obtain the snubber rating and stroke from PHS.",
+    "spec": "Dynamic restraint",
+    "mode": 9,
+    "visibility": "published",
+    "model": "HS",
+    "custom": false,
+    "hasReference": true,
+    "attributes": []
+  },
+  {
+    "name": "Cryogenic Pipe Shoe",
+    "code": "CGS-A",
+    "cat": 7,
+    "description": "HD PUF insulated shoe for axial and vertical loads without lateral guides or anti-lift restraints.",
+    "spec": "−196 to +100 °C",
+    "model": "CGS-A",
+    "book": "K",
+    "hasReference": true,
+    "start": 1,
+    "end": 6,
+    "attributes": [
+      {
+        "label": "Alternate description",
+        "value": "Cryogenic clamp and insulated pipe shoe · unguided"
+      }
+    ],
+    "id": "CGS-A",
+    "mode": 6,
+    "custom": false,
+    "img": "/models/cryo.webp",
+    "visibility": "published"
+  },
+  {
+    "name": "Variable Spring Support",
+    "code": "Type F",
+    "cat": 0,
+    "description": "Base-mounted variable effort spring support with load applied above the spring. Verify installed height and sliding surface.",
+    "spec": "Base mounted",
+    "model": "VSF",
+    "book": "V",
+    "hasReference": true,
+    "start": 3,
+    "end": 18,
+    "attributes": [
+      {
+        "label": "Load seats",
+        "value": "Type F1, Type F2, Type F3, Type F4"
+      },
+      {
+        "label": "Drawing pages",
+        "value": "VS1 p. 9, VS2 p. 11, VS3 p. 13, VS4 p. 15, VS5 p. 17"
+      }
+    ],
+    "id": "VSF",
+    "mode": 0,
+    "custom": false,
+    "img": "/models/base.webp",
+    "visibility": "published"
+  },
+  {
+    "name": "PTFE Slide Bearing",
+    "code": "SL07",
+    "cat": 6,
+    "description": "Bonded PTFE slides against polished stainless steel. Select a range for each movement axis.",
+    "spec": "±12.5 to ±37.5 mm",
+    "model": "SL07",
+    "book": "L",
+    "hasReference": true,
+    "start": 3,
+    "end": 5,
+    "attributes": [
+      {
+        "label": "PTFE options",
+        "value": "Virgin or glass-filled PTFE · stainless steel construction available"
+      },
+      {
+        "label": "Assembly reference",
+        "value": "SL07 stand-alone slider, shoe or saddle slider, and bottom-supported spring slider · Complete catalog p. 211"
+      }
+    ],
+    "id": "SL07",
+    "mode": 5,
+    "custom": false,
+    "img": "/models/bearing.webp",
+    "visibility": "published"
+  },
+  {
+    "name": "Spring Sway Brace",
+    "code": "SWB1 – SWB8",
+    "cat": 0,
+    "description": "Preloaded spring restraint for controlling pipe vibration. Confirm the effect of the preload and spring rate by analysis.",
+    "spec": "±70 mm travel",
+    "model": "SWB",
+    "book": "V",
+    "hasReference": true,
+    "start": 22,
+    "end": 23,
+    "attributes": [
+      {
+        "label": "Size figures",
+        "value": "SWB1, SWB2, SWB3, SWB4, SWB5, SWB6, SWB7, SWB8"
+      }
+    ],
+    "id": "SWB",
+    "mode": 8,
+    "custom": false,
+    "img": "/diagrams/SWB.png",
+    "visibility": "published"
+  },
+  {
+    "name": "High Load Spring Support",
+    "code": "H1 – H7",
+    "cat": 0,
+    "description": "Multi-coil variable supports for high loads. The high-load chart covers three spring ranges.",
+    "spec": "VS1 – VS3",
+    "model": "VSH",
+    "book": "V",
+    "hasReference": true,
+    "start": 19,
+    "end": 21,
+    "attributes": [
+      {
+        "label": "Size figures",
+        "value": "H1, H2, H3, H4, H5, H6, H7"
+      },
+      {
+        "label": "High-load types",
+        "value": "Type A, Type B and Type C on p. 21, Type F on p. 20"
+      },
+      {
+        "label": "H3",
+        "value": "Spring rate requires confirmation by PHS"
+      }
+    ],
+    "id": "VSH",
+    "mode": 0,
+    "custom": false,
+    "img": "/diagrams/VSH.png",
+    "visibility": "published"
+  },
+  {
+    "name": "Vertical Constant Hanger",
+    "code": "V1 / V2",
+    "cat": 1,
+    "description": "Vertical spring housing for suspended constant effort support. Refer to the black limit line on the selection chart.",
+    "spec": "Vertical suspension",
+    "model": "V1",
+    "book": "C",
+    "hasReference": true,
+    "start": 3,
+    "end": 33,
+    "attributes": [
+      {
+        "label": "V1",
+        "value": "Vertical single-point suspension"
+      },
+      {
+        "label": "V2",
+        "value": "Vertical double-point suspension"
+      },
+      {
+        "label": "Suspension styles",
+        "value": "See S1, S2, S3, S4 and S5 on p. 11 for applicable types"
+      }
+    ],
+    "id": "V1",
+    "mode": 1,
+    "custom": false,
+    "img": "/diagrams/V1.png",
+    "visibility": "published"
+  },
+  {
+    "name": "Base-Mounted Constant Support",
+    "code": "HFMT / HFMH / VFMT / VFM",
+    "cat": 1,
+    "description": "Foot-mounted constant effort styles with the attachment above or below the base. Check model-specific dimensions.",
+    "spec": "Base mounted",
+    "model": "HFMT",
+    "book": "C",
+    "hasReference": true,
+    "start": 3,
+    "end": 35,
+    "attributes": [
+      {
+        "label": "HFMH",
+        "value": "Horizontal base mounted"
+      },
+      {
+        "label": "HFMT",
+        "value": "Horizontal base with compression seat"
+      },
+      {
+        "label": "VFM",
+        "value": "Vertical base mounted"
+      },
+      {
+        "label": "VFMT",
+        "value": "Vertical base with compression seat"
+      },
+      {
+        "label": "Drawing reference",
+        "value": "Constant Effort Supports, PDF p. 34"
+      }
+    ],
+    "id": "HFMT",
+    "mode": -1,
+    "custom": false,
+    "img": "/diagrams/HFMT.png",
+    "visibility": "published"
+  },
+  {
+    "id": "RSA",
+    "name": "Short Rigid Strut",
+    "cat": 2,
+    "code": "RSA",
+    "book": "R",
+    "start": 8,
+    "end": 9,
+    "img": "/diagrams/RSA.png",
+    "description": "For pin centres below the normal rigid strut minimum. Available adjustment varies with length.",
+    "spec": "12 sizes",
+    "mode": 2,
+    "visibility": "published",
+    "model": "RSA",
+    "custom": false,
+    "hasReference": true,
+    "attributes": []
+  },
+  {
+    "id": "RWC",
+    "name": "Welding Clevis",
+    "cat": 2,
+    "code": "RWC",
+    "book": "R",
+    "start": 6,
+    "end": 7,
+    "img": "/diagrams/RWC.png",
+    "description": "Structural clevis for connecting the pin end of a rigid strut. Match the pin diameter and load.",
+    "spec": "RWC-1 to RWC-11",
+    "mode": -1,
+    "visibility": "published",
+    "model": "RWC",
+    "custom": false,
+    "hasReference": true,
+    "attributes": []
+  },
+  {
+    "name": "Strut Clamp · RY3",
+    "code": "RY3",
+    "cat": 2,
+    "description": "Pipe attachment for dynamic restraints. Select by pipe bore, temperature and load. Check the pin size against the restraint.",
+    "spec": "Dynamic restraint",
+    "model": "RY3",
+    "book": "D",
+    "hasReference": true,
+    "start": 10,
+    "end": 61,
+    "attributes": [
+      {
+        "label": "Construction",
+        "value": "Single-plate yoke stiff clamp with sheathed U-bolt"
+      }
+    ],
+    "id": "RY3",
+    "mode": 4,
+    "custom": false,
+    "img": "/diagrams/RY3.png",
+    "visibility": "published"
+  },
+  {
+    "name": "Strut Clamp · RY4",
+    "code": "RY4",
+    "cat": 2,
+    "description": "Pipe attachment for dynamic restraints. Select by pipe bore, temperature and load. Check the pin size against the restraint.",
+    "spec": "Dynamic restraint",
+    "model": "RY4",
+    "book": "D",
+    "hasReference": true,
+    "start": 10,
+    "end": 61,
+    "attributes": [
+      {
+        "label": "Construction",
+        "value": "Double-plate yoke stiff clamp with sheathed U-bolt"
+      }
+    ],
+    "id": "RY4",
+    "mode": 4,
+    "custom": false,
+    "img": "/diagrams/RY4.png",
+    "visibility": "published"
+  },
+  {
+    "name": "Strut Clamp · RP5",
+    "code": "RP5",
+    "cat": 2,
+    "description": "Pipe attachment for dynamic restraints. Select by pipe bore, temperature and load. Check the pin size against the restraint.",
+    "spec": "Dynamic restraint",
+    "model": "RP5",
+    "book": "D",
+    "hasReference": true,
+    "start": 10,
+    "end": 61,
+    "attributes": [
+      {
+        "label": "Construction",
+        "value": "Pressed three-bolt stiff clamp"
+      },
+      {
+        "label": "Figure discrepancy",
+        "value": "Text on p. 4 uses RY5. The dimensioned tables from p. 10 use RP5. Confirm the designation with PHS before ordering."
+      }
+    ],
+    "id": "RP5",
+    "mode": 4,
+    "custom": false,
+    "img": "/diagrams/RP5.png",
+    "visibility": "published"
+  },
+  {
+    "id": "SL07DS",
+    "name": "Sealed Slide Bearing",
+    "cat": 6,
+    "code": "SL07DS",
+    "book": "L",
+    "start": 3,
+    "end": 5,
+    "img": "/models/bearing.webp",
+    "description": "Slide bearing with an integral dust seal for contaminated environments. Verify backing structure strength.",
+    "spec": "PTFE with dust seal",
+    "mode": 5,
+    "visibility": "published",
+    "model": "SL07DS",
+    "custom": false,
+    "hasReference": true,
+    "attributes": []
+  },
+  {
+    "id": "CGS-B",
+    "name": "Anti-Lift Cryogenic Shoe",
+    "cat": 7,
+    "code": "CGS-B",
+    "book": "K",
+    "start": 1,
+    "end": 6,
+    "img": "/models/cryo.webp",
+    "description": "Anti-Lift HD PUF pipe shoe for cold service. PHS must check shrinkage, clamp forces and design stresses.",
+    "spec": "−196 to +100 °C",
+    "mode": 6,
+    "visibility": "published",
+    "model": "CGS-B",
+    "custom": false,
+    "hasReference": true,
+    "attributes": []
+  },
+  {
+    "id": "CGS-C",
+    "name": "Guided Cryogenic Shoe",
+    "cat": 7,
+    "code": "CGS-C",
+    "book": "K",
+    "start": 1,
+    "end": 6,
+    "img": "/models/cryo.webp",
+    "description": "Guided HD PUF pipe shoe for cold service. PHS must check shrinkage, clamp forces and design stresses.",
+    "spec": "−196 to +100 °C",
+    "mode": 6,
+    "visibility": "published",
+    "model": "CGS-C",
+    "custom": false,
+    "hasReference": true,
+    "attributes": []
+  },
+  {
+    "id": "CGS-D",
+    "name": "Guided Anti-Lift Cryogenic Shoe",
+    "cat": 7,
+    "code": "CGS-D",
+    "book": "K",
+    "start": 1,
+    "end": 6,
+    "img": "/models/cryo.webp",
+    "description": "Guided Anti-Lift HD PUF pipe shoe for cold service. PHS must check shrinkage, clamp forces and design stresses.",
+    "spec": "−196 to +100 °C",
+    "mode": 6,
+    "visibility": "published",
+    "model": "CGS-D",
+    "custom": false,
+    "hasReference": true,
+    "attributes": []
+  },
+  {
+    "id": "TR",
+    "name": "Cryogenic Trunnion Support",
+    "cat": 7,
+    "code": "HD PUF",
+    "book": "K",
+    "start": 1,
+    "end": 6,
+    "img": "/models/cryo.webp",
+    "description": "Thermally isolated trunnion for cold service. Request a project-specific design from PHS.",
+    "spec": "Cold service",
+    "mode": -1,
+    "visibility": "published",
+    "model": "TR",
+    "custom": false,
+    "hasReference": true,
+    "attributes": []
+  },
+  {
+    "id": "PA3",
+    "name": "Three-Bolt Pipe Clamp",
+    "cat": 3,
+    "code": "PA3",
+    "book": "A",
+    "start": 21,
+    "end": 42,
+    "img": "/diagrams/PA3.png",
+    "description": "Three-Bolt Pipe Clamp · PA3. Check the dimensioned drawing, material notes and ordering table for the required size and connection.",
+    "spec": "Pipe attachment",
+    "mode": 3,
+    "visibility": "published",
+    "model": "PA3",
+    "custom": false,
+    "hasReference": true,
+    "attributes": []
+  },
+  {
+    "id": "PA4",
+    "name": "Four-Bolt Riser Clamp",
+    "cat": 3,
+    "code": "PA4",
+    "book": "A",
+    "start": 43,
+    "end": 45,
+    "img": "/diagrams/PA4.png",
+    "description": "Four-Bolt Riser Clamp · PA4. Check the dimensioned drawing, material notes and ordering table for the required size and connection.",
+    "spec": "Pipe attachment",
+    "mode": 3,
+    "visibility": "published",
+    "model": "PA4",
+    "custom": false,
+    "hasReference": true,
+    "attributes": []
+  },
+  {
+    "id": "PA6",
+    "name": "Six-Bolt Riser Clamp",
+    "cat": 3,
+    "code": "PA6",
+    "book": "A",
+    "start": 46,
+    "end": 60,
+    "img": "/diagrams/PA6.png",
+    "description": "Six-Bolt Riser Clamp · PA6. Check the dimensioned drawing, material notes and ordering table for the required size and connection.",
+    "spec": "Pipe attachment",
+    "mode": 3,
+    "visibility": "published",
+    "model": "PA6",
+    "custom": false,
+    "hasReference": true,
+    "attributes": []
+  },
+  {
+    "id": "PA7",
+    "name": "Flat Plate Riser Clamp",
+    "cat": 3,
+    "code": "PA7",
+    "book": "A",
+    "start": 61,
+    "end": 76,
+    "img": "/diagrams/PA7.png",
+    "description": "Flat Plate Riser Clamp · PA7. Check the dimensioned drawing, material notes and ordering table for the required size and connection.",
+    "spec": "Pipe attachment",
+    "mode": 3,
+    "visibility": "published",
+    "model": "PA7",
+    "custom": false,
+    "hasReference": true,
+    "attributes": []
+  },
+  {
+    "name": "Pipe Clamp Base",
+    "code": "PS1 / PS2 / PS3",
+    "cat": 3,
+    "description": "Pipe Clamp Base · PS1 / PS2 / PS3. Check the dimensioned drawing, material notes and ordering table for the required size and connection.",
+    "spec": "Pipe attachment",
+    "model": "PS",
+    "book": "A",
+    "hasReference": true,
+    "start": 77,
+    "end": 83,
+    "attributes": [
+      {
+        "label": "PS1",
+        "value": "Sliding or spreader beam base · PS1-T1, PS1-T2"
+      },
+      {
+        "label": "PS2",
+        "value": "Guide or vertical restraint · PS2-T1, PS2-T2"
+      },
+      {
+        "label": "PS3",
+        "value": "Horizontal pipe guide · PS3-T1, PS3-T2"
+      },
+      {
+        "label": "Alternate drawings",
+        "value": "Complete catalog, PDF pp. 194–198"
+      }
+    ],
+    "id": "PS",
+    "mode": -1,
+    "custom": false,
+    "img": "/diagrams/PS.png",
+    "visibility": "published"
+  },
+  {
+    "name": "Grip & Non-Grip U-Bolts",
+    "code": "PA8 / PA9",
+    "cat": 3,
+    "description": "Grip & Non-Grip U-Bolts · PA8 / PA9. Check the dimensioned drawing, material notes and ordering table for the required size and connection.",
+    "spec": "Pipe attachment",
+    "model": "PA8",
+    "book": "A",
+    "hasReference": true,
+    "start": 90,
+    "end": 90,
+    "attributes": [
+      {
+        "label": "PA8",
+        "value": "Grip U-bolt"
+      },
+      {
+        "label": "PA9",
+        "value": "Non-grip U-bolt"
+      }
+    ],
+    "id": "PA8",
+    "mode": -1,
+    "custom": false,
+    "img": "/diagrams/PA8.png",
+    "visibility": "published"
+  },
+  {
+    "id": "PA10",
+    "name": "Clevis Hanger",
+    "cat": 3,
+    "code": "PA10",
+    "book": "A",
+    "start": 91,
+    "end": 91,
+    "img": "/diagrams/PA10.png",
+    "description": "Clevis Hanger · PA10. Check the dimensioned drawing, material notes and ordering table for the required size and connection.",
+    "spec": "Pipe attachment",
+    "mode": 3,
+    "visibility": "published",
+    "model": "PA10",
+    "custom": false,
+    "hasReference": true,
+    "attributes": []
+  },
+  {
+    "id": "PA20",
+    "name": "Offset Pipe Clamp",
+    "cat": 3,
+    "code": "PA20",
+    "book": "A",
+    "start": 95,
+    "end": 95,
+    "img": "/diagrams/PA20.png",
+    "description": "Offset Pipe Clamp · PA20. Check the dimensioned drawing, material notes and ordering table for the required size and connection.",
+    "spec": "Pipe attachment",
+    "mode": -1,
+    "visibility": "published",
+    "model": "PA20",
+    "custom": false,
+    "hasReference": true,
+    "attributes": []
+  },
+  {
+    "name": "Hold-Down & Anchor Clamps",
+    "code": "PA22 / PA23",
+    "cat": 3,
+    "description": "Hold-Down & Anchor Clamps · PA22 / PA23. Check the dimensioned drawing, material notes and ordering table for the required size and connection.",
+    "spec": "Pipe attachment",
+    "model": "PA22",
+    "book": "A",
+    "hasReference": true,
+    "start": 96,
+    "end": 96,
+    "attributes": [
+      {
+        "label": "PA22",
+        "value": "Hold-down pipe clamp"
+      },
+      {
+        "label": "PA23",
+        "value": "Anchor hold-down clamp"
+      }
+    ],
+    "id": "PA22",
+    "mode": -1,
+    "custom": false,
+    "img": "/diagrams/PA22.png",
+    "visibility": "published"
+  },
+  {
+    "id": "PCL",
+    "name": "Light Duty Clamp Base",
+    "cat": 3,
+    "code": "PCL",
+    "book": "A",
+    "start": 97,
+    "end": 97,
+    "img": "/diagrams/PCL.png",
+    "description": "Light Duty Clamp Base · PCL. Check the dimensioned drawing, material notes and ordering table for the required size and connection.",
+    "spec": "Pipe attachment",
+    "mode": -1,
+    "visibility": "published",
+    "model": "PCL",
+    "custom": false,
+    "hasReference": true,
+    "attributes": []
+  },
+  {
+    "id": "UA1",
+    "name": "Lug Attachment",
+    "cat": 4,
+    "code": "UA1",
+    "book": "A",
+    "start": 8,
+    "end": 8,
+    "img": "/diagrams/UA1.png",
+    "description": "Lug Attachment · UA1. Check the dimensioned drawing, material notes and ordering table for the required size and connection.",
+    "spec": "Structural attachment",
+    "mode": -1,
+    "visibility": "published",
+    "model": "UA1",
+    "custom": false,
+    "hasReference": true,
+    "attributes": []
+  },
+  {
+    "id": "UA2",
+    "name": "Beam Welding Attachment",
+    "cat": 4,
+    "code": "UA2",
+    "book": "A",
+    "start": 8,
+    "end": 8,
+    "img": "/diagrams/UA2.png",
+    "description": "Beam Welding Attachment · UA2. Check the dimensioned drawing, material notes and ordering table for the required size and connection.",
+    "spec": "Structural attachment",
+    "mode": -1,
+    "visibility": "published",
+    "model": "UA2",
+    "custom": false,
+    "hasReference": true,
+    "attributes": []
+  },
+  {
+    "id": "UA3",
+    "name": "Rocking Washer Attachment",
+    "cat": 4,
+    "code": "UA3",
+    "book": "A",
+    "start": 8,
+    "end": 8,
+    "img": "/diagrams/UA3.png",
+    "description": "Rocking Washer Attachment · UA3. Check the dimensioned drawing, material notes and ordering table for the required size and connection.",
+    "spec": "Structural attachment",
+    "mode": -1,
+    "visibility": "published",
+    "model": "UA3",
+    "custom": false,
+    "hasReference": true,
+    "attributes": []
+  },
+  {
+    "id": "UA4",
+    "name": "Inverted Beam Attachment",
+    "cat": 4,
+    "code": "UA4",
+    "book": "A",
+    "start": 9,
+    "end": 9,
+    "img": "/diagrams/UA4.png",
+    "description": "Inverted Beam Attachment · UA4. Check the dimensioned drawing, material notes and ordering table for the required size and connection.",
+    "spec": "Structural attachment",
+    "mode": -1,
+    "visibility": "published",
+    "model": "UA4",
+    "custom": false,
+    "hasReference": true,
+    "attributes": []
+  },
+  {
+    "id": "UA5",
+    "name": "Ceiling Plate",
+    "cat": 4,
+    "code": "UA5",
+    "book": "A",
+    "start": 9,
+    "end": 9,
+    "img": "/diagrams/UA5.png",
+    "description": "Ceiling Plate · UA5. Check the dimensioned drawing, material notes and ordering table for the required size and connection.",
+    "spec": "Structural attachment",
+    "mode": -1,
+    "visibility": "published",
+    "model": "UA5",
+    "custom": false,
+    "hasReference": true,
+    "attributes": []
+  },
+  {
+    "id": "UA6",
+    "name": "Beam Clamp",
+    "cat": 4,
+    "code": "UA6",
+    "book": "A",
+    "start": 88,
+    "end": 88,
+    "img": "/diagrams/UA6.png",
+    "description": "Beam Clamp · UA6. Check the dimensioned drawing, material notes and ordering table for the required size and connection.",
+    "spec": "Structural attachment",
+    "mode": -1,
+    "visibility": "published",
+    "model": "UA6",
+    "custom": false,
+    "hasReference": true,
+    "attributes": []
+  },
+  {
+    "id": "RA1",
+    "name": "Eye Rod",
+    "cat": 4,
+    "code": "RA1",
+    "book": "A",
+    "start": 9,
+    "end": 9,
+    "img": "/diagrams/RA1.png",
+    "description": "Eye Rod · RA1. Check the dimensioned drawing, material notes and ordering table for the required size and connection.",
+    "spec": "Rod hardware",
+    "mode": -1,
+    "visibility": "published",
+    "model": "RA1",
+    "custom": false,
+    "hasReference": true,
+    "attributes": []
+  },
+  {
+    "name": "Hanger & All-Thread Rods",
+    "code": "RA2 / RA3",
+    "cat": 4,
+    "description": "Hanger & All-Thread Rods · RA2 / RA3. Check the dimensioned drawing, material notes and ordering table for the required size and connection.",
+    "spec": "Rod hardware",
+    "model": "RA2",
+    "book": "A",
+    "hasReference": true,
+    "start": 10,
+    "end": 10,
+    "attributes": [
+      {
+        "label": "RA2",
+        "value": "Hanger rod"
+      },
+      {
+        "label": "RA3",
+        "value": "All-thread rod"
+      }
+    ],
+    "id": "RA2",
+    "mode": 7,
+    "custom": false,
+    "img": "/diagrams/RA2.png",
+    "visibility": "published"
+  },
+  {
+    "name": "Locknut, Nut & Flat Washer",
+    "code": "RA4 / RA5 / RA6",
+    "cat": 4,
+    "description": "Locknut, Nut & Flat Washer · RA4 / RA5 / RA6. Check the dimensioned drawing, material notes and ordering table for the required size and connection.",
+    "spec": "Rod hardware",
+    "model": "RA4",
+    "book": "A",
+    "hasReference": true,
+    "start": 10,
+    "end": 10,
+    "attributes": [
+      {
+        "label": "RA4",
+        "value": "Locknut"
+      },
+      {
+        "label": "RA5",
+        "value": "Full nut"
+      },
+      {
+        "label": "RA6",
+        "value": "Flat washer"
+      }
+    ],
+    "id": "RA4",
+    "mode": -1,
+    "custom": false,
+    "img": "/diagrams/RA4.png",
+    "visibility": "published"
+  },
+  {
+    "name": "Rod Couplings",
+    "code": "RA7 / RA7A / RA7B",
+    "cat": 4,
+    "description": "Rod Couplings · RA7 / RA7A / RA7B. Check the dimensioned drawing, material notes and ordering table for the required size and connection.",
+    "spec": "Rod hardware",
+    "model": "RA7",
+    "book": "B",
+    "hasReference": true,
+    "start": 125,
+    "end": 125,
+    "attributes": [
+      {
+        "label": "RA7",
+        "value": "Rod coupling"
+      },
+      {
+        "label": "RA7A",
+        "value": "Round rod coupling"
+      },
+      {
+        "label": "RA7B",
+        "value": "Pipe rod coupling"
+      }
+    ],
+    "id": "RA7",
+    "mode": -1,
+    "custom": false,
+    "img": "/diagrams/RA7.png",
+    "visibility": "published"
+  },
+  {
+    "name": "Turnbuckles",
+    "code": "RA8 / RA8A – RA8E",
+    "cat": 4,
+    "description": "Turnbuckles · RA8 / RA8A – RA8E. Check the dimensioned drawing, material notes and ordering table for the required size and connection.",
+    "spec": "Rod hardware",
+    "model": "RA8",
+    "book": "B",
+    "hasReference": true,
+    "start": 126,
+    "end": 126,
+    "attributes": [
+      {
+        "label": "RA8",
+        "value": "Right-hand and left-hand threads"
+      },
+      {
+        "label": "RA8A",
+        "value": "Right-hand threads at both ends"
+      },
+      {
+        "label": "Tubular figures",
+        "value": "RA8B and RA8C · pipe turnbuckles"
+      },
+      {
+        "label": "Profiled figures",
+        "value": "RA8D and RA8E"
+      }
+    ],
+    "id": "RA8",
+    "mode": -1,
+    "custom": false,
+    "img": "/diagrams/RA8.png",
+    "visibility": "published"
+  },
+  {
+    "name": "Spherical Washer & Cup",
+    "code": "RA9 / RA10",
+    "cat": 4,
+    "description": "Spherical Washer & Cup · RA9 / RA10. Check the dimensioned drawing, material notes and ordering table for the required size and connection.",
+    "spec": "Rod hardware",
+    "model": "RA9",
+    "book": "B",
+    "hasReference": true,
+    "start": 127,
+    "end": 127,
+    "attributes": [
+      {
+        "label": "RA9",
+        "value": "Spherical washer"
+      },
+      {
+        "label": "RA10",
+        "value": "Cup for spherical washer"
+      }
+    ],
+    "id": "RA9",
+    "mode": -1,
+    "custom": false,
+    "img": "/diagrams/RA9.png",
+    "visibility": "published"
+  },
+  {
+    "name": "Dual-Faced Rocking Washer",
+    "code": "RA11 / RA12",
+    "cat": 4,
+    "description": "Dual-Faced Rocking Washer · RA11 / RA12. Check the dimensioned drawing, material notes and ordering table for the required size and connection.",
+    "spec": "Rod hardware",
+    "model": "RA11",
+    "book": "A",
+    "hasReference": true,
+    "start": 12,
+    "end": 12,
+    "attributes": [
+      {
+        "label": "RA11",
+        "value": "Dual-faced rocker washer"
+      },
+      {
+        "label": "RA12",
+        "value": "Plate for dual-faced rocking washer"
+      }
+    ],
+    "id": "RA11",
+    "mode": -1,
+    "custom": false,
+    "img": "/diagrams/RA11.png",
+    "visibility": "published"
+  },
+  {
+    "name": "Rod Clevis",
+    "code": "RA13 / RA13A / RA13B",
+    "cat": 4,
+    "description": "Rod Clevis · RA13 / RA13A / RA13B. Check the dimensioned drawing, material notes and ordering table for the required size and connection.",
+    "spec": "Rod hardware",
+    "model": "RA13",
+    "book": "B",
+    "hasReference": true,
+    "start": 128,
+    "end": 129,
+    "attributes": [
+      {
+        "label": "RA13",
+        "value": "Rod clevis"
+      },
+      {
+        "label": "RA13A",
+        "value": "Profiled clevis"
+      },
+      {
+        "label": "RA13B",
+        "value": "Fabricated clevis"
+      }
+    ],
+    "id": "RA13",
+    "mode": -1,
+    "custom": false,
+    "img": "/diagrams/RA13.png",
+    "visibility": "published"
+  },
+  {
+    "id": "RA14",
+    "name": "Clevis Pin",
+    "cat": 4,
+    "code": "RA14",
+    "book": "A",
+    "start": 13,
+    "end": 13,
+    "img": "/diagrams/RA14.png",
+    "description": "Clevis Pin · RA14. Check the dimensioned drawing, material notes and ordering table for the required size and connection.",
+    "spec": "Rod hardware",
+    "mode": -1,
+    "visibility": "published",
+    "model": "RA14",
+    "custom": false,
+    "hasReference": true,
+    "attributes": []
+  },
+  {
+    "name": "Weldless Eye Nut & Spade End",
+    "code": "RA15 / RA15A",
+    "cat": 4,
+    "description": "Weldless Eye Nut & Spade End · RA15 / RA15A. Check the dimensioned drawing, material notes and ordering table for the required size and connection.",
+    "spec": "Rod hardware",
+    "model": "RA15",
+    "book": "B",
+    "hasReference": true,
+    "start": 130,
+    "end": 130,
+    "attributes": [
+      {
+        "label": "RA15",
+        "value": "Weldless eye nut"
+      },
+      {
+        "label": "RA15A",
+        "value": "Spade end"
+      }
+    ],
+    "id": "RA15",
+    "mode": -1,
+    "custom": false,
+    "img": "/diagrams/RA15.png",
+    "visibility": "published"
+  },
+  {
+    "name": "Forged Eyebolt",
+    "code": "RA16 / RA16A",
+    "cat": 4,
+    "description": "Forged Eyebolt · RA16 / RA16A. Check the dimensioned drawing, material notes and ordering table for the required size and connection.",
+    "spec": "Rod hardware",
+    "model": "RA16",
+    "book": "A",
+    "hasReference": true,
+    "start": 88,
+    "end": 88,
+    "attributes": [
+      {
+        "label": "RA16",
+        "value": "Right-hand forged eyebolt"
+      },
+      {
+        "label": "RA16A",
+        "value": "Left-hand forged eyebolt"
+      }
+    ],
+    "id": "RA16",
+    "mode": -1,
+    "custom": false,
+    "img": "/diagrams/RA16.png",
+    "visibility": "published"
+  },
+  {
+    "name": "Eye Rods",
+    "code": "RA17 / RA18",
+    "cat": 4,
+    "description": "Eye Rods · RA17 / RA18. Check the dimensioned drawing, material notes and ordering table for the required size and connection.",
+    "spec": "Rod hardware",
+    "model": "RA17",
+    "book": "A",
+    "hasReference": true,
+    "start": 88,
+    "end": 88,
+    "attributes": [
+      {
+        "label": "RA17",
+        "value": "Bent eye rod · right-hand thread"
+      },
+      {
+        "label": "RA18",
+        "value": "Welded bent eye rod · right-hand thread"
+      }
+    ],
+    "id": "RA17",
+    "mode": -1,
+    "custom": false,
+    "img": "/diagrams/RA17.png",
+    "visibility": "published"
+  },
+  {
+    "id": "RA19",
+    "name": "Double Bent Eye Rod",
+    "cat": 4,
+    "code": "RA19",
+    "book": "A",
+    "start": 88,
+    "end": 88,
+    "img": "/diagrams/RA19.png",
+    "description": "Double Bent Eye Rod · RA19. Check the dimensioned drawing, material notes and ordering table for the required size and connection.",
+    "spec": "Rod hardware",
+    "mode": -1,
+    "visibility": "published",
+    "model": "RA19",
+    "custom": false,
+    "hasReference": true,
+    "attributes": []
+  },
+  {
+    "id": "TB6",
+    "name": "I-Beam Spreader",
+    "cat": 4,
+    "code": "TB6",
+    "book": "A",
+    "start": 84,
+    "end": 84,
+    "img": "/diagrams/TB6.png",
+    "description": "I-Beam Spreader · TB6. Check the dimensioned drawing, material notes and ordering table for the required size and connection.",
+    "spec": "Support hardware",
+    "mode": -1,
+    "visibility": "published",
+    "model": "TB6",
+    "custom": false,
+    "hasReference": true,
+    "attributes": []
+  },
+  {
+    "name": "Twin Channel Spreader",
+    "code": "TB7 / TB8",
+    "cat": 4,
+    "description": "Twin Channel Spreader · TB7 / TB8. Check the dimensioned drawing, material notes and ordering table for the required size and connection.",
+    "spec": "Support hardware",
+    "model": "TB7",
+    "book": "A",
+    "hasReference": true,
+    "start": 85,
+    "end": 86,
+    "attributes": [
+      {
+        "label": "TB7A",
+        "value": "Twin channel spreader for straight rods"
+      },
+      {
+        "label": "TB7B",
+        "value": "Spreader with spherical washer"
+      },
+      {
+        "label": "TB7C",
+        "value": "Spreader with dual-faced rocker washer"
+      },
+      {
+        "label": "Batten plate",
+        "value": "TB8A, TB8B or TB8C"
+      }
+    ],
+    "id": "TB7",
+    "mode": -1,
+    "custom": false,
+    "img": "/diagrams/TB7.png",
+    "visibility": "published"
+  },
+  {
+    "name": "Expansion & Adhesive Anchors",
+    "code": "HSA / KA / HSL / HVU",
+    "cat": 4,
+    "description": "Expansion & Adhesive Anchors · HSA / KA / HSL / HVU. Check the dimensioned drawing, material notes and ordering table for the required size and connection.",
+    "spec": "Support hardware",
+    "model": "ANCHOR",
+    "book": "A",
+    "hasReference": true,
+    "start": 89,
+    "end": 89,
+    "attributes": [
+      {
+        "label": "HSA KA",
+        "value": "Hilti concrete fixing"
+      },
+      {
+        "label": "HSL",
+        "value": "Hilti sleeve anchor"
+      },
+      {
+        "label": "Adhesive accessory",
+        "value": "HVU capsule with HAS rod"
+      },
+      {
+        "label": "Source note",
+        "value": "The index on p. 5 reads HVC. The undercut anchor drawing on p. 89 reads HUC. Confirm the designation with the supplier."
+      }
+    ],
+    "id": "ANCHOR",
+    "mode": -1,
+    "custom": false,
+    "img": "/diagrams/ANCHOR.png",
+    "visibility": "published"
+  },
+  {
+    "name": "Welded Overstraps · 2A & 2B",
+    "code": "PA11 – PA12",
+    "cat": 4,
+    "description": "Welded Overstraps · 2A & 2B · PA11 – PA12. Check the dimensioned drawing, material notes and ordering table for the required size and connection.",
+    "spec": "Support hardware",
+    "model": "PA11",
+    "book": "A",
+    "hasReference": true,
+    "start": 91,
+    "end": 91,
+    "attributes": [
+      {
+        "label": "PA11",
+        "value": "Welded overstrap Type 2A"
+      },
+      {
+        "label": "PA12",
+        "value": "Welded overstrap Type 2B"
+      }
+    ],
+    "id": "PA11",
+    "mode": -1,
+    "custom": false,
+    "img": "/diagrams/PA11.png",
+    "visibility": "published"
+  },
+  {
+    "name": "Welded Overstraps · 3A & 3B",
+    "code": "PA13 – PA14",
+    "cat": 4,
+    "description": "Welded Overstraps · 3A & 3B · PA13 – PA14. Check the dimensioned drawing, material notes and ordering table for the required size and connection.",
+    "spec": "Support hardware",
+    "model": "PA13",
+    "book": "A",
+    "hasReference": true,
+    "start": 92,
+    "end": 92,
+    "attributes": [
+      {
+        "label": "PA13",
+        "value": "Welded overstrap Type 3A"
+      },
+      {
+        "label": "PA14",
+        "value": "Welded overstrap Type 3B"
+      }
+    ],
+    "id": "PA13",
+    "mode": -1,
+    "custom": false,
+    "img": "/diagrams/PA13.png",
+    "visibility": "published"
+  },
+  {
+    "name": "Welded Overstraps · 4 & 5",
+    "code": "PA15 – PA16",
+    "cat": 4,
+    "description": "Welded Overstraps · 4 & 5 · PA15 – PA16. Check the dimensioned drawing, material notes and ordering table for the required size and connection.",
+    "spec": "Support hardware",
+    "model": "PA15",
+    "book": "A",
+    "hasReference": true,
+    "start": 93,
+    "end": 93,
+    "attributes": [
+      {
+        "label": "PA15",
+        "value": "Welded overstrap Type 4"
+      },
+      {
+        "label": "PA16",
+        "value": "Welded overstrap Type 5 on p. 93. A different PA16 pipe lug is shown on p. 99."
+      }
+    ],
+    "id": "PA15",
+    "mode": -1,
+    "custom": false,
+    "img": "/diagrams/PA15.png",
+    "visibility": "published"
+  },
+  {
+    "name": "Welded Overstraps · 6, 1A & 1B",
+    "code": "PA17 – PA19",
+    "cat": 4,
+    "description": "Welded Overstraps · 6, 1A & 1B · PA17 – PA19. Check the dimensioned drawing, material notes and ordering table for the required size and connection.",
+    "spec": "Support hardware",
+    "model": "PA17",
+    "book": "A",
+    "hasReference": true,
+    "start": 94,
+    "end": 94,
+    "attributes": [
+      {
+        "label": "PA17",
+        "value": "Welded overstrap Type 6"
+      },
+      {
+        "label": "PA18",
+        "value": "Welded overstrap Type 1A"
+      },
+      {
+        "label": "PA19",
+        "value": "Welded overstrap Type 1B"
+      }
+    ],
+    "id": "PA17",
+    "mode": -1,
+    "custom": false,
+    "img": "/diagrams/PA17.png",
+    "visibility": "published"
+  },
+  {
+    "name": "Adjustable Pedestal",
+    "code": "PA21",
+    "cat": 4,
+    "description": "Adjustable Pedestal · PA21. Check the dimensioned drawing, material notes and ordering table for the required size and connection.",
+    "spec": "Support hardware",
+    "model": "PA21",
+    "book": "A",
+    "hasReference": true,
+    "start": 95,
+    "end": 95,
+    "attributes": [
+      {
+        "label": "Pedestal Type A",
+        "value": "Curved seat"
+      },
+      {
+        "label": "Pedestal Type B",
+        "value": "Roller · PR2"
+      },
+      {
+        "label": "Pedestal Type C",
+        "value": "U-bolt · PA8"
+      },
+      {
+        "label": "Pedestal Type D",
+        "value": "Clamp · PA2"
+      },
+      {
+        "label": "Pedestal Type E",
+        "value": "Anchor hold-down · PA23"
+      },
+      {
+        "label": "Pedestal Type F",
+        "value": "Roller chair · PR5"
+      }
+    ],
+    "id": "PA21",
+    "mode": -1,
+    "custom": false,
+    "img": "/diagrams/PA21.png",
+    "visibility": "published"
+  },
+  {
+    "name": "Light & Heavy Duty Bases",
+    "code": "PBL / PBH",
+    "cat": 4,
+    "description": "Light & Heavy Duty Bases · PBL / PBH. Check the dimensioned drawing, material notes and ordering table for the required size and connection.",
+    "spec": "Support hardware",
+    "model": "PBL",
+    "book": "A",
+    "hasReference": true,
+    "start": 97,
+    "end": 97,
+    "attributes": [
+      {
+        "label": "PBL",
+        "value": "Light duty pipe base"
+      },
+      {
+        "label": "PBH",
+        "value": "Heavy duty pipe base"
+      }
+    ],
+    "id": "PBL",
+    "mode": -1,
+    "custom": false,
+    "img": "/diagrams/PBL.png",
+    "visibility": "published"
+  },
+  {
+    "name": "Tubular & Sectional Bases",
+    "code": "PTB / PTE / PSB",
+    "cat": 4,
+    "description": "Tubular & Sectional Bases · PTB / PTE / PSB. Check the dimensioned drawing, material notes and ordering table for the required size and connection.",
+    "spec": "Support hardware",
+    "model": "PTB",
+    "book": "A",
+    "hasReference": true,
+    "start": 98,
+    "end": 98,
+    "attributes": [
+      {
+        "label": "PTB",
+        "value": "Tubular base under straight pipe"
+      },
+      {
+        "label": "PTE",
+        "value": "Tubular base under an elbow"
+      },
+      {
+        "label": "PSB",
+        "value": "Sectional base"
+      }
+    ],
+    "id": "PTB",
+    "mode": -1,
+    "custom": false,
+    "img": "/diagrams/PTB.png",
+    "visibility": "published"
+  },
+  {
+    "id": "LUG",
+    "name": "Pipe Lug Attachment",
+    "cat": 4,
+    "code": "PA16",
+    "book": "A",
+    "start": 99,
+    "end": 99,
+    "img": "/diagrams/LUG.png",
+    "description": "Pipe Lug Attachment · PA16. Check the dimensioned drawing, material notes and ordering table for the required size and connection.",
+    "spec": "Support hardware",
+    "mode": -1,
+    "visibility": "published",
+    "model": "LUG",
+    "custom": false,
+    "hasReference": true,
+    "attributes": []
+  },
+  {
+    "id": "PCS",
+    "name": "Insulation Protection Saddles",
+    "cat": 4,
+    "code": "PCS",
+    "book": "A",
+    "start": 100,
+    "end": 101,
+    "img": "/diagrams/PCS.png",
+    "description": "Insulation Protection Saddles · PCS. Check the dimensioned drawing, material notes and ordering table for the required size and connection.",
+    "spec": "Support hardware",
+    "mode": -1,
+    "visibility": "published",
+    "model": "PCS",
+    "custom": false,
+    "hasReference": true,
+    "attributes": []
+  },
+  {
+    "id": "PR1",
+    "name": "Short Pattern Pipe Roller",
+    "cat": 4,
+    "code": "PR1",
+    "book": "A",
+    "start": 102,
+    "end": 102,
+    "img": "/diagrams/PR1.png",
+    "description": "Short Pattern Pipe Roller · PR1. Check the dimensioned drawing, material notes and ordering table for the required size and connection.",
+    "spec": "Rolling support",
+    "mode": -1,
+    "visibility": "published",
+    "model": "PR1",
+    "custom": false,
+    "hasReference": true,
+    "attributes": []
+  },
+  {
+    "id": "PR2",
+    "name": "Adjustable Roller Stand",
+    "cat": 4,
+    "code": "PR2",
+    "book": "A",
+    "start": 102,
+    "end": 102,
+    "img": "/diagrams/PR2.png",
+    "description": "Adjustable Roller Stand · PR2. Check the dimensioned drawing, material notes and ordering table for the required size and connection.",
+    "spec": "Rolling support",
+    "mode": -1,
+    "visibility": "published",
+    "model": "PR2",
+    "custom": false,
+    "hasReference": true,
+    "attributes": []
+  },
+  {
+    "id": "PR3",
+    "name": "Pipe Roller & Stand",
+    "cat": 4,
+    "code": "PR3",
+    "book": "A",
+    "start": 103,
+    "end": 103,
+    "img": "/diagrams/PR3.png",
+    "description": "Pipe Roller & Stand · PR3. Check the dimensioned drawing, material notes and ordering table for the required size and connection.",
+    "spec": "Rolling support",
+    "mode": -1,
+    "visibility": "published",
+    "model": "PR3",
+    "custom": false,
+    "hasReference": true,
+    "attributes": []
+  },
+  {
+    "id": "PR4",
+    "name": "Pipe Roller",
+    "cat": 4,
+    "code": "PR4",
+    "book": "A",
+    "start": 103,
+    "end": 103,
+    "img": "/diagrams/PR4.png",
+    "description": "Pipe Roller · PR4. Check the dimensioned drawing, material notes and ordering table for the required size and connection.",
+    "spec": "Rolling support",
+    "mode": -1,
+    "visibility": "published",
+    "model": "PR4",
+    "custom": false,
+    "hasReference": true,
+    "attributes": []
+  },
+  {
+    "id": "PR5",
+    "name": "Adjustable Roller Chair",
+    "cat": 4,
+    "code": "PR5",
+    "book": "A",
+    "start": 104,
+    "end": 104,
+    "img": "/diagrams/PR5.png",
+    "description": "Adjustable Roller Chair · PR5. Check the dimensioned drawing, material notes and ordering table for the required size and connection.",
+    "spec": "Rolling support",
+    "mode": -1,
+    "visibility": "published",
+    "model": "PR5",
+    "custom": false,
+    "hasReference": true,
+    "attributes": []
+  },
+  {
+    "id": "PR6",
+    "name": "Support Roller Chair",
+    "cat": 4,
+    "code": "PR6",
+    "book": "A",
+    "start": 104,
+    "end": 104,
+    "img": "/diagrams/PR6.png",
+    "description": "Support Roller Chair · PR6. Check the dimensioned drawing, material notes and ordering table for the required size and connection.",
+    "spec": "Rolling support",
+    "mode": -1,
+    "visibility": "published",
+    "model": "PR6",
+    "custom": false,
+    "hasReference": true,
+    "attributes": []
+  },
+  {
+    "name": "Pipe Alignment Guide",
+    "code": "PAL A / B",
+    "cat": 4,
+    "description": "Pipe Alignment Guide · PAL A / B. Check the dimensioned drawing, material notes and ordering table for the required size and connection.",
+    "spec": "Support hardware",
+    "model": "PAL",
+    "book": "A",
+    "hasReference": true,
+    "start": 105,
+    "end": 105,
+    "attributes": [
+      {
+        "label": "PAL A",
+        "value": "Type A pipe alignment guide"
+      },
+      {
+        "label": "PAL B",
+        "value": "Type B pipe alignment guide"
+      }
+    ],
+    "id": "PAL",
+    "mode": -1,
+    "custom": false,
+    "img": "/diagrams/PAL.png",
+    "visibility": "published"
+  },
+  {
+    "name": "Inverted Vertical Constant Hanger · VU1",
+    "code": "VU1",
+    "cat": 1,
+    "description": "This constant effort unit has an inverted vertical spring housing. Check the support envelope and mounting arrangement against the PHS drawing.",
+    "spec": "Single-point suspension",
+    "model": "VU1",
+    "book": "C",
+    "hasReference": true,
+    "start": 11,
+    "end": 11,
+    "attributes": [
+      {
+        "label": "Mounting",
+        "value": "Single-point suspension"
+      },
+      {
+        "label": "Type index",
+        "value": "Constant Effort Supports, PDF p. 3"
+      }
+    ],
+    "id": "VU1",
+    "mode": -1,
+    "custom": true,
+    "img": "/diagrams/fig-VU1.webp",
+    "visibility": "published"
+  },
+  {
+    "name": "Trapeze Variable Spring Support",
+    "code": "Type G",
+    "cat": 0,
+    "description": "Two spring units carry a common crossbeam. See the Type G drawing on the second sheet for each VS range. Ask PHS to check both spring loads and the crossbeam weight.",
+    "spec": "Paired spring units with a crossbeam",
+    "model": "VSG",
+    "book": "V",
+    "hasReference": true,
+    "start": 9,
+    "end": 17,
+    "attributes": [
+      {
+        "label": "Support type",
+        "value": "Double variable hanger · Type G"
+      },
+      {
+        "label": "Dimension sheets",
+        "value": "VS1 p. 9, VS2 p. 11, VS3 p. 13, VS4 p. 15, VS5 p. 17"
+      },
+      {
+        "label": "Selection",
+        "value": "Manual engineering review"
+      }
+    ],
+    "id": "VSG",
+    "mode": -1,
+    "custom": true,
+    "img": "/diagrams/fig-VSG.webp",
+    "visibility": "published"
+  },
+  {
+    "name": "Inverted Vertical Constant Hanger · VU2",
+    "code": "VU2",
+    "cat": 1,
+    "description": "This constant effort unit has an inverted vertical spring housing. Check the support envelope and mounting arrangement against the PHS drawing.",
+    "spec": "Two-point suspension",
+    "model": "VU2",
+    "book": "C",
+    "hasReference": true,
+    "start": 11,
+    "end": 11,
+    "attributes": [
+      {
+        "label": "Mounting",
+        "value": "Double point suspension"
+      },
+      {
+        "label": "Type index",
+        "value": "Constant Effort Supports, PDF p. 3"
+      }
+    ],
+    "id": "VU2",
+    "mode": -1,
+    "custom": true,
+    "img": "/diagrams/fig-VU2.webp",
+    "visibility": "published"
+  },
+  {
+    "name": "Inverted Vertical Constant Support · VUB",
+    "code": "VUB",
+    "cat": 1,
+    "description": "This constant effort unit has an inverted vertical spring housing. Check the support envelope and mounting arrangement against the PHS drawing.",
+    "spec": "Base mounted",
+    "model": "VUB",
+    "book": "C",
+    "hasReference": true,
+    "start": 34,
+    "end": 34,
+    "attributes": [
+      {
+        "label": "Mounting",
+        "value": "Base mounted"
+      },
+      {
+        "label": "Type index",
+        "value": "Constant Effort Supports, PDF p. 3"
+      }
+    ],
+    "id": "VUB",
+    "mode": -1,
+    "custom": true,
+    "img": "/diagrams/fig-VUB.webp",
+    "visibility": "published"
+  },
+  {
+    "name": "Two-Way Guide Pipe Clamp Base",
+    "code": "PS4",
+    "cat": 3,
+    "description": "Four guide faces restrain the pipe in two directions. See the PS4-T1 and PS4-T2 drawings and the corresponding size table. Confirm the arrangement with PHS.",
+    "spec": "Horizontal or vertical pipe",
+    "model": "PS4",
+    "book": "B",
+    "hasReference": true,
+    "start": 194,
+    "end": 198,
+    "attributes": [
+      {
+        "label": "Figures",
+        "value": "PS4-T1, PS4-T2"
+      },
+      {
+        "label": "Additional reference",
+        "value": "Pipe Clamps & Ancillaries, PDF pp. 77–83"
+      }
+    ],
+    "id": "PS4",
+    "mode": -1,
+    "custom": true,
+    "img": "/diagrams/fig-PS4.webp",
+    "visibility": "published"
+  },
+  {
+    "name": "Counterweight Support",
+    "code": "Counterweight",
+    "cat": 1,
+    "description": "A weight stack and lever balance the supported load. PHS shows several custom counter weight assemblies on this sheet. Request a project-specific drawing and rating.",
+    "spec": "Custom lever and weight assembly",
+    "model": "COUNTERWEIGHT",
+    "book": "B",
+    "hasReference": true,
+    "start": 217,
+    "end": 217,
+    "attributes": [
+      {
+        "label": "Design basis",
+        "value": "Custom built · no standard part number shown"
+      },
+      {
+        "label": "Additional reference",
+        "value": "PHS Newsletter 17"
+      }
+    ],
+    "id": "COUNTERWEIGHT",
+    "mode": -1,
+    "custom": true,
+    "img": "/diagrams/fig-COUNTERWEIGHT.webp",
+    "visibility": "published"
+  },
+  {
+    "name": "Left-Hand Welded Eye Rod",
+    "code": "RA18A",
+    "cat": 4,
+    "description": "The formed eye is welded to the shank. Use the left-hand thread designation when specifying this eye rod.",
+    "spec": "Welded bent eye · left-hand thread",
+    "model": "RA18A",
+    "book": "A",
+    "hasReference": true,
+    "start": 88,
+    "end": 88,
+    "attributes": [
+      {
+        "label": "Corresponding RH figure",
+        "value": "RA18"
+      }
+    ],
+    "id": "RA18A",
+    "mode": -1,
+    "custom": true,
+    "img": "/diagrams/fig-RA18A.webp",
+    "visibility": "published"
+  },
+  {
+    "name": "Left-Hand Bent Eye Rod",
+    "code": "RA17A",
+    "cat": 4,
+    "description": "Left-hand threaded version of the bent eye rod. Specify the thread, eye diameter and length using the RA17A figure.",
+    "spec": "Bent eye · left-hand thread",
+    "model": "RA17A",
+    "book": "A",
+    "hasReference": true,
+    "start": 88,
+    "end": 88,
+    "attributes": [
+      {
+        "label": "Corresponding RH figure",
+        "value": "RA17"
+      }
+    ],
+    "id": "RA17A",
+    "mode": -1,
+    "custom": true,
+    "img": "/diagrams/fig-RA17A.webp",
+    "visibility": "published"
+  },
+  {
+    "name": "Hilti HST Concrete Anchor",
+    "code": "HST",
+    "cat": 4,
+    "description": "The size table includes the anchor length in the part designation. This is a catalog reference for a Hilti accessory. Obtain current selection and installation information from the anchor manufacturer.",
+    "spec": "Concrete fixing · third-party accessory",
+    "model": "ANCHOR",
+    "book": "A",
+    "hasReference": true,
+    "start": 89,
+    "end": 89,
+    "attributes": [
+      {
+        "label": "Manufacturer",
+        "value": "Hilti"
+      },
+      {
+        "label": "Source",
+        "value": "Dimensioned anchor figures on PDF p. 89"
+      }
+    ],
+    "id": "HST",
+    "mode": -1,
+    "custom": true,
+    "img": "/diagrams/ANCHOR.png",
+    "visibility": "published"
+  },
+  {
+    "name": "Hilti HVA Adhesive Anchor",
+    "code": "HVA",
+    "cat": 4,
+    "description": "The sheet also identifies an HVU capsule with a HAS rod. This is a catalog reference for a Hilti accessory. Obtain current selection and installation information from the anchor manufacturer.",
+    "spec": "Concrete fixing · third-party accessory",
+    "model": "HVA",
+    "book": "A",
+    "hasReference": true,
+    "start": 89,
+    "end": 89,
+    "attributes": [
+      {
+        "label": "Manufacturer",
+        "value": "Hilti"
+      },
+      {
+        "label": "Source",
+        "value": "Dimensioned anchor figures on PDF p. 89"
+      }
+    ],
+    "id": "HVA",
+    "mode": -1,
+    "custom": true,
+    "img": "/diagrams/fig-HVA.webp",
+    "visibility": "published"
+  },
+  {
+    "name": "Hilti HUC Undercut Anchor",
+    "code": "HUC",
+    "cat": 4,
+    "description": "The installation note specifies an undercutting tool. This is a catalog reference for a Hilti accessory. Obtain current selection and installation information from the anchor manufacturer.",
+    "spec": "Concrete fixing · third-party accessory",
+    "model": "HUC",
+    "book": "A",
+    "hasReference": true,
+    "start": 89,
+    "end": 89,
+    "attributes": [
+      {
+        "label": "Manufacturer",
+        "value": "Hilti"
+      },
+      {
+        "label": "Source",
+        "value": "Dimensioned anchor figures on PDF p. 89"
+      }
+    ],
+    "id": "HUC",
+    "mode": -1,
+    "custom": true,
+    "img": "/diagrams/fig-HUC.webp",
+    "visibility": "published"
+  },
+  {
+    "name": "Hilti HSL-TZ Sleeve Anchor",
+    "code": "HSL-TZ",
+    "cat": 4,
+    "description": "Check the HSL-TZ table separately from the HSL series. This is a catalog reference for a Hilti accessory. Obtain current selection and installation information from the anchor manufacturer.",
+    "spec": "Concrete fixing · third-party accessory",
+    "model": "HSL-TZ",
+    "book": "A",
+    "hasReference": true,
+    "start": 89,
+    "end": 89,
+    "attributes": [
+      {
+        "label": "Manufacturer",
+        "value": "Hilti"
+      },
+      {
+        "label": "Source",
+        "value": "Dimensioned anchor figures on PDF p. 89"
+      }
+    ],
+    "id": "HSL-TZ",
+    "mode": -1,
+    "custom": true,
+    "img": "/diagrams/fig-HSL-TZ.webp",
+    "visibility": "published"
+  },
+  {
+    "name": "Riser Clamp for Rigid Struts",
+    "code": "Riser",
+    "cat": 2,
+    "description": "For connecting a rigid strut to a riser. PHS lists this under special items. Ask PHS for geometry, connection and capacity. The illustration is representative only.",
+    "spec": "Special order · engineered to project",
+    "model": "PA4",
+    "book": "D",
+    "hasReference": true,
+    "start": 4,
+    "end": 4,
+    "attributes": [
+      {
+        "label": "Source section",
+        "value": "Dynamic restraints · Special items"
+      },
+      {
+        "label": "Ordering",
+        "value": "No standard figure number shown"
+      }
+    ],
+    "id": "STRUT-RISER",
+    "mode": -1,
+    "custom": true,
+    "img": "/diagrams/PA4.png",
+    "visibility": "published"
+  },
+  {
+    "name": "Stainless Steel Strut Clamp",
+    "code": "Stainless steel",
+    "cat": 2,
+    "description": "A stainless steel option for a dynamic restraint. PHS lists this under special items. Ask PHS for geometry, connection and capacity. The illustration is representative only.",
+    "spec": "Special order · engineered to project",
+    "model": "RY3",
+    "book": "D",
+    "hasReference": true,
+    "start": 4,
+    "end": 4,
+    "attributes": [
+      {
+        "label": "Source section",
+        "value": "Dynamic restraints · Special items"
+      },
+      {
+        "label": "Ordering",
+        "value": "No standard figure number shown"
+      }
+    ],
+    "id": "STRUT-SS",
+    "mode": -1,
+    "custom": true,
+    "img": "/diagrams/RY3.png",
+    "visibility": "published"
+  },
+  {
+    "name": "Inclined-Load Strut Clamp",
+    "code": "Inclined load",
+    "cat": 2,
+    "description": "For a rigid strut with an inclined load path. PHS lists this under special items. Ask PHS for geometry, connection and capacity. The illustration is representative only.",
+    "spec": "Special order · engineered to project",
+    "model": "RY4",
+    "book": "D",
+    "hasReference": true,
+    "start": 4,
+    "end": 4,
+    "attributes": [
+      {
+        "label": "Source section",
+        "value": "Dynamic restraints · Special items"
+      },
+      {
+        "label": "Ordering",
+        "value": "No standard figure number shown"
+      }
+    ],
+    "id": "STRUT-INCLINED",
+    "mode": -1,
+    "custom": true,
+    "img": "/diagrams/RY4.png",
+    "visibility": "published"
+  },
+  {
+    "name": "Double Clamp for Rigid Struts",
+    "code": "Double clamp",
+    "cat": 2,
+    "description": "A double clamp arrangement for a dynamic restraint. PHS lists this under special items. Ask PHS for geometry, connection and capacity. The illustration is representative only.",
+    "spec": "Special order · engineered to project",
+    "model": "STRUT-DOUBLE",
+    "book": "D",
+    "hasReference": true,
+    "start": 4,
+    "end": 4,
+    "attributes": [
+      {
+        "label": "Source section",
+        "value": "Dynamic restraints · Special items"
+      },
+      {
+        "label": "Ordering",
+        "value": "No standard figure number shown"
+      }
+    ],
+    "id": "STRUT-DOUBLE",
+    "mode": -1,
+    "custom": true,
+    "img": "/diagrams/fig-STRUT-DOUBLE.webp",
+    "visibility": "published"
+  },
+  {
+    "name": "Bronze Slide Bearing",
+    "code": "Bronze slider",
+    "cat": 6,
+    "description": "Bronze-based sliding material is offered as an alternative to the standard PTFE pad. Confirm the counterface, operating limits and bearing dimensions with PHS.",
+    "spec": "Alternative high-temperature sliding material",
+    "model": "SLIDE-BRONZE",
+    "book": "L",
+    "hasReference": true,
+    "start": 4,
+    "end": 4,
+    "attributes": [
+      {
+        "label": "Selection",
+        "value": "Special material · no separate rating chart"
+      }
+    ],
+    "id": "SLIDE-BRONZE",
+    "mode": -1,
+    "custom": true,
+    "img": "/diagrams/fig-SLIDE-BRONZE.webp",
+    "visibility": "published"
+  },
+  {
+    "name": "Graphite Slide Bearing",
+    "code": "Graphite slider",
+    "cat": 6,
+    "description": "Graphite-based sliding material is offered as an alternative to the standard PTFE pad. Confirm the counterface, operating limits and bearing dimensions with PHS.",
+    "spec": "Alternative high-temperature sliding material",
+    "model": "SLIDE-GRAPHITE",
+    "book": "L",
+    "hasReference": true,
+    "start": 4,
+    "end": 4,
+    "attributes": [
+      {
+        "label": "Selection",
+        "value": "Special material · no separate rating chart"
+      },
+      {
+        "label": "Assembly reference",
+        "value": "Complete catalog, PDF p. 211"
+      }
+    ],
+    "id": "SLIDE-GRAPHITE",
+    "mode": -1,
+    "custom": true,
+    "img": "/diagrams/fig-SLIDE-GRAPHITE.webp",
+    "visibility": "published"
+  },
+  {
+    "name": "Profiled Turnbuckle",
+    "code": "RA8D / RA8E",
+    "cat": 4,
+    "description": "The profile drawing gives separate ordering codes for the two thread combinations. Check the required overall length and thread size.",
+    "spec": "Profiled body with a central opening",
+    "model": "RA8-PROFILE",
+    "book": "B",
+    "hasReference": true,
+    "start": 126,
+    "end": 126,
+    "attributes": [
+      {
+        "label": "RA8D",
+        "value": "Right-hand and left-hand ends"
+      },
+      {
+        "label": "RA8E",
+        "value": "Two right-hand ends"
+      }
+    ],
+    "id": "RA8-PROFILE",
+    "mode": -1,
+    "custom": true,
+    "img": "/diagrams/fig-RA8-PROFILE.webp",
+    "visibility": "published"
+  },
+  {
+    "name": "Pipe Turnbuckle",
+    "code": "RA8B / RA8C",
+    "cat": 4,
+    "description": "A tubular connection with inspection holes. Select the end thread arrangement using the separate part columns on the manufacturer’s drawing.",
+    "spec": "Tubular body with threaded ends",
+    "model": "RA8-PIPE",
+    "book": "B",
+    "hasReference": true,
+    "start": 126,
+    "end": 126,
+    "attributes": [
+      {
+        "label": "RA8B",
+        "value": "Right-hand and left-hand ends"
+      },
+      {
+        "label": "RA8C",
+        "value": "Two right-hand ends"
+      }
+    ],
+    "id": "RA8-PIPE",
+    "mode": -1,
+    "custom": true,
+    "img": "/diagrams/fig-RA8-PIPE.webp",
+    "visibility": "published"
+  },
+  {
+    "name": "Spreader Beam Batten Plate",
+    "code": "TB8",
+    "cat": 4,
+    "description": "The batten connects the channels at the hanger rod. Match the plate and bearing arrangement to the specified spreader.",
+    "spec": "Plate for a TB7 twin-channel spreader",
+    "model": "TB8",
+    "book": "A",
+    "hasReference": true,
+    "start": 85,
+    "end": 86,
+    "attributes": [
+      {
+        "label": "Drawing variants",
+        "value": "TB8A, TB8B, TB8C"
+      },
+      {
+        "label": "Assembly reference",
+        "value": "TB7 spreader beam"
+      }
+    ],
+    "id": "TB8",
+    "mode": -1,
+    "custom": true,
+    "img": "/diagrams/fig-TB8.webp",
+    "visibility": "published"
+  },
+  {
+    "name": "Welded Overstrap · Type 1A",
+    "code": "PA18",
+    "cat": 4,
+    "description": "Welded attachment shown alongside the Type 1B drawing. Refer to the PA18 column for this form of overstrap.",
+    "spec": "Type 1A · welded pipe attachment",
+    "model": "PA18",
+    "book": "A",
+    "hasReference": true,
+    "start": 94,
+    "end": 94,
+    "attributes": [
+      {
+        "label": "Alternate figure",
+        "value": "PA19 · Type 1B"
+      }
+    ],
+    "id": "PA18",
+    "mode": -1,
+    "custom": true,
+    "img": "/diagrams/fig-PA18.webp",
+    "visibility": "published"
+  },
+  {
+    "name": "Welded Overstrap · Type 5",
+    "code": "PA16 · Type 5",
+    "cat": 4,
+    "description": "The PA16 Type 5 overstrap has a different drawing from the pipe lug also identified as PA16. Use the figure name and PDF page when ordering.",
+    "spec": "Type 5 · welded pipe attachment",
+    "model": "PA16-STRAP",
+    "book": "A",
+    "hasReference": true,
+    "start": 93,
+    "end": 93,
+    "attributes": [
+      {
+        "label": "Figure",
+        "value": "PA16 on PDF p. 93"
+      },
+      {
+        "label": "Other use of PA16",
+        "value": "Pipe lug attachment, PDF p. 99"
+      }
+    ],
+    "id": "PA16-STRAP",
+    "mode": -1,
+    "custom": true,
+    "img": "/diagrams/fig-PA16-STRAP.webp",
+    "visibility": "published"
+  },
+  {
+    "name": "Pipe Protection Saddle · 25 mm",
+    "code": "PCS A",
+    "cat": 4,
+    "description": "The 25 mm insulation series of pipe covering protection saddles. Confirm the pipe size and matching roller size against the table for PCS A.",
+    "spec": "25 mm nominal insulation",
+    "model": "PCS",
+    "book": "A",
+    "hasReference": true,
+    "start": 100,
+    "end": 100,
+    "attributes": [
+      {
+        "label": "Series",
+        "value": "PCSA"
+      },
+      {
+        "label": "Nominal insulation",
+        "value": "25 mm"
+      }
+    ],
+    "id": "PCS-A",
+    "mode": -1,
+    "custom": true,
+    "img": "/diagrams/PCS.png",
+    "visibility": "published"
+  },
+  {
+    "name": "Pipe Protection Saddle · 40 mm",
+    "code": "PCS B",
+    "cat": 4,
+    "description": "The 40 mm insulation series of pipe covering protection saddles. Confirm the pipe size and matching roller size against the table for PCS B.",
+    "spec": "40 mm nominal insulation",
+    "model": "PCS",
+    "book": "A",
+    "hasReference": true,
+    "start": 100,
+    "end": 100,
+    "attributes": [
+      {
+        "label": "Series",
+        "value": "PCSB"
+      },
+      {
+        "label": "Nominal insulation",
+        "value": "40 mm"
+      }
+    ],
+    "id": "PCS-B",
+    "mode": -1,
+    "custom": true,
+    "img": "/diagrams/PCS.png",
+    "visibility": "published"
+  },
+  {
+    "name": "Pipe Protection Saddle · 50 mm",
+    "code": "PCS C",
+    "cat": 4,
+    "description": "The 50 mm insulation series of pipe covering protection saddles. Confirm the pipe size and matching roller size against the table for PCS C.",
+    "spec": "50 mm nominal insulation",
+    "model": "PCS",
+    "book": "A",
+    "hasReference": true,
+    "start": 100,
+    "end": 100,
+    "attributes": [
+      {
+        "label": "Series",
+        "value": "PCSC"
+      },
+      {
+        "label": "Nominal insulation",
+        "value": "50 mm"
+      }
+    ],
+    "id": "PCS-C",
+    "mode": -1,
+    "custom": true,
+    "img": "/diagrams/PCS.png",
+    "visibility": "published"
+  },
+  {
+    "name": "Pipe Protection Saddle · 65 mm",
+    "code": "PCS D",
+    "cat": 4,
+    "description": "The 65 mm insulation series of pipe covering protection saddles. Confirm the pipe size and matching roller size against the table for PCS D.",
+    "spec": "65 mm nominal insulation",
+    "model": "PCS",
+    "book": "A",
+    "hasReference": true,
+    "start": 101,
+    "end": 101,
+    "attributes": [
+      {
+        "label": "Series",
+        "value": "PCSD"
+      },
+      {
+        "label": "Nominal insulation",
+        "value": "65 mm"
+      }
+    ],
+    "id": "PCS-D",
+    "mode": -1,
+    "custom": true,
+    "img": "/diagrams/PCS.png",
+    "visibility": "published"
+  },
+  {
+    "name": "Pipe Protection Saddle · 80 mm",
+    "code": "PCS E",
+    "cat": 4,
+    "description": "The 80 mm insulation series of pipe covering protection saddles. Confirm the pipe size and matching roller size against the table for PCS E.",
+    "spec": "80 mm nominal insulation",
+    "model": "PCS",
+    "book": "A",
+    "hasReference": true,
+    "start": 101,
+    "end": 101,
+    "attributes": [
+      {
+        "label": "Series",
+        "value": "PCSE"
+      },
+      {
+        "label": "Nominal insulation",
+        "value": "80 mm"
+      }
+    ],
+    "id": "PCS-E",
+    "mode": -1,
+    "custom": true,
+    "img": "/diagrams/PCS.png",
+    "visibility": "published"
+  },
+  {
+    "name": "Pipe Protection Saddle · 100 mm",
+    "code": "PCS F",
+    "cat": 4,
+    "description": "The 100 mm insulation series of pipe covering protection saddles. Confirm the pipe size and matching roller size against the table for PCS F.",
+    "spec": "100 mm nominal insulation",
+    "model": "PCS",
+    "book": "A",
+    "hasReference": true,
+    "start": 101,
+    "end": 101,
+    "attributes": [
+      {
+        "label": "Series",
+        "value": "PCSF"
+      },
+      {
+        "label": "Nominal insulation",
+        "value": "100 mm"
+      }
+    ],
+    "id": "PCS-F",
+    "mode": -1,
+    "custom": true,
+    "img": "/diagrams/PCS.png",
+    "visibility": "published"
+  }
+]

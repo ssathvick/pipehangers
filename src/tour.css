@@ -1,0 +1,191 @@
+.walkDialog a.walkAssembly,.walkAssemblyShort{display:inline-flex;gap:7px;align-items:center;color:#075d58;background:#edf9f6;font-weight:700;border:1px solid #b6dcd4;border-radius:8px;padding:8px 12px;font-size:14px}
+.walkDialog a.walkAssembly{display:grid;grid-template-columns:1fr auto;text-align:left;padding:11px 15px;margin:12px 0 0}
+.walkDialog a.walkAssembly small{grid-column:1/-1;font-weight:400;font-size:13px;line-height:1.45;color:#255275}
+.walkDialog a.walkAssembly:hover,.walkAssemblyShort:hover{border-color:#008675;background:#defff6}
+button.walkLaunch{
+ display:inline-flex;align-items:center;justify-content:center;gap:7px;white-space:nowrap;
+ border:1px solid #9bcec2;border-radius:8px;padding:8px 13px;background:#e7f7f2;
+ color:#006150;line-height:1.2;font-size:.875rem;font-weight:700;min-height:37px;
+}
+button.walkLaunch:hover{color:white;background:#056856;border-color:#056856}
+html:has(.walkDialog[open]){overflow:hidden;scroll-behavior:auto!important}
+dialog.walkDialog{position:fixed;inset:0;width:100vw;height:100dvh;max-height:none;max-width:none;border:0;border-radius:0;padding:0;margin:0;background:transparent;box-shadow:none;color:#113251;overflow:hidden;font-size:15px;line-height:1.55}
+dialog.walkDialog::backdrop{background:transparent;backdrop-filter:none}
+dialog.walkDialog.walkExample[open],dialog.walkDialog.walkMenu[open]{display:flex;align-items:center;justify-content:center;padding:18px;gap:20px;background:rgba(5,25,45,.82);backdrop-filter:blur(4px)}
+.walkDialog .walkLight{display:none}
+.walkLive .walkLight{display:block;position:absolute;pointer-events:none;box-shadow:0 0 0 9999px rgba(5,22,40,.69),inset 0 0 0 1px white;border-radius:11px;outline:3px solid #ff913c}
+.walkDialog .walkCard{border-radius:18px;background:white;overflow:auto;box-shadow:0 16px 54px #03173152;overscroll-behavior:contain;scrollbar-width:thin;min-width:0}
+.walkLive .walkCard{position:absolute}
+.walkExample .walkCard,.walkMenu .walkCard{inset:auto!important}
+.walkMenu .walkCard{width:min(590px,100%)!important;max-height:92dvh!important;position:relative}
+.walkExample .walkCard{width:min(390px,43vw)!important;max-height:92dvh!important;position:relative;flex:none}
+.walkDialog .walkHead,.walkDialog .walkFoot,.walkDialog .walkMeta,.walkDialog .walkRead,.walkDialog .walkPhoto>div:first-child{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.walkDialog .walkHead{position:sticky;top:0;z-index:1;background:#113551;color:#fff;padding:10px 19px;font-size:14px;font-weight:650}
+.walkDialog button,.walkDialog a,.walkDialog .walkHead>span{display:inline-flex;align-items:center;justify-content:center;gap:7px}
+.walkDialog button,.walkDialog a{font:inherit;line-height:1.35;font-size:14px;font-weight:650;background:none;color:#15547e;border:none;padding:5px 0;cursor:pointer;text-decoration:none}
+.walkDialog button:hover,.walkDialog a:hover{color:#9e4200}
+.walkDialog :is(a,button,input):focus-visible,button.walkLaunch:focus-visible{outline:3px solid #d96712;outline-offset:2px}
+.walkDialog .walkHead button,.walkDialog .walkPhoto button{color:white;font-size:13px;min-height:32px;padding:5px 7px;border-radius:6px}
+.walkDialog .walkHead button:hover,.walkDialog .walkPhoto button:hover{background:#285270}
+.walkDialog svg.lucide{width:17px;height:17px;flex-shrink:0}
+.walkDialog .walkIntro{padding:26px 28px 24px}
+.walkDialog .walkIntro>.walkMain{margin:17px 0 20px;width:100%;justify-content:center;min-height:46px}
+.walkDialog .walkIntro>.walkMain svg:last-child{margin-left:auto}
+.walkDialog .walkMain{background:#ff8a34;color:#132d42;font-weight:730;padding:11px 19px;min-height:42px;border-radius:8px}
+.walkDialog .walkMain:hover{background:#ffad64;color:#102a40}
+.walkDialog h2{font-size:23px;line-height:1.2;letter-spacing:-.035em;margin:8px 0 10px;outline:0;color:#102e4a;font-weight:740}
+.walkDialog p{margin:0;color:#3b536a;line-height:1.55;font-size:15px}
+.walkDialog .walkIntro h2{font-size:29px;margin:0 0 10px}
+.walkDialog .walkChapters{margin:10px 0 8px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+.walkDialog .walkChapters button{text-align:left;padding:13px;border-radius:10px;border:1px solid #d9e5ee;justify-content:start;gap:12px;font-size:14px;color:#143957}
+.walkDialog .walkChapters button:hover{background:#edf5fa;border-color:#8eb3cd}
+.walkDialog .walkChapters i{color:#027561;font-weight:750;font-size:13px;font-style:normal}
+.walkDialog .walkChapters svg{margin-left:auto}
+.walkDialog .walkChapters small{display:block;font-size:12px;color:#526d82;font-weight:500;margin-top:3px}
+.walkDialog .walkMeta{color:#56718a;font-size:13px;font-weight:600}
+.walkDialog .walkMeta>span{font-variant-numeric:tabular-nums;white-space:nowrap}
+.walkDialog .walkMeta button{font-size:13px;color:#036056;text-align:left}
+.walkDialog .walkBody{padding:14px 22px 12px}
+.walkDialog .walkMeter{height:4px;background:#dbe8f0}
+.walkDialog .walkMeter span{display:block;height:100%;background:#ff8b32}
+.walkDialog .walkFoot{position:sticky;bottom:0;padding:12px 22px;border-top:1px solid #e3ebf1;background:white}
+.walkDialog .walkRead{margin-top:11px}
+.walkDialog .walkRead a,.walkDialog .walkRead button{font-size:13px;font-weight:610;min-height:30px}
+.walkDialog .walkLab{padding:13px 14px;margin:15px 0 3px;border:1px solid #d8e5ec;background:#f2f7fa;border-radius:10px;font-size:14px}
+.walkDialog .walkLab small{display:block;color:#056453;text-transform:uppercase;letter-spacing:.075em;font-size:11px;font-weight:780;margin-bottom:6px}
+.walkDialog .walkLab label{display:block;font-weight:600;font-size:14px}
+.walkDialog .walkLab input{display:block;font:inherit;font-size:16px;font-weight:500;width:100%;background:#fff;border:1px solid #afc6d8;border-radius:6px;color:#16334a;margin:6px 0 0;padding:8px;accent-color:#087464}
+.walkDialog .walkLab input[type=range]{cursor:grab;padding:0}
+.walkDialog .walkLab output{float:right;color:#086952}
+.walkDialog .walkLab svg[role=img]{display:block;width:100%;height:55px}
+.walkDialog .walkOptions{display:flex;flex-direction:column;gap:6px;margin-top:9px}
+.walkDialog .walkOptions button,.walkDialog .walkAction{background:white;border-radius:7px;border:1px solid #b8cfdf;font-size:13px;text-align:left;padding:9px 10px;justify-content:start}
+.walkDialog .walkOptions button.correct{border-color:#24947f;background:#e2f6ec;color:#06604e}
+.walkDialog .walkOptions button.retry{border-color:#e0ae69;background:#fff0e4;color:#85420d}
+.walkDialog .walkAction{background:#123f60;color:white;margin-top:9px;min-height:36px}
+.walkDialog .walkAction:disabled{opacity:.55;cursor:not-allowed}
+.walkDialog .walkAction:enabled:hover{background:#065883}
+.walkDialog .walkYes,.walkDialog .walkTry{display:flex;align-items:flex-start;gap:6px;margin-top:8px;font-size:13px;color:#00624e;font-weight:590}
+.walkDialog .walkTry{color:#944400}
+.walkDialog .walkMedal{display:inline-flex;padding:12px;border-radius:50%;background:#dcf7ed;color:#05604b;margin-bottom:14px}
+.walkDialog .walkMedal svg{width:29px;height:29px}
+.walkDialog .walkPhoto{min-width:0;display:flex;flex-direction:column;max-width:1050px;max-height:92dvh;padding:10px;background:#13334e;border-radius:16px;color:white;overflow:hidden}
+.walkDialog .walkPhoto>div:first-child{padding:1px 10px 10px;font-weight:620;font-size:14px}
+.walkDialog .walkImage{overflow:auto;min-height:0;border-radius:8px;overscroll-behavior:contain}
+.walkDialog .walkStage{position:relative;width:min(100%,calc((92dvh - 70px) * 1.46938));margin:auto;overflow:hidden}
+.walkDialog .walkStage img{display:block;width:100%;height:auto;max-width:none}
+.walkDialog .magnified .walkStage{width:1440px;max-width:none}
+.walkDialog .walkZone{position:absolute;display:block;cursor:zoom-in;padding:0;box-shadow:0 0 0 2000px #09233c32;outline:3px solid #eb6d12;border-radius:6px}
+.walkDialog .walkZone:hover{outline-color:#f88732;box-shadow:0 0 0 2000px #09233c50}
+.walkDialog .magnified .walkZone{cursor:zoom-out}
+@media(max-width:879px){
+ body:has(.walkLive[open]){padding-bottom:80dvh}
+ dialog.walkDialog.walkExample[open]{padding:10px;gap:10px;flex-direction:column}
+ .walkExample .walkCard{width:min(560px,100%)!important;max-height:60dvh!important}
+ .walkDialog .walkPhoto{width:min(560px,100%);max-height:36dvh;padding:5px;border-radius:11px}
+ .walkDialog .walkPhoto>div:first-child{padding:0 6px 4px}
+ .walkDialog .walkStage{width:min(100%,calc((36dvh - 50px) * 1.46938))}
+ .walkDialog .walkPhoto.magnified{position:absolute;inset:8px;max-height:none;width:auto;z-index:3}
+ .walkDialog .walkPhoto.magnified + .walkCard{visibility:hidden}
+ .walkDialog .walkHead{padding:6px 14px}
+ .walkDialog .walkIntro{padding:19px}
+ .walkDialog .walkBody{padding:10px 16px 8px}
+ .walkDialog .walkFoot{padding:8px 16px}
+ .walkDialog .walkLab{margin-top:12px}
+ .walkDialog h2{font-size:21px;margin:6px 0 8px}
+ .walkDialog .walkIntro h2{font-size:25px}
+ .walkDialog .walkIntro p,.walkDialog .walkBody p{font-size:14px}
+}
+@media(max-width:550px){
+ .walkDialog .walkChapters{grid-template-columns:1fr}
+ .walkDialog .walkChapters button{padding:9px 11px}
+ .walkDialog .walkChapters button span{display:flex;flex-direction:column}
+ .walkDialog .walkChapters small{margin-top:0}
+ .walkDialog .walkChapters{gap:6px}
+ .guideHeading:has(.walkLaunch){gap:8px}
+ button.walkLaunch{font-size:.82rem;padding:8px}
+}
+@media(max-height:580px){.walkDialog .walkHead,.walkDialog .walkFoot{position:static}}
+@media print{.walkLaunch,.walkDialog[open]{display:none!important}}
+.catalogHeading .phsHelp{background:none;border-color:#7395af;color:white}
+.catalogHeading .phsHelp:hover{background:#214764;color:white}
+.catalogHeading button.walkLaunch{background:#b3f5e5;color:#0e423f;border-color:#b3f5e5}
+.catalogHeading button.walkLaunch:hover{background:white}
+.walkDialog a.walkContinue{margin-top:12px;text-decoration:underline;text-underline-offset:4px}
+.walkDialog select:focus-visible{outline:3px solid #d96712;outline-offset:2px}
+.walkFast,.walkFit{border:1px solid #cfdee8;border-radius:12px;background:#f2f7fa;font-size:14px;padding:11px 13px;margin-top:14px}
+.walkProducts>div:first-child,.walkChoose,.walkFitFields,.walkFit .sdConditions{display:flex;align-items:center;gap:6px}
+.walkProducts>div:first-child{justify-content:space-between;margin-bottom:5px;font-weight:700}
+.walkProducts label span{font-size:13px;color:#49647b;font-weight:500}
+.walkProducts button{font-size:13px;gap:4px}
+.walkChoose select,.walkFit label,.walkFit select,.walkFit input{min-width:0;max-width:100%}
+.walkChoose select{flex:1;text-overflow:ellipsis}
+.walkChoose button{flex:none;border:1px solid #b2cbdc;border-radius:7px;background:white;width:32px;height:38px}
+.walkChoose button:hover{background:#dbeeea}
+.walkProducts input,.walkChoose select,.walkFit input,.walkFit select{display:block;width:100%;padding:8px;border:1px solid #aac1d2;border-radius:7px;color:#153955;min-height:38px;background:white;font-size:14px;font-weight:550}
+.walkProducts input{margin:2px 0 7px}
+.walkSearchResults button{display:block;text-align:left;width:100%;padding:8px;border-bottom:1px solid #dae5eb}
+.walkFast>button{background:#056654;color:white;margin-top:10px;width:100%;border-radius:8px;padding:10px}
+.walkFast>button:hover{color:white;background:#064d42}
+.walkFit p{font-size:14px;line-height:1.42;margin:10px 0}
+.walkFitFields,.walkFit .sdConditions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:10px 0}
+.walkFit label{font-size:13px;font-weight:640;display:grid;gap:3px}
+.walkFit .sdScope,.walkFit .sdConditions label:only-child{grid-column:1/-1}
+.walkFit summary{font-weight:650;color:#14516b;cursor:pointer;padding:6px 0}
+.walkFit .walkEdit>summary{padding:11px 0 1px}
+.walkFitResult{display:grid;gap:3px;margin:8px 0 3px;padding:11px 13px;border-radius:8px;background:#e1f4ed;color:#07594b;line-height:1.45;font-size:13px;overflow-wrap:anywhere}
+.walkFitResult strong{font-size:16px}
+.walkFitResult a{justify-content:flex-start}
+.walkFitResult[data-basis=hold],.walkFitResult[data-basis=simulation]{color:#77420d;background:#fff0d9}
+.walkFitResult[data-basis=hold]{border:1px solid #dfab7a}
+.walkFitResult[data-basis=component]{background:#deedf9;color:#144c72}
+.walkFitResult summary{padding:2px 0;font-size:13px}
+.walkDialog .walkFit .walkAgain{font-size:13px}
+.walkPipeTitle b{overflow-wrap:anywhere}
+.walkPipeTitle span{font-size:13px}
+.walkPipe{display:flex;flex-direction:column;width:min(760px,100%);min-width:0;height:min(75dvh,655px);border-radius:18px;overflow:hidden;background:#102f49;color:#fff;border:1px solid #496578;box-shadow:0 15px 42px #041d324a}
+.walkPipeTitle,.walkHosts,.walkPosition label,.walkViews,.walkPosition{display:flex;align-items:center;gap:8px}
+.walkPipeTitle,.walkPosition{padding:14px 18px;justify-content:space-between;font-size:14px;flex-wrap:wrap}
+.walkPipeTitle b{font-size:18px;color:#a5f0df}
+.walkHosts{background:#0a253c;gap:1px;padding:4px}
+.walkHosts button{flex:1;color:#fff;padding:10px 4px;border-radius:8px;align-self:stretch}
+.walkHosts button:hover,.walkViews button:hover{color:#ffb779}
+.walkHosts button[aria-pressed=true],.walkViews button[aria-pressed=true]{color:#102c44;background:#ff9e53}
+.walkOrbit{position:relative;flex:1;min-height:0;background:radial-gradient(ellipse at 45% 34%,#284964,#132c44 61%,#081c30)}
+.walkRenderer:not([hidden]){display:contents}
+.walkOrbit canvas{width:100%;height:100%;display:block;cursor:grab;touch-action:none}
+.walkOrbit canvas:active{cursor:grabbing}
+.walkOrbit>span{position:absolute;inset:30% 10% auto;text-align:center}
+.walkViews{position:absolute;top:12px;left:50%;transform:translateX(-50%);gap:1px;padding:3px;background:#07223be8;border:1px solid #8297a450;border-radius:10px}
+.walkViews button{color:white;padding:7px 11px;white-space:nowrap;border-radius:7px}
+.walkPosition{background:#0a253c;font-size:14px;font-variant-numeric:tabular-nums}
+.walkPosition span{color:#acebdc}
+.walkPosition label{flex:1;min-width:195px}
+.walkPosition input{accent-color:#63debf;cursor:grab;min-width:60px;flex:1}
+.walkPosition output{min-width:44px}
+.walkWaiting{display:flex;flex:1;flex-direction:column;gap:12px;justify-content:center;align-items:center;text-align:center;padding:20px;color:#fff}
+.walkWaiting button{background:white;padding:10px;border-radius:8px}
+@media(max-width:879px){
+ .walkLive .walkCard{top:auto!important;bottom:10px}
+ .walkPipe{height:46dvh;max-width:560px;border-radius:12px;flex:none}
+ .walkPipe+.walkCard{max-height:calc(54dvh - 30px)!important}
+ .walkPipeTitle,.walkPosition{padding:5px 10px;font-size:12px;gap:3px}
+ .walkPipeTitle b{font-size:15px}
+ .walkHosts button,.walkViews button{font-size:12px;padding:7px 6px}
+ .walkViews{top:5px}
+ .walkPosition label{min-width:100%}
+ .walkPosition span{margin:auto}
+ .walkFast,.walkFit{margin-top:9px;padding:7px 10px}
+ .walkPipeTitle span{font-size:12px}
+ .walkProducts input,.walkFit input,.walkChoose select,.walkFit select{font-size:16px}
+ .walkFit .sdConditions{grid-template-columns:minmax(0,1fr)}
+}
+@media(max-width:590px){
+ .catalogHeading h1{flex-basis:100%}
+ .catalogHeading button.walkLaunch,.catalogHeading .phsHelp{min-height:34px;padding:6px 11px}
+}
+@media(max-width:879px) and (max-height:570px) and (orientation:landscape){
+ dialog.walkExample[open]:has(.walkPipe){flex-direction:row}
+ .walkPipe{height:94dvh;flex:1}
+ .walkPipe+.walkCard{max-height:94dvh!important;width:42vw!important}
+}

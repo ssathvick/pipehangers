@@ -1,0 +1,40 @@
+a.phsDocs,a.phsHelp{display:inline-flex;align-items:center;gap:5px;white-space:nowrap;text-decoration:none}
+.phsDocs svg,.phsHelp svg{flex-shrink:0}
+.sitebar nav>a.phsDocs{gap:2px}
+.sitebar .dropdown a.phsDocs{display:none}
+@media(min-width:931px) and (max-width:1249px){
+ .sitebar nav>a.phsDocs{display:none}
+ .sitebar .dropdown a.phsDocs{display:flex}
+}
+@media(min-width:1250px){
+ .sitebar.appbar .head{width:min(94%,1500px)}
+ .sitebar .head nav[aria-label]{gap:clamp(12px,calc(4vw - 38px),18px);font-size:clamp(.83rem,1.02vw,.93rem)}
+ .sitebar .head .actions{gap:12px}
+}
+a.phsHelp,.returnHead a.phsHelp{
+ font-size:.875rem;font-weight:650;line-height:1.2;justify-content:center;min-height:37px;
+ padding:8px 12px;color:#154c78;background:#f3f8fc;border:1px solid #cbdeed;border-radius:8px;
+ flex:none;text-decoration:none;letter-spacing:normal
+}
+a.phsHelp.phsInline{border:0;padding:5px 6px;background:none;color:#135682;font-size:.825rem;min-height:32px}
+.phsHelp.phsHelp:hover{color:#103958;background:#e4f1fc}
+a.phsHelp:focus-visible,a.phsDocs:focus-visible{outline:3px solid #fa8618;outline-offset:3px}
+a.phsHelp svg,.paperPreview a.phsHelp svg{width:17px;height:17px;background:transparent;color:inherit}
+.guideHeading{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.studio .pagehead .guideHeading h1{width:auto}
+.studio .taskrow{flex-wrap:wrap}
+.studio .taskrow>span{flex:1 1 175px}
+.studio .taskrow .phsInline{margin-left:auto}
+.studio .menuitems a.phsHelp{justify-content:flex-start;width:100%;border-bottom:1px solid #e4eef5;border-radius:0;padding:11px}
+.benchHead>div{min-width:0;margin-right:auto}
+.studio a.phsHelp,.demoRibbon a.phsHelp{text-decoration:none}
+.studio .benchHead a.phsHelp,.demoRibbon a.phsHelp{background:transparent;color:white;border:1px solid #8197ad}
+.studio .benchHead a.phsHelp:hover,.demoRibbon a.phsHelp:hover{background:#24496b;color:white}
+.accessForm .accessGuide{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:6px;margin-top:14px}
+@media(max-width:620px){
+ .benchHead a.phsHelp{font-size:.8rem;padding:6px;gap:4px}
+ .benchHead{gap:7px}
+ .studio .taskrow>span{flex-basis:100%}
+ .studio .taskrow .phsInline{margin-left:0}
+}
+@media print{a.phsHelp,a.phsDocs{display:none!important}}

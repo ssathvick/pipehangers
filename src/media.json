@@ -1,0 +1,56 @@
+[
+  {
+    "file": "press.mp4",
+    "title": "Hot bending",
+    "description": "A press bends a heated steel strip around a curved die.",
+    "kind": "video"
+  },
+  {
+    "file": "assembly.mp4",
+    "title": "Inside a constant load hanger",
+    "description": "This animation shows how the spring, housing, locking rods and load lever fit together.",
+    "kind": "video"
+  },
+  {
+    "file": "springs.mp4",
+    "title": "Spring storage",
+    "description": "A walk through the warehouse shows rows of helical springs in different sizes.",
+    "kind": "video"
+  },
+  {
+    "file": "components.webp",
+    "title": "Steel components",
+    "description": "Cut plates and curved steel parts on the shop floor in Thanjavur.",
+    "kind": "photo"
+  },
+  {
+    "file": "grinding.webp",
+    "title": "Weld finishing",
+    "description": "A grinder smooths the weld at the base of a threaded stud.",
+    "kind": "photo"
+  },
+  {
+    "file": "fabrication.webp",
+    "title": "Clamp fabrication",
+    "description": "Curved clamp sections join a welded steel box section.",
+    "kind": "photo"
+  },
+  {
+    "file": "blasting.webp",
+    "title": "Surface preparation",
+    "description": "A technician prepares fabricated supports in the abrasive blasting booth.",
+    "kind": "photo"
+  },
+  {
+    "file": "paint.webp",
+    "title": "Spray coating",
+    "description": "A technician applies a coating to steel components suspended in a spray booth.",
+    "kind": "photo"
+  },
+  {
+    "file": "coating.webp",
+    "title": "Overhead conveyor",
+    "description": "The finishing line carries clamps and hanger components on individual hooks.",
+    "kind": "photo"
+  }
+]

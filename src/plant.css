@@ -1,0 +1,21 @@
+.plant .plantIntro{display:flex;justify-content:space-between;align-items:center;gap:22px}
+.plantIntro .primary{flex-shrink:0}
+.plantModes{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));padding:4px;background:#edf3f7;border-radius:9px;margin:8px 0 14px;gap:4px}
+.plantModes button{color:#234866;font-weight:680;padding:11px 7px;border-radius:6px;font-size:.9rem}
+.plantModes button[aria-pressed=true]{color:white;background:#164761;box-shadow:0 2px 5px #1b4a6520}
+.plantModes button:hover{outline:1px solid #5a8fab}
+.plantCaption{font-size:.9rem;overflow-wrap:anywhere;margin:18px 0 8px;color:#32607c}
+.plant .benchFind{max-width:310px}
+.plantList{border:1px solid #d5e1ea;max-height:200px;overflow:auto;border-radius:7px}
+.plantList label{display:grid;grid-template-columns:18px 73px 1fr;align-items:center;padding:12px;gap:10px;font-size:.88rem;overflow-wrap:anywhere;cursor:pointer}
+.plantList label+label{border-top:1px solid #d5e1ea}
+.plantList label:hover,.plantPick{background:#edf7ff}
+.plantList strong,.plant .plantHold,.plant [role=alert]{display:block;color:#a04513}
+.plantAgree{display:flex;gap:12px;align-items:center;padding:15px 0;font-size:.88rem;color:#1d405e;cursor:pointer}
+.plant input:is([type=checkbox],[type=radio]){width:17px;height:17px;flex-shrink:0;accent-color:#175977}
+.plantReview{padding:3px 16px 12px;background:#f5f9fb;border:1px solid #d5e1ea;border-radius:8px;margin-top:10px}
+.plant .benchGrid input:disabled{color:#496072;background:#eef3f6}
+.plant .benchGrid select{appearance:auto}
+.plant .caseResult{overflow-wrap:anywhere}
+@media(max-width:880px){.bench .benchTabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 6px;padding:0 12px}.bench .benchTabs button{justify-content:center;padding:9px 1px;font-size:.78rem;white-space:normal}}
+@media(max-width:600px){.plant .plantIntro{display:block}.plantModes{grid-template-columns:1fr 1fr}.plantList label{grid-template-columns:17px 1fr}.plantList span{grid-column:2}.bench .benchTabs button svg{display:none}.plant .benchLine .outline{padding:9px 12px}}

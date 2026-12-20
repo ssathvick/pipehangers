@@ -1,0 +1,42 @@
+.fitPanel{scroll-margin-top:112px;margin:0 0 14px;border-radius:14px;padding:12px 18px 10px;border:1px solid #bed6df;background:linear-gradient(110deg,#f0f8fa,#f7fbfc);color:#173f55}
+.fitHeading,.fitHeading strong,.fitHeading button,.fitField>div,.fitNumber{display:flex;align-items:center;gap:8px}
+.fitHeading{flex-wrap:wrap;gap:7px 14px}
+.fitHeading strong{font-size:16px}
+.fitHeading button{margin-left:auto;color:#086b6e;border:0;background:none;font:inherit;font-size:14px;font-weight:650;cursor:pointer;padding:4px}
+.fitHeading button:disabled{color:#617986;cursor:default}
+.fitStatus{font-variant-numeric:tabular-nums;color:#08675e;font-size:14px;font-weight:600}
+.fitFields{display:grid;grid-template-columns:1.23fr 1fr .9fr;gap:24px;margin:9px 0 5px}
+.fitField{display:grid;grid-template-rows:auto 32px;gap:5px;min-width:0}
+.fitField+.fitField{border-left:1px solid #c8dfe4;padding-left:22px}
+.fitField>div{justify-content:space-between;min-width:0}
+.fitField label{font-weight:600;font-size:15px;line-height:1.18}
+.fitNumber{border-radius:7px;border:1px solid #afc8d4;padding:0 8px 0 0;gap:4px;background:white;font-size:14px;color:#426474}
+.fitNumber:focus-within{outline:2px solid #078275}
+.fitNumber input[type=number]{font:inherit;font-size:16px;font-weight:650;padding:5px;border:0;outline:none;color:#10384f;width:92px;text-align:right;background:none}
+.fitField input[type=range]{flex:1;width:64px;min-width:0;padding:0;margin:0;accent-color:#087f78;height:26px;cursor:pointer}
+.fitField select{font:inherit;font-size:14px;color:#1b4c63;border:1px solid #c4d9df;border-radius:6px;background:white;max-width:61%;padding:4px 5px}
+.fitHelp,.fitError{color:#405e6e;font-size:14px;line-height:1.35}
+.fitError{color:#9d2d0d}
+@media(max-width:1070px){
+ .fitFields{gap:11px}
+ .fitField+.fitField{padding-left:12px}
+ .fitNumber input[type=number]{width:80px}
+}
+@media(max-width:835px){
+ .fitFields{grid-template-columns:1fr 1fr;gap:9px 12px}
+ .fitField:first-child{grid-column:1/-1}
+ .fitField:nth-child(2){border-left:0;padding-left:0}
+ .fitField{gap:0}
+ .fitPanel{padding:12px}
+}
+@media(max-width:540px){
+ .fitStatus{order:3;flex-basis:100%}
+ .fitHeading{gap:4px}
+ .fitHeading button{font-size:13px}
+ .fitFields{gap:4px 10px}
+ .fitField label{font-size:14px}
+ .fitField:not(:first-child)>div:first-child{align-items:flex-start;flex-direction:column;gap:5px}
+ .fitField:not(:first-child) label{min-height:2.4em}
+ .fitField:not(:first-child) .fitNumber{width:100%}
+ .fitNumber input[type=number]{min-width:0;flex:1}
+}

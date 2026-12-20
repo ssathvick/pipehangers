@@ -1,0 +1,81 @@
+{
+  "newsletter": {
+    "newsletter-40-selection-of-pipe-clamps.pdf": "40th Newsletter - Selection of Pipe Clamps",
+    "newsletter-39-phs-welding.pdf": "39th Newsletter - PHS-Welding",
+    "newsletter-for-mss-58.pdf": "38th Newsletter - MSS SP-58 - Pipe Hangers and Supports",
+    "newsletter-37-moc-of-components.pdf": "37th Newsletter - MOC of Components",
+    "newsletter-36-site-documents.pdf": "36th Newsletter - Essential Documents for site services",
+    "newsletter-35-site-engineers-2.pdf": "35th Newsletter - Site Engineers-2",
+    "newsletter-for-site-issues.pdf": "34th Newsletter - Site Issues",
+    "newsletter-on-health-and-safety.pdf": "33rd Newsletter - Health and Safety",
+    "cryogenic-supports.pdf": "32nd Newsletter - CRYOGENIC SUPPORTS",
+    "salt-spray-painting-part-2.pdf": "31th Newsletter - Salt Spray testing for painting - Part-2",
+    "phspl-e3d-sofware.pdf": "30th Newsletter - PHSPL E3D Software",
+    "salt-spray-testing-for-painting-part-1.pdf": "29th Newsletter - Salt Spray testing for painting Part -1",
+    "news-letter-28-painting-test-techniques.pdf": "28th Newsletter - Painting test techniques",
+    "significance-of-pipe-size-part-ii.pdf": "27th Newsletter - Significance Of Pipe Size Part-II",
+    "significance-of-pipe-size.pdf": "26th Newsletter - Significance of Pipe size",
+    "importance-of-tag-number.pdf": "25th Newsletter (587KB) - Importance of support Tag no for Identification",
+    "isometric-drawings-part-ii.pdf": "24th Newsletter (255KB) - Isometric Drawings Part-II",
+    "newsletter-23-technical-seminar-on-hangers-supports.pdf": "23rd Newsletter (213KB) - Technical seminar on Hangers & Supports",
+    "news-letter-22-sway-braces.pdf": "22nd Newsletter (184 KB) - Sway Braces",
+    "news-letter-21-site-services.pdf": "21th Newsletter (174 KB) - Site Services",
+    "news-letter-20.pdf": "20th Newsletter (895 KB) - Glance about Isometric Drawing",
+    "newsletter-19.pdf": "19th Newsletter (86 KB) - Enhancing our Production Capacity and Capability",
+    "news-letter-18.pdf": "18th Newsletter (396 KB) - Release of New Catalogue",
+    "newsletter-17.pdf": "17th Newsletter (56 KB) - Counter Weight Supports",
+    "newsletter-16.pdf": "16th Newsletter (150 KB) - Basic Data Requirement for Support Selection",
+    "newsletter-15-new.pdf": "15th Newsletter (116 KB) - Snubber Chapter-V",
+    "newsletter-14th.pdf": "14th Newsletter (116 KB) - Snubber Chapter-IV",
+    "newsletter-13.pdf": "13th Newsletter (116 KB) - Hydro Tests and Adjustment of Spring Hangers",
+    "newsletter-12.pdf": "12th Newsletter (43 KB) - Hydro Load",
+    "newsletter-11.pdf": "11th Newsletter (52 KB) - Snubber Supports Chapter-III",
+    "newsletter-10.pdf": "10th Newsletter (110 KB) - Snubber Supports Chapter-II",
+    "newsletter-09.pdf": "9th Newsletter (85 KB) - Snubber Supports Chapter-I",
+    "newsletter-february-16.pdf": "8th Newsletter (75 KB) - Dynamic Load Supports Chapter-II",
+    "newsletter-jan-new.pdf": "7th Newsletter (60 KB) - Dynamic Load Supports Chapter-I",
+    "newsletter-dec.pdf": "6th Newsletter (291 KB) - Constant Working",
+    "newsletter-nov.pdf": "5th Newsletter (50 KB) - Spring Hangers-Hot Load & Cold Load-Chapter-III",
+    "newsletter-oct.pdf": "4th Newsletter (64 KB) - Spring Hangers-Hot Load & Cold Load-Chapter-II",
+    "newsletter-sep.pdf": "3rd Newsletter (48 KB) - Spring Hangers-Hot Load and Cold Load-Chapter-I",
+    "newsletter-aug.pdf": "2nd Newsletter (60 KB) - Variable Vs Constant",
+    "newsletter.pdf": "1st Newsletter (112 KB) - Pipe Hangers and Supports Introduction"
+  },
+  "press-release": {
+    "phspressrelease.pdf": "24-06-2015 - Mr. R. Chandrasekhar appointed as Vice President Head of Engineering",
+    "press-release-1-10-15.pdf": "01-10-2015 - Mr. S Mohanram appointed as General Manager Thanjavur.",
+    "newsletter-19.pdf": "01-10-2020 - Addition of Capacity"
+  },
+  "site-erection-storage": {
+    "erection-manual-for-constant-pdf.pdf": "Erection Manual for Constant Hangers & Supports",
+    "erection-manual-for-variable.pdf": "Erection Manual for Variable Hangers & Supports",
+    "erection-manual-for-rigid-struts-pdf.pdf": "Erection Manual for Rigid Struts",
+    "site-storage-manual.pdf": "Site Storage Procedures"
+  },
+  "pollution": {
+    "air-chennai.pdf": "Air pollution certificate Chennai",
+    "water-chennai.pdf": "Water pollution certificate Chennai",
+    "air-1.pdf": "Air pollution certificate Thanjavur",
+    "water.pdf": "Water pollution certificate Thanjavur"
+  },
+  "stability-certificate": {
+    "stability-pgdi.pdf": "Stability Certificate Chennai",
+    "stability-certificate.pdf": "Stability Certificate Thanjavur"
+  },
+  "bhel-registration": {
+    "bhel-chennai-constants.pdf": "Registration as Permanent Vendor for Constant Load Hangers",
+    "bhel-chennai-clamps.pdf": "Registration for Fabrication of Clamps"
+  },
+  "iso-certificate": {
+    "pipe-hangers-iso-certificate.pdf": "ISO Certificate",
+    "pipe-hangers-iso-sub-certificate.pdf": "ISO Sub Certificate"
+  },
+  "hse": {
+    "certificate-14001-pipe-hangers-supports-private-limited.pdf": "Health, Safety OHSAS 14001 : 2015 Certificate",
+    "certificate-45001-pipe-hangers-supports-private-limited.pdf": "Environment ISO 45001:2018 Certificate"
+  },
+  "msmed": {
+    "msmedonline-certificate-chennai-new.pdf": "MSMED Certificate Chennai",
+    "tjr-msmed-certificate-18032010-new.pdf": "MSMED Certificate Thanjavur"
+  }
+}

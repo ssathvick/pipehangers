@@ -1,0 +1,38 @@
+{
+  "mainAssemblyName": "PHS.Demo",
+  "resources": {
+    "hash": "sha256-jjU+kuSDOsKJI29W8Y06N+YDNu5K3go/GILs5B7RmHc=",
+    "jsModuleNative": {
+      "dotnet.native.8.0.34.9hu3y2cvp2.js": "sha256-Uc+HxggmSGuU1CkPjbVFhBiqRQ6cUsH1lnQ1keONjkE="
+    },
+    "jsModuleRuntime": {
+      "dotnet.runtime.8.0.34.vtvxtkw4gg.js": "sha256-yfeZF+44sm5Vmntzx5cJUWTQnreqOew1wNJPII7IWP4="
+    },
+    "wasmNative": {
+      "dotnet.native.wasm": "sha256-Eofly44dOWyqm38tXM2+LqiuBkNn/1PBVC2DqWqZYkI="
+    },
+    "assembly": {
+      "Microsoft.CSharp.wasm": "sha256-77EZbX22WQgn1EBF3HVeYgAF1AR6XJWR8urL4zYqyGY=",
+      "PHS.Demo.wasm": "sha256-5r/zvUGE/ZMJa/i/5zaNT0jNMSAwq/y+Ai8191XuBek=",
+      "System.Collections.Concurrent.wasm": "sha256-d3IWPTKD0KTfTO+nm13qWzr+OyL62mIRW1QKnfLu1Y4=",
+      "System.Collections.wasm": "sha256-vRUO3xnVs6/TahQmmjFy2gg1ys/nwYZrps3TTXZF7B4=",
+      "System.Console.wasm": "sha256-W1aaA7GhR/TOeqGYeYM9tCwVb3XjzSEYfQKR+dA30JM=",
+      "System.IO.Compression.wasm": "sha256-8OP+X3xMT7uZQ6BrglxWixJpWMDIVybG/cUVpFYmebc=",
+      "System.Linq.Expressions.wasm": "sha256-qoZQVivZyFsgZEqcuk+ocUHUZqus0wPrp//WW3aYVqY=",
+      "System.Linq.wasm": "sha256-LSkzwI4QyOf6JJxvtyykrJM0dfYQEd02Ib5q4/wW0Po=",
+      "System.Memory.wasm": "sha256-65Qq4dz/TAUq6wU/qzPEQOki0cnrPanumNaJkUO+H48=",
+      "System.Net.Http.wasm": "sha256-1KKjvm7gBKqnSnz0UT7aOyZO2Mxe5waF247APmAFr0Y=",
+      "System.Private.CoreLib.wasm": "sha256-HgFXqF5ULwWjnCwG6orWlj8tEUoxoZFrK2INTHusM7E=",
+      "System.Runtime.InteropServices.JavaScript.wasm": "sha256-DriDZ1kcjLG27Za05lW1Q4NFGQ5VxpI+W/9bKCQtewo=",
+      "System.Runtime.Serialization.Primitives.wasm": "sha256-ME/K9nV6MRKQ5w57QznASpJlZR7sRPlOqWRASjgt2EI=",
+      "System.Runtime.wasm": "sha256-COjVqtgtONMm2k70AzbXCQR175IruMGOVOlIQOFbbIg=",
+      "System.Text.Encodings.Web.wasm": "sha256-wjD3IZeDQL4CaaO3Y2kR0IgU7P4jNRXjkIE6vic3BC8=",
+      "System.Text.Json.wasm": "sha256-hza/K0iT7l4mIySS2KyHEAqlBOVAuHnkIWnI8rUzAQ8=",
+      "System.Threading.wasm": "sha256-medqqBt8825BPEPh9uQqKMCjjUXqac0pKY0iWX2DMp4="
+    }
+  },
+  "cacheBootResources": true,
+  "debugLevel": 0,
+  "linkerEnabled": true,
+  "globalizationMode": "invariant"
+}

@@ -1,0 +1,13 @@
+* text=auto eol=lf
+*.bin -text
+*.glb -text
+*.gz -text
+*.xlsx -text
+*.zip -text
+*.pdf -text
+*.woff2 -text
+*.webp -text
+*.jpg -text
+*.png -text
+*.mp4 -text
+public/plant-demo-v1/* -text

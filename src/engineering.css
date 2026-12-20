@@ -1,0 +1,56 @@
+.engSchedule{min-width:0;background:#f4f8fc;padding:14px;border:1px solid #dce6f1;border-radius:12px;margin:18px 0;color:#23425f}
+.engineering .teamPaper{min-width:0}
+.engSchedule label{display:block;font-size:.88rem;font-weight:600}
+.engSchedule select{display:block;width:100%;max-width:100%;padding:9px 10px;margin:5px 0;background:white;border:1px solid #bfcedf;border-radius:6px;color:#143756}
+.engSchedule .scheduleHold{padding:10px;background:#fff3dc;border-left:3px solid #ba7413;color:#754411;font-size:.9rem}
+.engSchedule .engLink{display:flex;margin-top:8px}
+.engSchedule h3{margin-top:0}.engSchedule small{display:block;line-height:1.55}
+.scheduleScroll{overflow:auto;max-height:300px;margin:12px 0;border-radius:6px;background:white}
+.scheduleScroll table{font-size:.9rem;width:100%;font-variant-numeric:tabular-nums;border-collapse:collapse}
+.scheduleScroll th,.scheduleScroll td{padding:8px 10px;text-align:right;white-space:nowrap;border-bottom:1px solid #e0e7ef}
+.scheduleScroll th{background:#163953;color:white;position:sticky;top:0;font-weight:550}
+.scheduleScroll :is(td,th):first-child{text-align:left}
+.engineering .teamFields input[readonly]{background:#eaf1f7;color:#3a5064;border-color:#d5e2ed}
+.engineering{font-size:1rem;color:#142e49;line-height:1.48}
+.catalogTeam .teamTabs>div{flex-wrap:wrap;gap:8px 20px}
+.engHeader,.engPages{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.engHeader h2{font-size:1.5rem;letter-spacing:-.025em}
+.engHeader p{margin:5px 0;color:#48607a}
+.engMetrics{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:20px 0}
+.engMetrics button{padding:18px 20px;border:1px solid #d4e0ec;border-radius:10px;background:white;line-height:1.4;font-weight:600;text-align:left;font-size:.94rem;color:#3e5871}
+.engMetrics button:hover,.engMetrics button[aria-pressed=true]{background:#eef7fd;border-color:#28739a}
+.engMetrics svg{float:right;color:#567795}
+.engMetrics strong{display:block;font-size:1.8rem;line-height:1.2;color:#112f52;margin-bottom:6px}
+.engMetrics button:last-child svg,.engGood{color:#087662}
+.engTools{display:grid;grid-template-columns:minmax(0,1.65fr) repeat(2,minmax(170px,.8fr)) auto;align-items:center;gap:12px;margin-bottom:16px}
+.engTools label{position:relative}
+.engTools input,.engTools select{width:100%;min-height:44px;font-size:.94rem;background-color:white}
+.engTools select{appearance:none;padding-right:34px;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 16 16' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M3 6L8 11L13 6' fill='none' stroke='%23294059' stroke-width='2'/%3E%3C/svg%3E");background-position:right 12px center;background-size:15px;background-repeat:no-repeat}
+.engTools input{padding-left:39px}
+.engTools svg{position:absolute;left:13px;top:14px;color:#45637e}
+.engRow{display:grid;grid-template-columns:minmax(145px,.8fr) minmax(0,2.5fr) 125px 110px;align-items:center;gap:14px;color:#435972;background:white;width:100%;border-top:1px solid #e1e7ee;text-align:left;padding:16px 24px;font-size:.96rem}
+.engRow:hover{background:#f2f8fc}
+.engRow b{font-size:1rem;color:#0d2d50}
+.engRow strong{text-align:right;color:#15567d;font-size:.9rem}
+.engRow small{color:#586f87;font-size:.86rem;margin-top:4px}
+.engPages{padding:14px 20px;border-top:1px solid var(--line);font-size:.9rem}
+.engineering .teamPaper p{font-size:1rem}
+.engineering .teamButtons{margin-top:20px}
+.engDiff{margin:10px 0 20px}
+.engDiff>div{display:grid;grid-template-columns:1fr 1.18fr;gap:14px;font-size:.94rem;padding:8px 0;border-bottom:1px solid var(--line)}
+.engDiff dt{color:#4e647a}
+.engDiff dd{margin:0;font-weight:600;white-space:pre-line}
+.engDiff del{display:block;color:#9a4627;font-weight:400}
+.engDecision{margin-top:14px}
+.engineering .engCheck{display:flex;gap:10px;align-items:flex-start;margin:16px 0}
+.engCheck input[type=checkbox]{width:18px;height:18px;margin-top:2px}
+.engineering .teamPaper input[readonly]{background:#eef3f8}
+.engLink{display:inline-flex;gap:8px;align-items:center;font-weight:650;color:#115589}
+.engineering .teamPaper .engMeta{color:#50667d;font-size:.9rem}
+.engineering details{border-top:1px solid var(--line);padding:12px 0}
+.engineering summary{cursor:pointer;font-size:.9rem;font-weight:620;text-transform:capitalize}
+.engineering aside .engDiff>div{display:block}
+@media(max-width:860px){.engTools,.engMetrics{grid-template-columns:repeat(2,minmax(0,1fr))}.engTools label{grid-column:1/-1}.engRow{grid-template-columns:1fr auto}.engRow>div:nth-child(2){grid-row:2;grid-column:1/-1}.engRow strong{display:none}.engineering .teamColumns{grid-template-columns:1fr}.engineering aside{order:-1}.engMetrics button{padding:14px}.catalogTeam .teamTabs>div button{font-size:.9rem}.engMetrics svg{display:none}}
+@media(max-width:520px){.engRow{padding:14px}.engTools{gap:8px}.engTools select{padding-left:8px;font-size:.88rem}.catalogTeam .teamTabs>div{display:grid;grid-template-columns:1fr 1fr;gap:9px}.engMetrics{gap:8px}.engMetrics button{font-size:.87rem}.engineering .teamFields{display:block}.engPages{padding:12px 8px;gap:8px}.engPages button{padding:8px}.engineering aside{order:0}}
+
+.engTools input,.engTools select{border:1px solid #bed0df;border-radius:8px;color:#17344e}.engTools select{padding-left:12px}.engineering .teamPaper .engDecision input[type=checkbox]{min-height:18px;flex:none}

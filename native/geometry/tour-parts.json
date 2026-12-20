@@ -1,0 +1,156 @@
+{
+  "UA1": {
+    "file": "ua1_lug.blend",
+    "object": "UA1M12",
+    "sha256": "e49522d7417c3b0e83e2f1b900b19ccabcdfadd481a652e53effb9161ea12dc7",
+    "faces": 144,
+    "bounds": [
+      0.04999999701976776,
+      0.007999999448657036,
+      0.04999999701976776
+    ]
+  },
+  "UA2": {
+    "file": "UA2_beam_welding.blend",
+    "object": "UA2M12",
+    "sha256": "642bc4ffa74bbe35a5f6b246b19d387542e1bc750ebc9ea62cd1310c9c2d71db",
+    "faces": 200,
+    "bounds": [
+      0.052000002935528755,
+      0.050000011920928955,
+      0.07500000032205545
+    ]
+  },
+  "UA3": {
+    "file": "ua3_beam_welding_attachment.blend",
+    "object": "UA3M12",
+    "sha256": "4a40cf49d8d985c1cd380d6a65055ea240e5b1f5adf95f3594f174abc10ed37f",
+    "faces": 200,
+    "bounds": [
+      0.0820000022649765,
+      0.05000000819563866,
+      0.10300000040448315
+    ]
+  },
+  "UA4": {
+    "file": "ua4_inverted_beam_attachment.blend",
+    "object": "UA4M12",
+    "sha256": "d1b5aeb671c7888f42aa6392b23c3fbe5e0888c240951d1b15613da432fffdfd",
+    "faces": 334,
+    "bounds": [
+      0.05400000140070915,
+      0.05000000074505806,
+      0.05599999986588955
+    ]
+  },
+  "UA5": {
+    "file": "ua5_ceiling_plate.blend",
+    "object": "UA5M12",
+    "sha256": "b459ab8702a409cd65e79e1bedbf04bd70698009a371bdb3afa00da037555bb1",
+    "faces": 568,
+    "bounds": [
+      0.15000000596046448,
+      0.008000003173947334,
+      0.15000000596046448
+    ]
+  },
+  "RA1": {
+    "file": "RA1_eyerod.blend",
+    "object": "RA1M12",
+    "sha256": "a16a05c562d627d2ea01aa77d7c280f465ce3ab65d6af045c36745be2d813df3",
+    "faces": 6880,
+    "bounds": [
+      0.01299999374896288,
+      0.012999988161027431,
+      0.13799995183944702
+    ]
+  },
+  "RA2": {
+    "file": "RA2_hanger_rod.blend",
+    "object": "RA2M12_70",
+    "sha256": "cb02b97ae1a2f9dffb9867cc060ec974bcda17a6c6209074498ca05994675de2",
+    "faces": 11000,
+    "bounds": [
+      0.013263360131531954,
+      0.013263341039419174,
+      0.21000119594407352
+    ]
+  },
+  "RA4": {
+    "file": "RA4_5_6_lock_full_washer.blend",
+    "object": "RA4M12",
+    "sha256": "0f3bda7ac308102b31a4ed9715b6ffdd24c2b066617b8d655b7c1202241329e4",
+    "faces": 2758,
+    "bounds": [
+      0.02540338970720768,
+      0.02199997939169407,
+      0.006999993231147528
+    ]
+  },
+  "RA7": {
+    "file": "RA7_rod_coupling.blend",
+    "object": "RA7M12",
+    "sha256": "a75c18d49b3e3fb7854b56600534737506a7bae8bafa1faa4aecacf472afe8d2",
+    "faces": 10998,
+    "bounds": [
+      0.01801331155002117,
+      0.015599986538290977,
+      0.03600588994345344
+    ]
+  },
+  "RA8": {
+    "file": "RA8_turnbuckle.blend",
+    "object": "RA8M12",
+    "sha256": "ae23e3843465e691f1e9063e16a6f269d8a199855c9effd9ed6e7aa2eb62aedb",
+    "faces": 8880,
+    "bounds": [
+      0.031999971717596054,
+      0.031999971717596054,
+      0.19199982285499573
+    ]
+  },
+  "RA8-PIPE": {
+    "file": "RA8B_pipe_turnbuckle.blend",
+    "object": "RA8BM48",
+    "sha256": "cb2b437532ed89cd5fe95a6b0744d68951be4fceac764f2c2a45ae812e9ec755",
+    "faces": 11000,
+    "bounds": [
+      7.205331802368164,
+      6.2400007247924805,
+      30.000003814697273
+    ]
+  },
+  "RA8-PROFILE": {
+    "file": "RA8D_profiled_turnbuckle.blend",
+    "object": "RA8DM12",
+    "sha256": "8561db8050eed4ac5d6ae468618ae760136df229d5968739817384652df67bc0",
+    "faces": 10994,
+    "bounds": [
+      3.40000057220459,
+      3.4000003337860107,
+      20.001263355836272
+    ]
+  },
+  "RA9": {
+    "file": "RA9_10_spherical_washer.blend",
+    "object": "RA9M12",
+    "sha256": "49319374d68672771f2ae014457f0e5eae30db046bb2f20c8a580731d0617323",
+    "faces": 448,
+    "bounds": [
+      0.029999985359609127,
+      0.0299999937415123,
+      0.013000146604137175
+    ]
+  },
+  "RA13": {
+    "file": "RA13_clevis.blend",
+    "object": "RA13M12",
+    "sha256": "4521a29ec852dbfefa39a2d5df48d3b8b7dc72106067a23f66169b20811bed18",
+    "faces": 5530,
+    "bounds": [
+      0.04400000907480717,
+      0.03800000250339508,
+      0.14600000530481339
+    ]
+  }
+}
