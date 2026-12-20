@@ -1,0 +1,906 @@
+{
+ "inputs": {
+  "SPL springs": [
+   [
+    12,
+    "Final PHS part number",
+    "code",
+    "text"
+   ],
+   [
+    13,
+    "Spring and can reference",
+    "code",
+    "text"
+   ],
+   [
+    14,
+    "Hydrotest load basis",
+    "type",
+    "Per support/Per pair/Other basis"
+   ],
+   [
+    15,
+    "Required test load",
+    "N",
+    "pos"
+   ],
+   [
+    16,
+    "Rated test load",
+    "N",
+    "pos"
+   ],
+   [
+    17,
+    "Can outside diameter",
+    "mm",
+    "pos"
+   ],
+   [
+    18,
+    "Can height",
+    "mm",
+    "pos"
+   ],
+   [
+    19,
+    "Wall thickness",
+    "mm",
+    "pos"
+   ],
+   [
+    20,
+    "Can and attachment grades",
+    "text",
+    "text"
+   ],
+   [
+    21,
+    "Spring rate",
+    "N/mm",
+    "pos"
+   ],
+   [
+    22,
+    "Operating load",
+    "N",
+    "pos"
+   ],
+   [
+    23,
+    "Installed cold load",
+    "N",
+    "pos"
+   ],
+   [
+    24,
+    "Rated travel",
+    "mm",
+    "pos"
+   ],
+   [
+    25,
+    "Upper travel reserve",
+    "mm",
+    "nonneg"
+   ],
+   [
+    26,
+    "Lower travel reserve",
+    "mm",
+    "nonneg"
+   ],
+   [
+    27,
+    "Installed RTO",
+    "mm",
+    "pos"
+   ],
+   [
+    28,
+    "Rod and thread",
+    "code",
+    "text"
+   ],
+   [
+    29,
+    "Pin or clevis size",
+    "mm",
+    "pos"
+   ],
+   [
+    30,
+    "Clamp and attachments",
+    "code",
+    "text"
+   ],
+   [
+    31,
+    "Below-spring mass",
+    "kg",
+    "nonneg"
+   ],
+   [
+    32,
+    "Hydrotest stops",
+    "ref",
+    "text"
+   ],
+   [
+    33,
+    "Offsets and support steel",
+    "ref",
+    "text"
+   ],
+   [
+    34,
+    "Test and inspection record",
+    "ref",
+    "text"
+   ],
+   [
+    35,
+    "Drawing and BOM revision",
+    "ref",
+    "text"
+   ]
+  ],
+  "F1 heights": [
+   [
+    13,
+    "Resolution",
+    "type",
+    "Revise space/Change spring/Change mounting/Other solution"
+   ],
+   [
+    14,
+    "Final size and mounting",
+    "code",
+    "text"
+   ],
+   [
+    15,
+    "Approved clear height L",
+    "mm",
+    "pos"
+   ],
+   [
+    16,
+    "Installed height J",
+    "mm",
+    "pos"
+   ],
+   [
+    17,
+    "Signed height adjustment",
+    "mm",
+    "signed"
+   ],
+   [
+    18,
+    "Downward adjustment limit",
+    "mm",
+    "nonneg"
+   ],
+   [
+    19,
+    "Upward adjustment limit",
+    "mm",
+    "nonneg"
+   ],
+   [
+    20,
+    "Graphite pad thickness",
+    "mm",
+    "nonneg"
+   ],
+   [
+    21,
+    "Stainless plate thickness",
+    "mm",
+    "nonneg"
+   ],
+   [
+    22,
+    "Stool, shim or other layer",
+    "mm",
+    "nonneg"
+   ],
+   [
+    23,
+    "Required installation gap",
+    "mm",
+    "nonneg"
+   ],
+   [
+    26,
+    "Approved operating load",
+    "N",
+    "pos"
+   ],
+   [
+    27,
+    "Approved cold preset",
+    "N",
+    "pos"
+   ],
+   [
+    28,
+    "Spring rate",
+    "N/mm",
+    "pos"
+   ],
+   [
+    29,
+    "Upper reserve",
+    "mm",
+    "nonneg"
+   ],
+   [
+    30,
+    "Lower reserve",
+    "mm",
+    "nonneg"
+   ],
+   [
+    31,
+    "Seat and base details",
+    "ref",
+    "text"
+   ],
+   [
+    32,
+    "Pad, slide and clearance",
+    "ref",
+    "text"
+   ],
+   [
+    33,
+    "Client acceptance",
+    "ref",
+    "text"
+   ],
+   [
+    34,
+    "Revised drawing and BOM",
+    "ref",
+    "text"
+   ],
+   [
+    35,
+    "Cost impact",
+    "text",
+    "text"
+   ]
+  ],
+  "Load cases": [
+   [
+    9,
+    "Meaning of negative sign",
+    "type",
+    "Uplift/Sign convention/Data correction/Other"
+   ],
+   [
+    10,
+    "Positive direction",
+    "text",
+    "text"
+   ],
+   [
+    11,
+    "Correct signed test reaction",
+    "N",
+    "signed"
+   ],
+   [
+    12,
+    "Load case and calculation",
+    "ref",
+    "text"
+   ],
+   [
+    13,
+    "Support action during test",
+    "type",
+    "Carries load/Restrained/Disconnected/No contact/Other"
+   ],
+   [
+    14,
+    "Uplift and test restraint",
+    "ref",
+    "text"
+   ],
+   [
+    15,
+    "Required restraint force",
+    "N",
+    "nonneg"
+   ],
+   [
+    16,
+    "Allowable restraint force",
+    "N",
+    "nonneg"
+   ],
+   [
+    17,
+    "Final support and clamp",
+    "code",
+    "text"
+   ],
+   [
+    18,
+    "Hot force per spring",
+    "N",
+    "pos"
+   ],
+   [
+    19,
+    "Cold force per spring",
+    "N",
+    "pos"
+   ],
+   [
+    20,
+    "Final spring rate",
+    "N/mm",
+    "pos"
+   ],
+   [
+    21,
+    "Drawing and client release",
+    "ref",
+    "text"
+   ],
+   [
+    26,
+    "Number of assemblies",
+    "qty",
+    "whole"
+   ],
+   [
+    27,
+    "Springs per assembly",
+    "qty",
+    "whole"
+   ],
+   [
+    29,
+    "Approved spring centres",
+    "mm",
+    "pos"
+   ],
+   [
+    30,
+    "Pipe seat and gap",
+    "ref",
+    "text"
+   ],
+   [
+    31,
+    "Load basis of 517 kgf",
+    "type",
+    "Per spring/Per assembly/Total at node/Corrected"
+   ],
+   [
+    32,
+    "Load-bearing arrangement",
+    "ref",
+    "text"
+   ],
+   [
+    33,
+    "Hot force on left spring",
+    "N",
+    "pos"
+   ],
+   [
+    34,
+    "Hot force on right spring",
+    "N",
+    "pos"
+   ],
+   [
+    35,
+    "Cold force on left spring",
+    "N",
+    "pos"
+   ],
+   [
+    36,
+    "Cold force on right spring",
+    "N",
+    "pos"
+   ],
+   [
+    37,
+    "Hydrotest force, left",
+    "N",
+    "signed"
+   ],
+   [
+    38,
+    "Hydrotest force, right",
+    "N",
+    "signed"
+   ],
+   [
+    39,
+    "Spring models and rates",
+    "ref",
+    "text"
+   ],
+   [
+    40,
+    "Beam profile and grade",
+    "ref",
+    "text"
+   ],
+   [
+    41,
+    "Beam mass per assembly",
+    "kg",
+    "pos"
+   ],
+   [
+    42,
+    "Other supported mass",
+    "kg",
+    "nonneg"
+   ],
+   [
+    43,
+    "Mounting and rod details",
+    "ref",
+    "text"
+   ],
+   [
+    44,
+    "Signed drawing and check",
+    "ref",
+    "text"
+   ],
+   [
+    50,
+    "Confirmed spring count",
+    "qty",
+    "whole"
+   ],
+   [
+    51,
+    "Stress report basis",
+    "type",
+    "Per spring/Total at node/Other basis"
+   ],
+   [
+    52,
+    "PHS offer basis",
+    "type",
+    "Per spring/Total at node/Other basis"
+   ],
+   [
+    53,
+    "Load distribution",
+    "text",
+    "text"
+   ],
+   [
+    54,
+    "Approved node operating force",
+    "N",
+    "pos"
+   ],
+   [
+    55,
+    "Approved node preset",
+    "N",
+    "pos"
+   ],
+   [
+    56,
+    "Approved node hydrotest force",
+    "N",
+    "signed"
+   ],
+   [
+    57,
+    "Spring 1 operating force",
+    "N",
+    "pos"
+   ],
+   [
+    58,
+    "Spring 1 preset",
+    "N",
+    "pos"
+   ],
+   [
+    59,
+    "Spring 1 hydrotest force",
+    "N",
+    "signed"
+   ],
+   [
+    60,
+    "Spring 2 operating force",
+    "N",
+    "nonneg"
+   ],
+   [
+    61,
+    "Spring 2 preset",
+    "N",
+    "nonneg"
+   ],
+   [
+    62,
+    "Spring 2 hydrotest force",
+    "N",
+    "signed"
+   ],
+   [
+    63,
+    "Final spring and rating",
+    "ref",
+    "text"
+   ],
+   [
+    64,
+    "Reconciliation and release",
+    "ref",
+    "text"
+   ]
+  ],
+  "VS4 pricing": [
+   [
+    11,
+    "Price master reference",
+    "ref",
+    "text"
+   ],
+   [
+    12,
+    "Approved order code",
+    "code",
+    "text"
+   ],
+   [
+    13,
+    "Rate currency",
+    "code",
+    "text"
+   ],
+   [
+    14,
+    "Cost basis",
+    "type",
+    "Manufacturing cost/Purchase cost/Other cost"
+   ],
+   [
+    15,
+    "Effective from",
+    "date",
+    "date"
+   ],
+   [
+    16,
+    "Validity",
+    "text",
+    "text"
+   ],
+   [
+    17,
+    "Price per spring unit",
+    "currency",
+    "money"
+   ],
+   [
+    18,
+    "Included components",
+    "text",
+    "text"
+   ],
+   [
+    19,
+    "Rod and connection costs",
+    "currency",
+    "money"
+   ],
+   [
+    20,
+    "Clamp or pipe seat",
+    "currency",
+    "money"
+   ],
+   [
+    21,
+    "Finish and coating",
+    "currency",
+    "money"
+   ],
+   [
+    22,
+    "Other direct cost",
+    "currency",
+    "money"
+   ],
+   [
+    23,
+    "Inclusions and exclusions",
+    "text",
+    "text"
+   ],
+   [
+    26,
+    "Hardware and mass basis",
+    "ref",
+    "text"
+   ],
+   [
+    27,
+    "Purchase approval",
+    "ref",
+    "text"
+   ]
+  ],
+  "Tag 557": [
+   [
+    15,
+    "Pricing method",
+    "type",
+    "Direct VS4 unit/VS3 plus extras"
+   ],
+   [
+    16,
+    "Final item code",
+    "code",
+    "text"
+   ],
+   [
+    17,
+    "Master and validity",
+    "ref",
+    "text"
+   ],
+   [
+    18,
+    "First extra breakdown",
+    "text",
+    "text"
+   ],
+   [
+    19,
+    "Corrected CP cost",
+    "INR",
+    "money"
+   ],
+   [
+    20,
+    "Corrected CQ mass",
+    "kg",
+    "nonneg"
+   ],
+   [
+    21,
+    "First item treatment",
+    "text",
+    "text"
+   ],
+   [
+    22,
+    "Second extra breakdown",
+    "text",
+    "text"
+   ],
+   [
+    23,
+    "Corrected CR cost",
+    "INR",
+    "money"
+   ],
+   [
+    24,
+    "Corrected CS mass",
+    "kg",
+    "nonneg"
+   ],
+   [
+    25,
+    "Second item treatment",
+    "text",
+    "text"
+   ],
+   [
+    26,
+    "Approved base unit cost",
+    "INR",
+    "money"
+   ],
+   [
+    27,
+    "Extras to add to the base",
+    "INR",
+    "money"
+   ],
+   [
+    28,
+    "Remaining hardware cost",
+    "INR",
+    "money"
+   ],
+   [
+    29,
+    "Remaining finish and extras",
+    "INR",
+    "money"
+   ],
+   [
+    31,
+    "Approved control total",
+    "INR",
+    "money"
+   ],
+   [
+    33,
+    "Supported accessory mass",
+    "kg",
+    "nonneg"
+   ],
+   [
+    34,
+    "Final assembly mass",
+    "kg",
+    "pos"
+   ],
+   [
+    35,
+    "Revised cost and weight sheet",
+    "ref",
+    "text"
+   ]
+  ]
+ },
+ "cases": [
+  {
+   "id": "D01",
+   "tag": "525",
+   "job": "22925",
+   "tab": "SPL springs",
+   "col": "D",
+   "first": 12,
+   "last": 35,
+   "label": "D01   525"
+  },
+  {
+   "id": "D02",
+   "tag": "555",
+   "job": "22925",
+   "tab": "SPL springs",
+   "col": "E",
+   "first": 12,
+   "last": 35,
+   "label": "D02   555"
+  },
+  {
+   "id": "D03",
+   "tag": "562",
+   "job": "22925",
+   "tab": "SPL springs",
+   "col": "F",
+   "first": 12,
+   "last": 35,
+   "label": "D03   562"
+  },
+  {
+   "id": "D04",
+   "tag": "2095",
+   "job": "22925",
+   "tab": "Load cases",
+   "col": "D",
+   "first": 9,
+   "last": 21,
+   "label": "D04   Tag 2095   Hydrotest reaction"
+  },
+  {
+   "id": "D05",
+   "tag": "4065",
+   "job": "22925",
+   "tab": "Load cases",
+   "col": "D",
+   "first": 26,
+   "last": 44,
+   "label": "D05   Tag 4065   Type G spring pair and spreader"
+  },
+  {
+   "id": "D06",
+   "tag": "4095",
+   "job": "22925",
+   "tab": "Load cases",
+   "col": "D",
+   "first": 50,
+   "last": 64,
+   "label": "D06   Tag 4095   Per-spring and combined forces"
+  },
+  {
+   "id": "D07",
+   "tag": "RS - 04",
+   "job": "23495",
+   "tab": "F1 heights",
+   "col": "D",
+   "first": 13,
+   "last": 35,
+   "label": "D07   RS - 04"
+  },
+  {
+   "id": "D08",
+   "tag": "RS - 05",
+   "job": "23495",
+   "tab": "F1 heights",
+   "col": "E",
+   "first": 13,
+   "last": 35,
+   "label": "D08   RS - 05"
+  },
+  {
+   "id": "D09",
+   "tag": "RS - 06",
+   "job": "23495",
+   "tab": "F1 heights",
+   "col": "F",
+   "first": 13,
+   "last": 35,
+   "label": "D09   RS - 06"
+  },
+  {
+   "id": "P01",
+   "tag": "270",
+   "job": "22925",
+   "tab": "VS4 pricing",
+   "col": "D",
+   "first": 11,
+   "last": 27,
+   "label": "P01   270"
+  },
+  {
+   "id": "P02",
+   "tag": "310",
+   "job": "22925",
+   "tab": "VS4 pricing",
+   "col": "E",
+   "first": 11,
+   "last": 27,
+   "label": "P02   310"
+  },
+  {
+   "id": "P03",
+   "tag": "DS - 01",
+   "job": "23495",
+   "tab": "VS4 pricing",
+   "col": "F",
+   "first": 11,
+   "last": 27,
+   "label": "P03   DS - 01"
+  },
+  {
+   "id": "P04",
+   "tag": "DS - 02",
+   "job": "23495",
+   "tab": "VS4 pricing",
+   "col": "G",
+   "first": 11,
+   "last": 27,
+   "label": "P04   DS - 02"
+  },
+  {
+   "id": "P05",
+   "tag": "557",
+   "job": "22925",
+   "tab": "Tag 557",
+   "col": "D",
+   "first": 15,
+   "last": 35,
+   "label": "Value"
+  }
+ ]
+}

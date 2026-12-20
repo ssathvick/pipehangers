@@ -1,0 +1,23 @@
+.iq .iqChannelButtons{display:flex;flex-wrap:wrap;gap:7px;margin-top:9px}
+.iq .iqChannel{display:inline-flex;align-items:center;gap:6px;min-height:34px;background:white;border:1px solid #b6cfe3;color:#184e7a;border-radius:8px;padding:7px 10px;cursor:pointer;font-weight:650;font-size:12px;line-height:1.35}
+.iq .iqChannel.whatsapp{border-color:#aedacd;color:#066452}
+.iq .iqChannel:hover,.iq .iqChannel[aria-pressed=true]{background:#edf6fc;border-color:#4780a8}
+.iq .iqChannel.whatsapp:hover,.iq .iqChannel.whatsapp[aria-pressed=true]{background:#e1f5ee;border-color:#16876c}
+.iq .iqChannel small{font-size:11px;color:#4c656d;font-weight:500}
+.iq .iqDeliveryLog{max-height:400px;overflow:auto;margin-top:16px;background:white;border-radius:12px;padding:16px;border:1px solid #d2dfeb}
+.iq .iqDeliveryLog h3{margin:0}
+.iq .iqDeliveryRow{display:flex;flex-wrap:wrap;gap:10px;padding:10px 0;justify-content:space-between;border-top:1px solid #dce9ec}
+.iq .iqDeliveryRow p{margin:2px 0}
+.iq dialog.iqPreview{margin:auto;padding:clamp(16px,3vw,26px);border:none;background:white;border-radius:16px;box-shadow:0 16px 42px #0f2d443d;width:min(580px,93vw);max-width:93vw;max-height:90dvh;box-sizing:border-box;color:#12384c;overflow:auto;overflow-wrap:anywhere}
+.iq dialog.iqPreview::backdrop{background:#0a283fb5}
+.iq .iqPreview .iqBar{display:flex;justify-content:space-between;align-items:center;margin:0}
+.iq .iqPreview h2{font-size:21px;margin:0}
+.iq .iqPreview .iqSendNote{padding:10px 0;color:#465e72;font-size:13px}
+.iq .iqMailCard,.iq .iqChatCard{background:#f3f7fb;border:1px solid #d4e0ea;padding:16px;border-radius:12px;margin:4px 0 18px}
+.iq .iqChatCard{background:#e6f1ef;border-color:#c6e3db}
+.iq .iqChatCard>div{background:white;width:90%;border-radius:0 13px 13px 13px;box-shadow:0 2px 4px #02482b17;padding:15px}
+.iq .iqChatCard b{color:#00654e;display:flex;gap:7px;align-items:center}
+.iq .iqPreview .iqMailCard p,.iq .iqPreview .iqChatCard p{white-space:pre-wrap;color:#15364b;line-height:1.45}
+.iq .iqMailCard b{display:block;border-bottom:1px solid #ccdfe6;padding-bottom:10px}
+.iq .iqPreview a.iqBtn{width:fit-content}
+@media(max-width:650px){.iq .iqPreview .iqChannel{font-size:11px;padding:5px}.iq .iqPreview .iqChannelButtons{gap:5px}.iq .iqPreview .iqBar h2{font-size:18px}.iq .iqPreview .iqChatCard>div{width:100%}.iq .iqInbox>.iqBar{flex-wrap:wrap}}

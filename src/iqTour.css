@@ -1,0 +1,89 @@
+.iq .iqHelp,.iq .iqTourStart{text-decoration:none}
+.iq .iqTourStart{background:#e5f7f2;color:#025e53;border-color:#92cfc3}
+.iq .iqTourStart:hover{background:#cdf1e7}
+.iq .iqTourPicker,.iq .iqCoach{color:#10344f;font:500 16px/1.45 'Inter Variable',sans-serif;background:white;text-align:left;padding:0;border:0;border-radius:16px;box-shadow:0 12px 56px #0023383d,0 0 0 1px #0f394424;overflow:auto;overscroll-behavior:contain}
+.iq .iqTourPicker{width:min(620px,94vw);max-width:94vw;max-height:92dvh;margin:auto}
+.iq .iqTourPicker::backdrop{background:#092338a6}
+.iqTourHead,.iqTourHead>span,.iqTourHead>div,.iqTourHead button,.iqTourFoot,.iqTourLinks,.iqTourLinks a,.iqCoachActions>div,.iqCoachActions a,.iqCoachActions button,.iqFinish,.iqQuiz{display:flex;align-items:center;gap:8px}
+.iq .iqTourHead{justify-content:space-between;background:#103750;color:white;min-height:45px;padding:5px 14px 5px 20px;gap:14px}
+.iq .iqTourHead>span{font-size:14px;font-weight:650;white-space:nowrap}
+.iq .iqTourHead>span svg{color:#77e6cc}
+.iq .iqTourHead button{border-radius:6px;min-width:34px;min-height:34px;justify-content:center;color:inherit;font-size:14px;padding:4px}
+.iq .iqTourHead button:hover{background:#ffffff25}
+.iq .iqTourBody{padding:24px}
+.iq .iqTourBody h2{font:800 24px/1.25 'Manrope Variable',sans-serif;letter-spacing:-.6px;margin:0}
+.iq .iqTourBody p,.iq .iqCoach p{display:block;text-align:left;font-size:16px;line-height:1.48;margin:8px 0 20px;color:#39556b}
+.iq .iqTourCases{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.iq .iqTourCases button,.iq .iqTourModes button,.iq .iqQuiz button{border:1px solid #c4d3df;background:white;color:#183b55;font:600 14px/1.35 'Inter Variable',sans-serif;padding:10px 12px;border-radius:9px}
+.iq .iqTourCases button{display:flex;text-align:left;align-items:flex-start;flex-direction:column;gap:5px}
+.iq .iqTourCases button strong{font-size:19px;letter-spacing:.2px}
+.iq .iqTourCases button small{padding-top:6px;margin-top:auto;font-weight:550;font-size:13px}
+.iq .iqTourCases button:disabled{background:#f6f8fa;color:#526a7a;cursor:default;opacity:1}
+.iq :is(.iqTourCases,.iqTourModes,.iqQuiz) button:is([aria-pressed=true],:hover:not(:disabled)){border-color:#007567;background:#ecfaf6;box-shadow:inset 0 0 0 1px #007567;color:#055e54}
+.iq .iqTourModes{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:16px}
+.iq .iqTourNote{background:#f1f6fa;border-radius:8px;margin:16px 0;padding:12px;font-size:14px}
+.iq .iqTourLinks{border-top:1px solid #dce7ee;margin-top:20px;padding-top:14px;flex-wrap:wrap;gap:12px 18px}
+.iq .iqTourLinks a,.iq .iqCoachActions a,.iq .iqCoachActions button:not(.iqBtn){color:#046a62;font-size:14px;font-weight:650;gap:5px;text-decoration:none}
+.iq .iqTourLinks a:hover,.iq .iqCoachActions a:hover,.iq .iqCoachActions button:not(.iqBtn):hover{text-decoration:underline}
+.iq .iqCoach{position:fixed;bottom:max(14px,env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);width:min(948px,96vw);max-height:44dvh;z-index:450;box-shadow:0 6px 40px #082c4560,0 0 0 1px #10375035}
+.iq .iqMini{width:max-content;max-width:98vw}
+.iq .iqTourHead select{max-width:480px;width:100%;min-width:0;background:#244c64;color:white;border:1px solid #598298;padding:5px 8px;min-height:34px;flex:1;font-size:14px}
+.iq .iqTourMeter{background:#dce9ed;height:4px}
+.iq .iqTourMeter i{height:100%;display:block;background:#19b592}
+.iq .iqCoachContent{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:24px;padding:15px 20px}
+.iq .iqCoachContent strong,.iq .iqFinish strong{font:800 18px/1.3 'Manrope Variable',sans-serif;letter-spacing:-.3px}
+.iq .iqCoachHint{font-size:13px;font-weight:600;display:inline-block;color:#02695d;margin:0 0 0 10px}
+.iq .iqCoach p{margin:4px 0 0}
+.iq .iqCoachActions{display:grid;gap:12px}
+.iq .iqCoachActions>div{justify-content:space-between;gap:16px}
+.iq .iqCoach .iqBtn,.iq .iqTourBody .iqBtn{justify-content:center;font-size:14px;min-width:78px}
+.iq .iqQuiz{flex-wrap:wrap;margin-top:10px;font-size:14px}
+.iq .iqQuiz b{color:#076451}
+.iq .iqFinish{padding:20px;flex-wrap:wrap;gap:14px}
+.iq .iqFinish div{flex:1;min-width:min(240px,100%)}
+.iq .iqFinish svg{color:#047c62}
+.iq [data-iq-focus]{outline:3px solid #008573;outline-offset:4px;box-shadow:0 0 0 7px #46d6be39}
+main.iq:has(.iqCoach){padding-bottom:55dvh}
+main.iq:has(.iqCoach) :is(input,button,select,summary,textarea,a){scroll-margin-block:12dvh 42dvh}
+.iq .iqCoach :focus-visible,.iq .iqTourPicker :focus-visible{outline:3px solid #d78b07;outline-offset:2px}
+@media(max-width:730px){
+ .iq .iqCoach{bottom:max(6px,env(safe-area-inset-bottom));max-height:47dvh;border-radius:12px}
+ .iq .iqTourHead{gap:8px;padding:4px 6px 4px 10px;min-height:40px}
+ .iq .iqTourHead>span{font-size:13px;gap:4px}
+ .iq .iqTourHead>div{gap:1px}
+ .iq .iqCoach .iqTourHead>span svg{display:none}
+ .iq .iqTourHead select{font-size:14px;padding-inline:4px}
+ .iq .iqCoachContent{display:block;padding:10px 13px 0}
+ .iq .iqCoachActions{display:flex;justify-content:space-between;position:sticky;bottom:0;background:#fff;padding:8px 0;gap:6px;flex-wrap:wrap}
+ .iq .iqCoachActions>div{gap:10px}
+ .iq .iqCoachActions button.iqBtn{min-width:58px;min-height:38px}
+ .iq .iqCoachHint{display:block;margin:3px 0;line-height:1.25}
+ .iq .iqCoach p{line-height:1.38}
+ .iq .iqTourBody{padding:17px}
+ .iq .iqTourBody h2{font-size:21px}
+ .iq .iqTourCases{display:flex;flex-direction:column;gap:6px}
+ .iq .iqTourCases button{align-items:center;display:grid;grid-template-columns:auto 1fr auto;gap:10px;padding:8px}
+ .iq .iqTourCases button strong{font-size:16px}
+ .iq .iqTourCases button small{padding:0;margin:auto 0;max-width:70px;text-align:right}
+ .iq .iqTourModes button{padding:8px 4px}
+ .iq .iqFinish{padding:14px}
+}
+@media(max-height:520px){.iq .iqCoach{max-height:51dvh}.iq .iqCoach .iqTourHead{position:sticky;top:0;z-index:1}}
+@media print{.iq .iqCoach,.iq .iqTourPicker,.iq .iqTourStart,.iq .iqHelp{display:none}}
+.iq .iqLesson{display:flex;align-items:center;gap:12px;flex-wrap:wrap;background:#eaf6f4;color:#133450;padding:14px;border-radius:10px;margin:10px 0}
+.iq .iqLesson>div{flex:1 1 220px}
+.iq .iqLesson p{margin:4px 0 0;font-size:14px}
+.iq .iqPanelGuide{display:inline-flex;float:right;color:#086458;font-size:14px;font-weight:650;padding:5px 6px;text-decoration:underline;text-underline-offset:3px}
+.iq .iqDeskBody h3{display:table;max-width:100%}
+@media(max-width:640px){.iq .iqPanelGuide{float:none;padding-left:0}}
+.iq .iqTourSync{display:inline-flex;align-items:center;flex-wrap:wrap;gap:4px;color:#096354;font-size:13px;line-height:1.4;font-weight:600;max-width:220px}
+.iq .iqTourSync[data-tour-sync="saving"]{color:#405c76}
+.iq .iqTourSync:is([data-tour-sync="conflict"],[data-tour-sync="error"]){color:#984114}
+.iq .iqTourSync button{color:inherit;text-decoration:underline;font-weight:700;font-size:14px}
+.iq .iqTourBody .iqTourSync{margin-top:10px;max-width:none}
+.iq .iqTourBody p.iqResumePoint{margin:6px 0;font-size:14px;font-weight:620}
+.iq .iqCoachActions{gap:8px}
+@media(max-width:730px){
+ .iq .iqCoachActions .iqTourSync{order:3;flex:1 0 100%;max-width:none;justify-content:center}
+ .iq .iqCoachActions{row-gap:4px}
+}

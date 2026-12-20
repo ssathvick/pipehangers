@@ -1,0 +1,18 @@
+.iq .iqInbox{margin-top:14px;padding-top:12px;border-top:1px solid #c9dede}
+.iq .iqInbox>.iqBar{justify-content:flex-start;gap:12px;font-size:13px;margin:0}
+.iq .iqInbox .iqBell{border-radius:20px;padding:7px 13px}
+.iq .iqBell b{padding:2px 6px;border-radius:14px;background:#e1edf2}
+.iq .iqBell .iqCount{background:#b6431d;color:white}
+.iq .iqStale{font-weight:600;color:#93501e}
+.iq .iqFeed{max-height:clamp(250px,50vh,480px);overflow:auto}
+.iq .iqMsg{display:grid;grid-template-columns:auto 1fr auto;gap:12px;align-items:start;background:white;border-left:4px solid #1878a3;border-radius:8px;margin:10px 0 0;padding:14px;box-shadow:0 1px 3px #153c540c}
+.iq .iqMsg.returned{border-color:#c75f21;background:#fff8ee}
+.iq .iqMsg.approved{border-color:#09856c}
+.iq .iqMsg.seen{border-color:#aac0c9;background:#ffffffad}
+.iq .iqMsg svg{margin-top:2px}
+.iq .iqMsg small{color:#476579}
+.iq .iqMsg p{white-space:pre-wrap;overflow-wrap:anywhere}
+.iq .iqReturnPrice{width:min(100%,340px);padding:8px 0}
+.iq .iqReturnPrice summary{cursor:pointer;color:#9e4918;font-weight:600}
+.iq .iqReturnPrice textarea{margin:8px 0}
+@media(max-width:700px){.iq .iqMsg{grid-template-columns:auto minmax(0,1fr);gap:9px}.iq .iqMsg .iqTools{grid-column:1/-1}.iq .iqMsg .iqBtn{font-size:12px}}

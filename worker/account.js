@@ -40,9 +40,15 @@ export function roleFor(scope,env){
  if(!scope||env.PHS_PRODUCT_DESIGNER===env.PHS_PRODUCT_MANAGER)return null
  return scope===env.PHS_PRODUCT_DESIGNER?'designer':scope===env.PHS_PRODUCT_MANAGER?'manager':null
 }
+export function iqRoleFor(scope,env){
+ if(!scope||roleFor(scope,env))return null
+ const matches=['Engineering','Director','Sales Manager','Sales Assistant','Purchase','Planning','Contracts'].filter(
+  name=>env['PHS_IQ_'+name.toUpperCase().replaceAll(' ','_')]===scope)
+ return matches.length===1?matches[0]:null
+}
 async function info(account,env){
  const scope=await editorScope(account.owner)
- return {email:account.email,scope,expires:account.expires,role:roleFor(scope,env)}
+ return {email:account.email,scope,expires:account.expires,role:roleFor(scope,env),...(iqRoleFor(scope,env)?{iqRole:iqRoleFor(scope,env)}:{})}
 }
 async function limit(db,key,max,now){
  const row=await db.prepare('INSERT INTO phs_auth_limits (bucket,attempts,expires) VALUES (?,1,?) ON CONFLICT(bucket) DO UPDATE SET attempts=CASE WHEN expires<=? THEN 1 ELSE attempts+1 END, expires=CASE WHEN expires<=? THEN excluded.expires ELSE expires END RETURNING attempts')
@@ -113,4 +119,3 @@ export async function accountApi(req,db,readBody,env){
  if(!user)return error(409,'Unable to create this account. Try signing in or use your recovery code.')
  return issue(req,db,env,user,recoveryCode)
 }
-

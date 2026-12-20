@@ -1,0 +1,15 @@
+.iq .iqTop+.iqCloud{margin-top:16px}
+.iq .iqCloud{background:linear-gradient(120deg,#eef9f7,#f7fafd);border:1px solid #bfdcd9;padding:18px 22px;overflow-wrap:anywhere}
+.iq .iqCloud p{display:block;margin:6px 0}
+.iq .iqCloud .iqTools{margin:6px 0;align-items:end}
+.iq .iqCloud .iqTools label{margin:0;min-width:0;max-width:100%}
+.iq .iqCloud select{max-width:min(440px,72vw);background:#fff}
+.iq .iqPending,.iq .iqHistory{padding:15px;margin-top:15px;border:1px solid #c9deda;border-radius:10px;background:white}
+.iq .iqHistory{max-height:320px;overflow:auto}
+.iq .iqHistory .iqBar{padding:10px 0;border-top:1px solid var(--iq-line);font-size:13px}
+.iq .iqPending summary{color:#154867;font-weight:650;cursor:pointer;margin:12px 0}
+.iq .iqPending h3{margin:0}
+.iq .iqPending .iqCheck{margin:14px 0}
+.iq .iqPending b,.iq .iqCloud .iqBar div{min-width:0}
+.iqProgress{position:fixed;bottom:22px;left:50%;transform:translateX(-50%);border-radius:12px;background:#0b3853;color:white;padding:13px 22px;z-index:4000}
+@media(max-width:640px){.iq .iqCloud{padding:14px}.iq .iqPending,.iq .iqHistory{padding:10px}}

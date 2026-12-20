@@ -3,7 +3,7 @@ import * as T from 'three'
 import {OrbitControls} from 'three/addons/controls/OrbitControls.js'
 import {GLTFLoader} from 'three/addons/loaders/GLTFLoader.js'
 import {MeshoptDecoder} from 'three/addons/libs/meshopt_decoder.module.js'
-import {RotateCcw,Maximize,ZoomIn,ZoomOut,Eye,EyeOff,Play,Pause} from 'lucide-react'
+import {RotateCcw,Maximize,ZoomIn,ZoomOut,Eye,EyeOff,Play,Pause,View,Box,Images,MapPin} from 'lucide-react'
 import media from './media.json'
 import './factory.css'
 const views=[
@@ -123,14 +123,22 @@ function Tour({node}:{node:number}){
  {!node&&<div className="tabs">{views.map((v,i)=><button disabled={busy} className={i===view?'on':''} key={i} onClick={()=>command.current('location',i)}>{v.title}</button>)}</div>}
  </article>
 }
-export default function Factory(){
- const [mode,choose]=useState('3D factory'),[node,pick]=useState(1)
+const sections=[
+ {slug:'',name:'3D factory',icon:Box,help:'Explore the plant model and installed supports. Drag to orbit, scroll to zoom and right-drag to pan.'},
+ {slug:'360',name:'360° tour',icon:View,help:'Drag to look around. Follow the hotspots or choose one of 18 locations, including six 360° videos.'},
+ {slug:'stations',name:'Quick views',icon:MapPin,help:'Choose a station for a lightweight panorama. Drag to look around the factory.'},
+ {slug:'media',name:'Photos & video',icon:Images,help:'Factory photographs and video from the PHS archive.'}
+]
+export default function Factory({section}:{section?:string}){
+ const [node,pick]=useState(1)
+ const current=sections.find(s=>s.slug===section)??sections[0]
  return <main className="wrap inside"><h1>Thanjavur factory</h1>
- <p>{mode==='3D factory'?'Explore the plant model and installed supports. Drag to orbit, scroll to zoom and right-drag to pan.':mode==='360° tour'?'Choose a station and drag to look around the factory.':'Factory photographs and video from the PHS archive.'}</p>
- <div className="tabs">{['3D factory','360° tour','Photos & video'].map(n=><button className={n===mode?'on':''} key={n} onClick={()=>choose(n)}>{n}</button>)}</div>
- {mode==='Photos & video'?<div className="medias">{media.map(m=><article className="paper" key={m.file}>
+ <p>{current.help}</p>
+ <div className="tabs plantModes" role="group" aria-label="Factory views">{sections.map(s=><button key={s.slug} type="button" aria-pressed={s===current} className={s===current?'on':''} onClick={()=>{location.hash=s.slug?'factory/'+s.slug:'factory'}}><s.icon size={18} aria-hidden="true"/>{s.name}</button>)}</div>
+ {current.slug==='360'?<iframe className="plantTour" title="Thanjavur factory 360° tour" src="/360tour/" allowFullScreen allow="autoplay; gyroscope; accelerometer; xr-spatial-tracking"/>:
+ current.slug==='media'?<div className="medias">{media.map(m=><article className="paper" key={m.file}>
  {m.kind==='video'?<video controls playsInline preload="metadata" src={'/factory/media/'+m.file}/>:<img src={'/factory/media/'+m.file} alt={m.title}/>}
  <div className="pad"><h2>{m.title}</h2><p>{m.description}</p></div></article>)}</div>:
- <><Tour node={mode==='360° tour'?node:0}/>{mode==='360° tour'&&<div className="tabs">{Object.entries(tour).map(([id,label])=><button key={id} className={node===+id?'on':''} onClick={()=>pick(+id)}>{label}</button>)}</div>}</>}
+ <><Tour node={current.slug==='stations'?node:0}/>{current.slug==='stations'&&<div className="tabs">{Object.entries(tour).map(([id,label])=><button key={id} className={node===+id?'on':''} onClick={()=>pick(+id)}>{label}</button>)}</div>}</>}
  </main>
 }

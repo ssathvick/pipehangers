@@ -1,0 +1,17 @@
+.iq dialog.iqReturn{box-sizing:border-box;margin:auto;width:min(900px,94vw);max-width:94vw;max-height:92dvh;padding:clamp(14px,3vw,30px);border:none;border-radius:16px;background:#fff;color:var(--iq-blue);overflow:auto;overflow-wrap:anywhere;box-shadow:0 22px 66px #08203944;overscroll-behavior:contain}
+.iq dialog.iqReturn::backdrop{background:#091f35a8}
+.iq .iqReturn h2{margin:0;font-size:clamp(18px,3vw,24px)}
+.iq .iqReturn p{display:block;line-height:1.55;margin:10px 0;text-align:left}
+.iq .iqReturn .iqBtn{padding:10px 13px;font-size:13px}
+.iq .iqReturn .iqTools,.iq .iqReturn .iqCheck{margin:14px 0 5px}
+.iq .iqReturn .iqUpload{width:fit-content}
+.iq .iqReturn input[hidden]{display:none}
+.iq .iqReturnStats{display:flex;flex-wrap:wrap;gap:8px 22px;border-radius:10px;background:#e3f6f1;color:#075e54;padding:12px 16px;margin-top:14px}
+.iq .iqResponse{margin-top:12px;border:1px solid var(--iq-line);border-radius:9px;padding:10px 14px;min-width:0}
+.iq .iqResponse summary{cursor:pointer;display:grid;grid-template-columns:minmax(150px,auto) auto 1fr;align-items:center;gap:10px;font-weight:400;font-size:13px;line-height:1.5}
+.iq .iqResponse summary b:before{content:'▸ ';color:#087467}
+.iq .iqResponse[open] summary b:before{content:'▾ '}
+.iq .iqHoldBadge{background:#fbe8d6;color:#803e16;padding:3px 10px;font-size:12px;border-radius:10px}
+.iq .iqResponse dl>div{display:grid;grid-template-columns:1fr 1fr;padding:7px;border-top:1px solid var(--iq-line);gap:10px}
+.iq .iqResponse dd{margin:0;font-weight:600}
+@media(max-width:640px){.iq .iqReturn .iqBar{flex-wrap:nowrap}.iq .iqResponse summary{grid-template-columns:1fr auto}.iq .iqResponse summary span:last-child{grid-column:1/-1}.iq .iqReturn label{max-width:100%}}

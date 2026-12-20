@@ -13,7 +13,7 @@ const guides={
  add:'Add a product',edit:'Edit a product or part number',visibility:'Hide, archive or republish',
  approve:'Manager approval',return:'Return and resubmit',register:'Engineering clarifications',
  excel:'21 engineering records',families:'22 product families',mounts:'17 mounting arrangements',geometry:'222 pipe combinations',
- demo:'Demo workspace',plugins:'Simulated plug-ins',sync:'Demo assembly and synchronisation',
+ supportiq:'SupportIQ field guide',demo:'Demo workspace',plugins:'Simulated plug-ins',sync:'Demo assembly and synchronisation',
  select:'Product selector',types:'Support types',catalog:'Digital catalogue',model:'3D product study',help:'Troubleshooting'
 }
 export type GuideTopic=keyof typeof guides

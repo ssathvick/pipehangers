@@ -15,9 +15,12 @@ Explore 99 hanger and support families, check a proposed duty against published 
 | Run the whole web application on one computer | Git, Node.js 24.12+ or 26, npm, a browser and network access for the initial dependency download | [Local setup](#install-on-a-new-computer) |
 | Host a shared installation | HTTPS, a Workers-compatible backend, static assets and a D1 database. A Cloudflare example is provided | [Deployment](handbook/operations.md#shared-deployment-with-cloudflare) |
 | Manage products, product codes or engineering data | Two different verified accounts with server-assigned roles | [Review workflow](handbook/workflows.md#designer-and-manager) |
+| Rehearse an enquiry with seven departments | The local build and a browser | [Start SupportIQ](#run-supportiq-locally) · [Illustrated workbench guide](https://docs.pipehangers.co.in/#iq-workbench) |
 | Connect a desktop CAD installation | The relevant licensed Windows software and a connector built for your server | [AutoCAD](autocad/README.md) · [Plant integrations](native/README.md) |
 
-The web app runs without AutoCAD, Blender, Excel, Python, IIS, Apache, a separate SQL server or a cloud account. Local storage uses Node's built-in SQLite. The 3D models, 71 PDF documents, Excel templates, plugin packages and browser simulations are included. Allow about 2 GB of free working space for the checkout, dependencies, build and Git data, with more for optional desktop SDKs.
+The web app runs without AutoCAD, Blender, Excel, Python, IIS, Apache, a separate SQL server or a cloud account. Local storage uses Node's built-in SQLite. The repository includes the 3D models, 71 PDF documents, factory media, plugin packages and browser simulations. Allow about 3 GB for Git, dependencies and the build, plus space for optional desktop SDKs.
+
+The first `npm ci` downloads six Excel files from the PHS website and verifies their SHA-256 checksums. The installer can also retrieve the original release copies from GitHub. A repeat install reuses matching local files. If install scripts are disabled, run `npm run prepare` before testing or building. Keep completed returns outside the checkout. Anything in `public/` can be served to visitors.
 
 ## Install on a new computer
 
@@ -53,6 +56,28 @@ npm run preview
 
 Open [http://127.0.0.1:4173/](http://127.0.0.1:4173/). The smoke check runs against a temporary in-memory database. It checks the built application, all public listings and thumbnails, the PDF checksums, the consolidated workbook, both staff roles, demo response headers, project save and reopen, and denial of access to another account. Use a clean clone for a release check.
 
+### Run SupportIQ locally
+
+After `npm ci` and `npm run build`, run the following command from the checkout.
+
+```sh
+npm run supportiq
+```
+
+Open the address printed in the terminal. The temporary login file is outside the repository. Sign in as Engineering, select **Guided tour**, choose an enquiry, then open **Workbench lessons**. Sign out to switch roles or use separate browser profiles. Keep the terminal open until everyone finishes. Stopping the server ends the session and clears the in-memory database.
+
+The three samples use the training numbers 22925, 23495 and 23924 with one illustrative line each. The original customer schedules, correspondence, price sheets and hosted logins stay private. Exercises that compare the original quantities, documents or approvals require a separate authorised practice pack. [Local and shared setup](handbook/operations.md#supportiq-workspaces) covers both options.
+
+| Workbench task | What to check |
+| --- | --- |
+| [Calculation validation](https://docs.pipehangers.co.in/#iq-validation) | Compare the reference formulas and investigate differences before reviewing a drawing. |
+| [Mail and document intake](https://docs.pipehangers.co.in/#iq-reader) | Open an exported message or schedule. Check OCR results, signs, units and item tags against the source. |
+| [Cost and revision history](https://docs.pipehangers.co.in/#iq-master) | Purchase proposes a rate revision, the Director decides it and Engineering checks the impact on the draft. |
+| [Tender schedules](https://docs.pipehangers.co.in/#iq-tender) | Review clauses, drawings, inspection requirements and price holds before exporting a customer draft. |
+| [Order and handover](https://docs.pipehangers.co.in/#iq-orders) | Compare an order against the accepted revision. Assign discrepancies and record drawing and department decisions. |
+
+To test the guided tours with Chrome installed, run `npm run test:tours`. The test uses separate desktop and phone browser contexts for each role and checks both tour modes across the three enquiry numbers.
+
 ### Pull a newer version
 
 Stop the local server and back up `.phs-preview.sqlite` and any adjacent SQLite sidecar files to a private location. If `git status` shows your own edits, save them on a branch before updating.
@@ -79,13 +104,14 @@ In a second terminal in the repository run `npm run docs` and visit [http://127.
 
 | Area | Workflows |
 | --- | --- |
-| Company and product site | Three.js product scenes and factory tour, manufacturing information, services, certificates, contacts, news and PDF resources |
+| Company and product site | Three.js product scenes, an 18-location [360° factory tour](https://pipehangers.co.in/#factory) with fullscreen and separate-window viewing, manufacturing information, services, certificates, contacts and PDF resources |
+| SupportIQ demo | Enquiry register, estimation, workbook approvals, notification previews, order handover, seven role-based tours and the Director's training report |
 | Product engineering | Search by figure or part number, compare products, review source pages, change dimensions and service inputs, inspect 3D assemblies and eligible sizing results |
 | PHS Draw | Start from a support selection, add linked parts, adjust the arrangement, check views, edit the drawing frame, review sheets, BOM and exports |
 | PHS CAD | Reopen the same project, place and adjust parts, add steel and pipe geometry, use snapping, inspect location and drawing views, review the parts list and connect desktop tools |
 | Projects | Registration and recovery, private revisions, reopening, copies, archive and restore, conflict handling and linked project updates |
 | Catalogue administration | Designer proposals for new or revised listings, part codes, visibility and archive. Separate manager review, return, approval and history |
-| Engineering administration | One [21-sheet Excel return](public/PHS-Consolidated-Engineering-Return.xlsx), validation, scope and evidence review, release or suspension. Earlier templates remain available |
+| Engineering administration | One [21-sheet Excel return](https://pipehangers.co.in/PHS-Consolidated-Engineering-Return.xlsx), validation, scope and evidence review, release or suspension. Earlier templates remain available |
 | Training and integration | Guided tours, isolated staff exercises, pipe and support simulation, two-way project checks, PHS Link for AutoCAD and Plant Link pilot adapters |
 
 | PHS Draw | PHS CAD |

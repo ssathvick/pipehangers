@@ -11,3 +11,7 @@
 *.png -text
 *.mp4 -text
 public/plant-demo-v1/* -text
+*.mp3 -text
+public/360tour/skin.js -text -whitespace
+public/360tour/pano2vr_player.js -text -whitespace
+public/360tour/webvr/* -text -whitespace

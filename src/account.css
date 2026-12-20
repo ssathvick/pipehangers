@@ -101,3 +101,4 @@
 }
 @media(max-width:360px){.sitebar .actions{gap:10px}.accessForm{padding:26px 16px}.sitebar .accountLink svg{display:none}}
 
+.accessForm p.iqLoginGuides a{color:#086458;font-weight:650;text-decoration:underline;text-underline-offset:3px}

@@ -1,0 +1,66 @@
+.iq{--iq-blue:#133450;--iq-teal:#036959;--iq-line:#d9e3e9;max-width:1420px;margin:auto;padding:30px clamp(14px,4vw,60px) 60px;font-size:14px;color:var(--iq-blue);line-height:1.5}
+.iq .iqTop,.iq .iqHero,.iq .iqAction,.iq .iqBar,.iq .iqSum,.iq .iqBrand,.iq .iqTools,.iq .iqFoot,.iq .iqStages,.iq .iqStages button,.iq .iqBtn,.iq .iqAlert,.iq .iqNotice,.iq .iqCheck,.iq .iqTop p{display:flex;align-items:center;gap:10px}
+.iq .iqTop,.iq .iqHero,.iq .iqBar,.iq .iqSum,.iq .iqAction,.iq .iqNotice{justify-content:space-between}
+.iq .iqTop,.iq .iqHero,.iq .iqAction,.iq .iqTools,.iq .iqBar{flex-wrap:wrap}
+.iq .iqBrand{font:800 29px 'Manrope Variable',sans-serif;letter-spacing:-1px}
+.iq .iqBrand svg{background:var(--iq-teal);border-radius:10px;width:39px;height:39px;color:white;padding:8px}
+.iq p,.iq .iqFoot{font-size:13px;color:#4d677b;line-height:1.65;margin:10px 0}
+.iq .iqBtn{border:1px solid #c3d2dd;border-radius:7px;font-size:13px;background:white;color:var(--iq-blue);padding:10px 13px;line-height:1.25;font-weight:650;cursor:pointer;gap:7px;flex-direction:row;width:auto;min-height:40px}
+.iq .iqBtn svg{width:16px;height:16px}
+.iq .iqBtn:hover{background:#e8eff6}
+.iq .iqBtn.iqGo{background:var(--iq-teal);border-color:transparent;color:white}
+.iq .iqBtn.iqGo:hover{background:#024f45}
+.iq .iqHero{margin-top:15px;padding:24px 28px;color:white;background:linear-gradient(115deg,#0c2d49,#16455d);border-radius:13px 13px 0 0}
+.iq .iqLabel{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:1.8px;color:#a5d7db}
+.iq .iqHero select{border:0;border-bottom:1px solid #ffffff60;border-radius:0;color:white;background:transparent;font:700 21px 'Manrope Variable',sans-serif;max-width:min(420px,72vw);padding:3px 0;margin:5px 0}
+.iq .iqHero option{color:var(--iq-blue);background:white;font-size:16px}
+.iq .iqMeta{color:#d1e0e7;font-size:13px}
+.iq .iqFigures{display:flex;gap:clamp(14px,3vw,50px);flex-wrap:wrap}
+.iq .iqFigures strong,.iq .iqFigures small{display:block}
+.iq .iqFigures small{font-size:12px;color:#d1e0e7}
+.iq .iqFigures strong{font-size:23px;font-weight:620;margin-top:3px}
+.iq .iqStages{background:white;border:1px solid var(--iq-line);overflow:auto;gap:0;border-radius:0 0 12px 12px}
+.iq .iqStages button{flex:1;justify-content:center;border-bottom:3px solid transparent;padding:17px 16px;color:#51677d;font-weight:630;font-size:14px}
+.iq .iqStages button[aria-current],.iq .iqStages button:hover{color:var(--iq-teal);background:#edf8f6;border-color:var(--iq-teal)}
+.iq .iqAction{margin:20px 0}
+.iq .iqAction b{font-weight:650}
+.iq .iqColumns,.iq .iqWorkspace{display:grid;grid-template-columns:1.16fr 1fr;gap:18px}
+.iq .iqColumns section{overflow-wrap:anywhere}
+.iq .iqWorkspace{grid-template-columns:minmax(0,1.6fr) minmax(350px,1fr)}
+.iq section{min-width:0;background:white;border:1px solid var(--iq-line);border-radius:12px;box-shadow:0 2px 5px #233d5505;padding:22px;margin:0 0 18px}
+.iq .iqBar{margin-bottom:15px}
+.iq h2{font-size:18px;letter-spacing:-.4px}
+.iq h3{margin:22px 0 12px;font-size:15px}
+.iq .iqPill{display:inline-block;color:#106653;background:#e7f6f0;padding:4px 9px;border-radius:6px;font-size:12px;font-weight:570;overflow-wrap:anywhere}
+.iq .iqPill.iqHold{background:#fff0d9;color:#993d07}
+.iq .iqGrid,.iq .iqFacts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 16px;margin:14px 0 18px}
+.iq .iqGrid.four{grid-template-columns:repeat(4,minmax(0,1fr))}
+.iq label{display:flex;flex-direction:column;gap:5px;color:#38546b;font-size:12px;font-weight:620;text-transform:none;letter-spacing:normal;min-width:0;overflow-wrap:anywhere}
+.iq input:not([hidden]):not([type=checkbox]),.iq select,.iq textarea{font-size:14px;font-weight:450;border:1px solid #c7d6df;border-radius:6px;background:#fff;color:var(--iq-blue);min-width:0;width:100%;padding:9px 10px;min-height:40px}
+.iq input[hidden]{display:none}
+.iq .iqCheck{flex-direction:row;gap:8px;align-self:center;cursor:pointer}
+.iq .iqCheck input{width:17px;height:17px;accent-color:var(--iq-teal)}
+.iq :is(input,select,textarea):disabled{background-color:#f1f6f8!important;opacity:.88}
+.iq section>label,.iq section>.iqTools,.iq summary{margin:14px 0}
+.iq .iqTools>input{flex:1;min-width:130px!important}
+.iq .iqScroll{overflow:auto}
+.iq .iqTall{max-height:640px}
+.iq table{border-collapse:collapse;width:100%;white-space:nowrap;font-size:13px;font-variant-numeric:tabular-nums}
+.iq th,.iq td{padding:12px 11px;text-align:left;border:0;border-bottom:1px solid #e6ecf1}
+.iq th{font-weight:620;color:#4d687d;font-size:12px;background:#f1f5f8;position:sticky;top:0}
+.iq td button{color:#065f7b;text-decoration:underline;text-underline-offset:3px;font-weight:660}
+.iq tr.iqOn td,.iq tbody tr:hover td{background:#eff9f6}
+.iq .iqWorkspace tr{cursor:pointer}
+.iq .iqSum{padding:10px 0;border-bottom:1px solid #e3ebf0;font-size:13px;overflow-wrap:anywhere}
+.iq summary{cursor:pointer;font-weight:640;color:#086458;font-size:13px}
+.iq .iqFacts{font-size:12px;background:#f1f6f9;padding:13px;border-radius:8px}
+.iq .iqFacts b{display:block;font-size:13px}
+.iq .iqAlert,.iq .iqNotice{align-items:flex-start;background:#fff5e4;color:#7b410d;border-radius:8px;padding:13px;font-size:13px;line-height:1.6;margin:12px 0;overflow-wrap:anywhere}
+.iq .iqNotice{background:#e2f2f5;color:#144968}
+.iq .iqShade{position:fixed;inset:0;background:#09203799;z-index:2000;display:grid;place-items:center;padding:12px}
+.iq .iqDialog{width:min(580px,100%);max-height:91dvh;overflow:auto;margin:0;box-shadow:0 20px 60px #112f4c55}
+.iq .iqDialog textarea{resize:vertical;min-height:85px}
+.iq .iqDialog .iqBtn{margin-top:7px}
+.iq .iqFoot{justify-content:center}
+@media(max-width:960px){.iq .iqColumns,.iq .iqWorkspace{display:block}.iq .iqGrid.four{grid-template-columns:repeat(2,minmax(0,1fr))}.iq .iqTall{max-height:360px}.iq .iqHero{padding:20px;gap:22px}}
+@media(max-width:600px){.iq{padding-top:16px}.iq section{padding:15px}.iq .iqFigures{display:grid;grid-template-columns:1fr 1.5fr;width:100%;gap:10px}.iq .iqFigures strong{font-size:19px}.iq .iqTop>.iqTools{gap:6px}.iq .iqBtn{font-size:12px;padding:8px}.iq .iqBar h2{font-size:17px}.iq .iqHero select{font-size:17px}.iq .iqDialog{width:100%}.iq .iqStages{display:grid;grid-template-columns:repeat(3,1fr)}.iq .iqStages button{padding:11px 4px;gap:3px;font-size:12px}.iq .iqStages button svg:first-child{display:none}.iq .iqShade{display:flex;justify-content:center}.iq .iqTop p{align-items:flex-start}.iq .iqGrid{gap:10px}.iq .iqAction{gap:14px}}

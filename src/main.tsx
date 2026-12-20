@@ -27,6 +27,7 @@ import type {Design} from './drawing'
 const Tour=lazy(()=>import('./Tour'))
 const TrainingCatalog=lazy(()=>import('./TrainingCatalog'))
 const AssemblyTour=lazy(()=>import('./AssemblyTour'))
+const SupportIQ=lazy(()=>import('./IQWorkspace'))
 const PluginDemo=lazy(()=>import('./PluginDemo'))
 const CatalogTeam=lazy(()=>import('./CatalogTeam'))
 const Selector=lazy(()=>import('./Selector'))
@@ -264,7 +265,8 @@ function App(){
  }
  if(demoId)return <><DemoBar account={account} page={page}/>
  <Suspense fallback={<main className="wrap inside">Opening demo…</main>}>
- {!account.user?<SignIn account={account} tool="manage"/>:
+ {page==='supportiq'?<SupportIQ account={account} cloudLogin={arg==='cloud'} key={account.user?.scope||'guest'} open={account.user?.role?(d,cad)=>{insert(d);location.hash=cad?'cad':'draw'}:undefined}/>:
+ !account.user?<SignIn account={account} tool="manage"/>:
  !account.user.role?<main className="wrap inside"><h1>Catalog staff only</h1><Help topic="demo"/><p>Sign in with the product designer or product manager account.</p><button className="outline" onClick={account.leave}>Sign out</button></main>:
  page==='catalog'?catalog.status==='ok'?<TrainingCatalog scope={account.user.scope} key={account.user.scope+hash} initial={arg} open={(d,cad)=>{insert(d);location.hash=cad?'cad':'draw'}}/>:
  <main className="wrap inside">{catalog.status==='error'?<button className="outline" onClick={fetchCatalog}>Retry loading catalogue</button>:'Loading catalogue…'}</main>:
@@ -276,7 +278,7 @@ function App(){
  return <><Header page={page} find={()=>find(true)} count={saved.filter(id=>catalog.byId.has(id)).length} account={account}/>
  {account.user?.role&&['catalog','saved'].includes(page)&&<div className="teamShortcut"><div className="wrap"><a href="#manage"><BookOpen size={16}/> {account.user.role==='designer'?'Manage products':'Review catalog changes'}</a></div></div>}
  {account.notice&&account.user&&<div className="sessionNote" role="status">{account.notice}</div>}<Suspense fallback={<main className="wrap inside">Loading engineering tools…</main>}>
- {gated&&!account.user?<SignIn account={account} tool={page}/>:page==='manage'?<CatalogTeam engineering={arg==='engineering'} key={account.user!.scope} account={account}/>:requiresProducts&&catalog.status!=='ok'?<main className="wrap inside">{catalog.status==='error'?<><p>Unable to load the approved catalog.</p><button className="outline" onClick={fetchCatalog}>Retry</button></>:'Loading catalog…'}</main>:page==='compare'?<Comparison key={hash} selection={selection} token={arg} open={shared.open}/>:page==='projects'?<ProjectHome key={account.user!.scope} account={account}/>:page==='factory'?<Factory/>:['search','resources','manuals','news'].includes(page)?<LibraryPage page={page} query={query} key={hash} pages={pages}/>:!app?<Corporate page={page} topic={arg} open={shared.open}/>:page==='selector'?(unavailable?<Unavailable/>:<Selector key={hash} scope={shared.tourScope} quick={hash.endsWith('/quick')} initial={initial} open={shared.open}/>):page==='draw'||page==='cad'?<DrawingRoute hash={hash} key={account.user!.scope} account={account} reopen={reopen} initial={initial} blocked={unavailable}/>:<Catalog key={hash} search={catalogSearchTerm} category={familySlugs.indexOf(arg)} shared={shared} only={page==='saved'} pages={pages}/>}
+ {gated&&!account.user?<SignIn account={account} tool={page}/>:page==='manage'?<CatalogTeam engineering={arg==='engineering'} key={account.user!.scope} account={account}/>:requiresProducts&&catalog.status!=='ok'?<main className="wrap inside">{catalog.status==='error'?<><p>Unable to load the approved catalog.</p><button className="outline" onClick={fetchCatalog}>Retry</button></>:'Loading catalog…'}</main>:page==='compare'?<Comparison key={hash} selection={selection} token={arg} open={shared.open}/>:page==='projects'?<ProjectHome key={account.user!.scope} account={account}/>:page==='factory'?<Factory section={arg}/>:['search','resources','manuals','news'].includes(page)?<LibraryPage page={page} query={query} key={hash} pages={pages}/>:!app?<Corporate page={page} topic={arg} open={shared.open}/>:page==='selector'?(unavailable?<Unavailable/>:<Selector key={hash} scope={shared.tourScope} quick={hash.endsWith('/quick')} initial={initial} open={shared.open}/>):page==='draw'||page==='cad'?<DrawingRoute hash={hash} key={account.user!.scope} account={account} reopen={reopen} initial={initial} blocked={unavailable}/>:<Catalog key={hash} search={catalogSearchTerm} category={familySlugs.indexOf(arg)} shared={shared} only={page==='saved'} pages={pages}/>}
  </Suspense>
  {finding&&<Discovery close={()=>find(false)} open={shared.open}/>}
  {listing&&<Detail key={listing.id} query={detailQuery} p={listing} close={()=>show(undefined)} shared={shared}/>}

@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Thanjavur factory 360° tour | Pipe Hangers &amp; Supports</title>
+  <link rel="icon" href="/phs.svg">
+  <link rel="stylesheet" href="./tour.css">
+  <script defer src="./pano2vr_player.js"></script>
+  <script defer src="./skin.js"></script>
+  <script defer src="./webvr/three.min.js"></script>
+  <script defer src="./webvr/webvr-polyfill.min.js"></script>
+  <script defer src="./tour.js"></script>
+</head>
+<body>
+  <header aria-label="Tour controls">
+    <div class="locations">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg>
+      <label for="station">Tour location</label>
+      <select id="station" disabled>
+        <optgroup label="Factory overview">
+          <option value="node1">Main entrance</option>
+          <option value="node3">East aerial view</option>
+          <option value="node4">Paint shop aerial view</option>
+          <option value="node5">West aerial view</option>
+        </optgroup>
+        <optgroup label="360° videos">
+          <option value="node6">Factory ambience</option>
+          <option value="node7">Factory walkthrough</option>
+          <option value="node8">Hot bending</option>
+          <option value="node9">Cold bending</option>
+          <option value="node10">CSR garden</option>
+          <option value="node11">Safety assembly</option>
+        </optgroup>
+        <optgroup label="On the factory floor">
+          <option value="node12">Spring store</option>
+          <option value="node13">Training area</option>
+          <option value="node14">Product bay 1</option>
+          <option value="node15">Product bay 2</option>
+          <option value="node16">Product bay 3</option>
+          <option value="node17">Test station 2</option>
+          <option value="node18">Test station 1</option>
+          <option value="node19">Expansion area</option>
+        </optgroup>
+      </select>
+      <svg class="down" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+    </div>
+    <button id="size" type="button" aria-pressed="false">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path class="expand" d="M8 3H3v5m13-5h5v5M3 16v5h5m8 0h5v-5"/><path class="shrink" d="M8 3v5H3m13-5v5h5M3 16h5v5m8 0v-5h5"/></svg>
+      <span>Full screen</span>
+    </button>
+    <a id="launch" href="./" target="_blank" rel="noopener noreferrer">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="3" width="13" height="13" rx="2"/><path d="M5 8H3v13h13v-2"/></svg>
+      <span>Open in new window</span>
+    </a>
+    <a id="back" href="/#factory/360" hidden>Back to factory</a>
+  </header>
+  <main id="container" aria-label="Interactive factory panorama"></main>
+  <div id="message" role="status"><span>Loading the Thanjavur factory…</span>
+    <noscript>Enable JavaScript to explore the tour.</noscript>
+    <a id="retry" hidden href="">Try again</a>
+    <a id="quick" hidden href="/#factory/stations" target="_top">Quick views</a>
+  </div>
+</body>
+</html>

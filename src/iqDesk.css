@@ -1,0 +1,24 @@
+.iq section.iqDesk{padding:0;overflow:hidden;margin:12px 0 18px;max-width:100%;border-color:#bfd8da}
+.iqDesk .iqDeskHead{display:flex;text-align:left;align-items:center;gap:14px;color:#143650;width:100%;background:linear-gradient(105deg,#f2fbf8,#eff5fa);padding:16px 21px}
+.iqDeskHead span{flex:1;min-width:0}
+.iqDeskHead small{display:block;color:#486372;font-size:12px;margin-top:4px;line-height:1.5}
+.iqDeskHead svg{color:var(--iq-teal);flex-shrink:0}
+.iqDeskHead[aria-expanded=true] svg:last-child{transform:rotate(180deg)}
+.iqDeskNav,.iqBadgeRow{display:flex;flex-wrap:wrap;gap:6px;padding:12px 0}
+.iqDesk>.iqDeskNav{padding:12px 18px;border-bottom:1px solid #e4ebed}
+.iqDeskNav button,.iqBadgeRow b{color:#28475d;font-size:13px;background:#f2f6fa;border-radius:7px;padding:9px 12px;line-height:1.4}
+.iqDeskNav button:hover{background:#dcf4ec}
+.iqDeskNav button[aria-pressed=true]{background:#086458;color:white}
+.iqDeskBody{padding:14px 22px 22px;max-width:100%;overflow-wrap:anywhere}
+.iqDeskBody .iqTools,.iqDeskBody .iqGrid{margin:14px 0;flex-wrap:wrap}
+.iqDeskBody .iqResult{max-height:410px;max-width:100%;margin:10px 0 14px}
+.iqDeskBody .iqResult td{min-width:80px;max-width:380px;white-space:normal;word-break:normal;overflow-wrap:anywhere}
+.iqDeskBody .iqBadgeRow b{color:#125348;background:#e9f8f5}
+.iqDeskBody h3{margin:13px 0 8px;font-size:16px}
+.iqDeskBody fieldset{border:0;margin:0;padding:0;min-width:0}
+.iqDeskBody form,.iqDeskBody .iqMail{border-radius:10px;padding:14px;background:#f4f8fb;margin:14px 0}
+.iqDeskBody .iqHint{background:#fff6e7;color:#774207;padding:10px 14px;border-left:3px solid #da8930}
+.iqDeskBody label:has(input[hidden][disabled]){opacity:.5;cursor:not-allowed}
+.iqDeskBody .iqBtn{max-width:100%;white-space:normal;overflow-wrap:anywhere}
+.iqDeskBody textarea{white-space:pre;font-family:monospace;tab-size:5}
+@media(max-width:650px){.iqDeskBody .iqGrid{grid-template-columns:1fr}.iqDeskBody{padding:12px}.iqDesk>.iqDeskNav{padding:10px}.iqDeskBody .iqSum{flex-wrap:wrap}}

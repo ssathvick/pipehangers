@@ -1,4 +1,5 @@
 import {currentAccount,editorScope,accountApi} from './account.js'
+import {iqCloud} from './supportiq.js'
 import {exercise} from './simulation.js'
 import {catalogApi} from './catalog.js'
 import {legacy} from './legacy.js'
@@ -28,6 +29,7 @@ export async function projects(req,db,env={}){
  if(url.pathname.startsWith('/api/demo/')){
   const m=url.pathname.match(/^\/api\/demo\/(workbook|[0-9a-f]{8}-(?:[0-9a-f]{4}-){3}[0-9a-f]{12})\/(.+)$/)
   if(!m)return error(400,'Invalid demo link.')
+  if(m[2]==='supportiq')return iqCloud(req,db,env,readBody,m[1])
   url.pathname='/api/'+m[2]
   return exercise(new Request(url.toString(),req),db,env,dispatch,m[1])
  }

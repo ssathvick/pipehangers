@@ -1,0 +1,16 @@
+.iq .iqControl details{border-top:1px solid var(--iq-line);padding:12px 0;margin:0}
+.iq .iqControl .iqTools,.iq .iqControl .iqGrid{margin:12px 0}
+.iq .iqControl .iqShort{max-height:295px;margin:12px 0}
+.iq .iqControl .iqShort td{white-space:normal;overflow-wrap:anywhere;min-width:96px;max-width:370px}
+.iq .iqTags{display:flex;flex-wrap:wrap;gap:7px;padding:7px 0}
+.iq .iqTags span{font-weight:630;font-size:12px;line-height:1.45;border-radius:6px;background:#fff2df;color:#834514;padding:6px 10px}
+.iq .iqControl label:has(input[hidden][disabled]){opacity:.45;cursor:not-allowed}
+.iq .iqControl .iqBar{flex-wrap:wrap}
+.iq .iqControl form{background:#f4f8fb;border-radius:9px;padding:10px 16px}
+.iq .iqControl p,.iq .iqControl summary,.iq .iqSum span{overflow-wrap:anywhere}
+.iq select,.iq input{min-width:0;max-width:100%}
+.iq .iqControl button{overflow-wrap:anywhere}
+.iq .iqControl .iqTools{flex-wrap:wrap}
+.iq .iqAction .iqTools{max-width:100%}
+.iq .iqTags span.iqPass{background:#e3f3ee;color:#036452}
+@media(max-width:620px){.iq .iqControl .iqGrid{grid-template-columns:1fr}.iq .iqControl .iqSum{flex-wrap:wrap}.iq .iqAction>span{width:100%}.iq .iqTools .iqBtn{max-width:100%}}

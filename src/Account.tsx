@@ -6,7 +6,7 @@ import {ArrowLeft,BookOpen,Box,Check,Cloud,Copy,DraftingCompass,Eye,EyeOff,Folde
 import type {RecordInfo} from './Projects'
 import './account.css'
 
-type User={role?:Role|null,email:string,scope:string,expires:number}
+type User={iqRole?:import('./iqProcess').IQRole,role?:Role|null,email:string,scope:string,expires:number}
 type Result={account:User|null,recoveryCode?:string,error?:string,local?:boolean}
 const api='/api/account'
 const switched='phs-account-changed'
@@ -94,11 +94,14 @@ export function SignIn({account,tool}:{account:Account,tool:string}){
   block(true)
   try{await account.enter()}catch(e){fail((e as Error).message)}finally{block(false)}
  }
- const next=tool==='manage'?'the catalog workspace':tool==='cad'?'PHS CAD':tool==='draw'?'PHS Draw':'your projects'
+ const iq=tool==='supportiq'
+ const next=iq?'SupportIQ':tool==='manage'?'the catalog workspace':tool==='cad'?'PHS CAD':tool==='draw'?'PHS Draw':'your projects'
  const heading=login?'Sign in with email':register?'Create your account':'Reset your password'
  return <main className="accessPage"><div className="accessBody">
-  <aside><img src="/phs.svg" alt="PHS"/><h2>{demoId?'Workbook demo':'Engineering workspace'}</h2>
-  {demoId?<><p>Use your product designer account first. Sign out after submitting the sample, then sign in as product manager on this same link.</p>
+  <aside><img src="/phs.svg" alt="PHS"/><h2>{iq?'SupportIQ cloud demo':demoId?'Workbook demo':'Engineering workspace'}</h2>
+  {iq?<><p>Open the private enquiry register with the same link from any device. Only the SupportIQ demo team can access these records.</p>
+  <div><PenTool/>Engineering, Purchase and Director review technical inputs and pricing</div><div><ShieldCheck/>Sales Manager and Sales Assistant handle quotations and follow-up</div>
+  <div><Cloud/>Planning and Contracts check the order handover</div></>:demoId?<><p>Use your product designer account first. Sign out after submitting the sample, then sign in as product manager on this same link.</p>
   <div><PenTool/>Upload the filled Excel file</div><div><ShieldCheck/>Review and approve</div><div><DraftingCompass/>Try the part in Draw or CAD</div></>:<>
   <p>Design support assemblies, review bills of materials and reopen private projects on any device.</p>
   <div><PenTool/>PHS Draw</div><div><DraftingCompass/>PHS CAD</div><div><Cloud/>Cloud projects</div>
@@ -113,7 +116,8 @@ export function SignIn({account,tool}:{account:Account,tool:string}){
    </>:<>
     <div className="accountKicker"><LockKeyhole size={15}/>Private workspace</div>
     <h1>{heading}</h1>
-    <p>{demoId?'Use the product designer or product manager account. This exercise uses simulated data.':login?'Use your PHS account to open '+next+'.':register?'Use one email and password for PHS Draw and PHS CAD.':'Use the private code you saved when you created your account. Resetting signs out all sessions and disconnects linked drawings.'}</p>
+    <p>{iq?'Use your assigned SupportIQ demo email and password. All seven roles sign in here. Choose Guided tour after signing in.':demoId?'Use the product designer or product manager account. This exercise uses simulated data.':login?'Use your PHS account to open '+next+'.':register?'Use one email and password for PHS Draw and PHS CAD.':'Use the private code you saved when you created your account. Resetting signs out all sessions and disconnects linked drawings.'}</p>
+    {iq&&<p className="iqLoginGuides"><a href="https://docs.pipehangers.co.in/#supportiq" target="_blank" rel="noopener noreferrer">Sign-in help</a> · <a href="#supportiq">Browser-only practice</a></p>}
     {account.notice&&<p role="status">{account.notice}</p>}
     <form key={mode} onSubmit={submit}>
      <label>Email address<input type="email" name="email" required autoComplete="username" autoCapitalize="none" maxLength={254} value={email} onChange={e=>edit(e.target.value)} placeholder="name@company.com"/></label>
@@ -167,4 +171,3 @@ export function ProjectHome({account}:{account:Account}){
   </section>
  </main>
 }
-

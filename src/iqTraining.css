@@ -1,0 +1,112 @@
+.iq .iqTrainingLaunch{background:#113954;color:white;border-color:#113954}
+.iq .iqTrainingLaunch:hover{background:#1a526b}
+.iq dialog.iqTraining{color:#11354f;font:500 14px/1.45 'Inter Variable',sans-serif;background:#fff;border:0;border-radius:17px;width:min(1190px,96vw);max-width:96vw;max-height:94dvh;overflow:auto;padding:0;margin:auto;overscroll-behavior:contain;box-shadow:0 20px 100px #061d3885}
+.iqTraining::backdrop{background:#07233799}
+.iq .iqTraining p{display:block;text-align:left;margin:5px 0 11px;line-height:1.45;color:#48637b;font-size:14px}
+.iq .iqTH,.iq .iqTH>div:last-child,.iqTSub,.iqTSwitch,.iqTStats>div:first-child,.iqTNext,.iqTDetail li b{display:flex;align-items:center;gap:10px}
+.iq .iqTH{padding:18px 25px;justify-content:space-between;flex-wrap:wrap;background:#103750;color:white}
+.iq .iqTH span{font-size:12px;letter-spacing:1.5px;color:#9ee6d5;font-weight:700}
+.iq .iqTH h2{color:white;margin:1px 0 0;font-size:25px;letter-spacing:-.65px;font-weight:750}
+.iq .iqTH .iqBtn{font-size:14px}
+.iq .iqTH .iqGo{background:#a9edda;color:#073e39}
+.iq .iqTH .iqGo:hover{background:#ceffee}
+.iq .iqTClose{width:36px;height:36px;display:grid;place-items:center;color:white;border-radius:8px;background:#ffffff16}
+.iq .iqTraining .iqAlert,.iq .iqTraining>p{margin:20px}
+.iqTBody{padding:18px 25px 21px}
+.iqTSub{justify-content:space-between;flex-wrap:wrap;font-size:13px;color:#526b80}
+.iqTSwitch{padding:4px;background:#ecf2f6;border-radius:9px;gap:2px}
+.iqTSwitch button{background:none;padding:8px 11px;font-size:14px;font-weight:650;color:#415c70;border-radius:6px}
+.iqTSwitch button[aria-pressed=true]{background:white;color:#075e54;box-shadow:0 1px 4px #1641662b}
+.iqTStats{display:grid;grid-template-columns:1.24fr repeat(3,1fr);background:#f1f7f9;border-radius:12px;margin:15px 0 20px;padding:17px 0;align-items:center;border:1px solid #dae5ed}
+.iqTStats>div{padding:0 22px}
+.iqTStats>div+div{border-left:1px solid #d4e3e9}
+.iqTStats strong{display:block;font:800 24px/1.35 'Manrope Variable',sans-serif;letter-spacing:-.4px}
+.iqTStats>div:nth-child(2) strong,.iq .iqTDetail .iqTDone b{color:#006855}
+.iqTStats>div:nth-child(3) strong{color:#965211}
+.iqTStats small{color:#425f74;font-size:14px}
+.iqTRing,.iqTRing b{display:grid;place-items:center;border-radius:50%}
+.iqTRing{width:62px;height:62px;flex-shrink:0}
+.iqTRing b{background:#f1f7f9;width:50px;height:50px}
+.iqTGrid{display:grid;grid-template-columns:1.14fr 1fr;gap:24px;align-items:start}
+.iqTGrid>div{min-width:0}
+.iq .iqTraining h3{font-size:18px;margin:0;color:#103750}
+.iqTMatrix,.iqTDetail{border:1px solid #d7e4eb;border-radius:12px;overflow:hidden}
+.iqTRow{display:grid;grid-template-columns:1.45fr repeat(3,minmax(0,1fr));align-items:center;gap:5px;padding:4px 8px}
+.iqTRow+div{border-top:1px solid #e1eaf0}
+.iqTRow>b,.iqTLabels>span:first-child{padding-left:6px;text-align:left}
+.iqTLabels{padding-block:10px;text-align:center;color:#476278;font-weight:650;background:#f3f7fa}
+.iqTRow button{border-radius:7px;font:650 14px/1.4 'Inter Variable',sans-serif;padding:6px 10px;color:#173c58;background:transparent}
+.iqTRow button[aria-pressed=true],.iqTRow button:hover{background:#e5f6f2;box-shadow:inset 0 0 0 1.5px #07816d;color:#045446}
+.iqTRow i,.iqTRow em{display:block;height:5px;border-radius:4px;background:#dfe9ee}
+.iqTRow i{margin:4px auto 0;max-width:86px}
+.iqTRow em{background:#008570}
+.iq .iqTraining .iqTNote{font-size:13px;margin:11px 0}
+.iq .iqTraining .iqTDetail{overflow:auto;max-height:min(550px,64dvh);overscroll-behavior:contain;padding:0 16px 10px}
+.iqTDetailTop{background:white;position:sticky;top:0;padding:14px 0 10px;border-bottom:1px solid #d9e6ef}
+.iq .iqTraining .iqTNext{display:flex;color:#79410e;background:#fff5e5;padding:8px;border-radius:7px;gap:4px}
+.iqTDetailTop .iqTSwitch button{flex:1;padding:8px 3px;white-space:nowrap}
+.iqTDetail ol{padding:0;margin:0;list-style:none}
+.iqTDetail li{display:grid;grid-template-columns:24px 1fr auto;gap:7px;align-items:center;padding:11px 0;font-weight:600}
+.iqTDetail li+li{border-top:1px solid #e4edf3}
+.iqTDetail li>span,.iqTDetail li small{color:#557087;font-size:13px;font-weight:500;display:block}
+.iqTDetail li b{color:#85480e;font-size:13px;gap:5px}
+.iqTFoot{border-top:1px solid #d6e4ed;padding-top:11px;margin-top:16px;color:#496579;font-size:13px;line-height:1.6}
+.iqTraining :focus-visible{outline:3px solid #e49a31;outline-offset:1px}
+@media(max-width:930px){
+ .iqTGrid{grid-template-columns:1fr;gap:5px}
+ .iqTStats>div{padding-inline:12px}
+ .iqTStats small{font-size:13px}
+ .iqTStats{grid-template-columns:repeat(2,1fr);row-gap:14px}
+ .iqTStats>div:nth-child(3){border:0}
+}
+@media(max-width:580px){
+ .iq .iqTH{padding:14px 12px;gap:8px}
+ .iq .iqTH h2{font-size:21px}
+ .iq .iqTClose{position:absolute;right:13px;top:19px}
+ .iqTBody{padding:12px}
+ .iqTStats strong{font-size:19px}
+ .iqTRing{height:43px;width:43px;font-size:12px}
+ .iqTRing b{width:35px;height:35px}
+ .iqTStats>div:first-child{gap:6px}
+ .iqTStats>div{padding-inline:8px}
+ .iqTRow{padding:5px;gap:3px;grid-template-columns:1.25fr repeat(3,1fr)}
+ .iqTRow button{padding:8px 1px}
+ .iqTRow>b,.iqTLabels>span:first-child{padding:0;font-size:13px}
+ .iq .iqTraining .iqTDetail{padding-inline:8px;max-height:76dvh}
+ .iqTDetailTop .iqTSwitch button{font-size:13px}
+ .iqTDetail li{grid-template-columns:17px 1fr;gap:3px}
+ .iqTDetail li b{grid-column:2}
+}
+
+.iqTResetTools,.iqTResetHeading,.iqTResetActions,.iqTSuccess{display:flex;align-items:center;gap:14px}
+.iq .iqTResetOpen{color:#923e1c;border-color:#e4c5b5}
+.iq .iqTResetOpen:hover{background:#fff2e9}
+.iq .iqTraining .iqBtn:disabled{opacity:.55;cursor:not-allowed}
+.iq .iqTSuccess{margin:15px 24px 0;color:#045c4b;background:#e4f7ef;border-radius:9px;padding:10px 14px}
+.iqTSuccess svg{flex:none}
+.iq .iqTSuccess button{margin-left:auto;display:flex;color:inherit;background:none}
+.iq dialog.iqTReset{margin:auto;padding:24px;width:min(464px,94vw);max-width:94vw;max-height:92dvh;overflow:auto;overscroll-behavior:contain;background:white;color:#11354f;border:none;border-radius:16px;box-shadow:0 16px 80px #071d3566;text-align:left}
+.iqTReset::backdrop{background:#08243c96}
+.iq .iqTResetHeading{margin-bottom:16px;gap:12px}
+.iqTResetHeading>span{display:grid;place-items:center;background:#ffefe5;color:#953f20;border-radius:12px;width:46px;height:46px;flex-shrink:0}
+.iqTResetHeading small{font-size:11px;letter-spacing:1.1px;font-weight:750;color:#506b7f}
+.iq .iqTraining .iqTReset h3{font-size:21px;line-height:1.22;letter-spacing:-.45px}
+.iq .iqTReset .iqTSwitch{margin:17px 0 12px}
+.iq .iqTReset .iqTSwitch button{flex:1}
+.iq .iqTReset label{font-size:14px}
+.iq .iqTReset .iqTTeam{color:#143955;font-size:13px;line-height:1.6}
+.iqTImpact{background:#f1f6fa;padding:13px;border-radius:8px;margin:14px 0 10px;font-size:14px}
+.iqTImpact span{display:block;color:#466278;margin-top:3px}
+.iq .iqTReset label.iqTConfirm{flex-direction:row;align-items:flex-start;gap:10px;cursor:pointer;padding:12px;border:1px solid #f2d3c0;background:#ffF6ef;color:#863613;border-radius:8px;font-weight:500}
+.iq .iqTConfirm input{width:18px;height:18px;accent-color:#9e3c1c;flex:none;margin:1px 0}
+.iqTResetActions{justify-content:flex-end;gap:10px;margin-top:20px}
+.iq .iqBtn.iqTDanger{background:#9d3b1d;border-color:#9d3b1d;color:white}
+.iq .iqBtn.iqTDanger:enabled:hover{background:#762e17}
+@media(max-width:580px){
+ .iqTResetTools{width:100%;justify-content:space-between;flex-wrap:wrap;gap:6px;font-size:12px}
+ .iq .iqTSuccess{margin-inline:12px}
+ .iq dialog.iqTReset{padding:17px}
+ .iq .iqTraining .iqTReset h3{font-size:18px}
+ .iq .iqTReset select{font-size:16px}
+ .iq .iqTReset .iqBtn{font-size:14px;padding-inline:12px}
+}

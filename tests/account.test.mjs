@@ -25,7 +25,10 @@ test('Private browsing requires PHS credentials. Earlier identity headers alone 
  assert.equal((await call('account',null,'',headers)).body.account,null)
  assert.equal((await call('projects',null,'',headers)).status,401)
  assert.equal((await call('projects',{},'',headers)).status,401)
- assert.doesNotMatch(readFileSync('src/Projects.tsx','utf8'),/chatgpt/i)
+ const form=readFileSync('src/Account.tsx','utf8')
+ assert.match(form,/type="email" name="email" required/)
+ assert.match(form,/name="password"/)
+ assert.doesNotMatch(readFileSync('src/Projects.tsx','utf8'),/oai-authenticated-user|oauth\/authorize/i)
 })
 test('Register, sign out, sign back in, session expiry and CSRF checks',async t=>{
  const {DB,user,call}=setup(t)

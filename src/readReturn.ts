@@ -2,7 +2,7 @@ import {strFromU8,unzipSync} from 'fflate'
 import {definitions,fieldId,inputs,workbookSchema,type Entry} from './workbookRules.ts'
 type Cell={value:string,formula:string}
 type Sheet=Map<string,Cell>
-export async function openSheets(file:File){
+export async function openSheets(file:File,Parser:typeof DOMParser=DOMParser){
  if(!/\.xlsx$/i.test(file.name)||file.size>3*1024*1024)throw Error('Choose the PHS .xlsx return under 3 MB.')
  const bytes=new Uint8Array(await file.arrayBuffer()),seen=new Set<string>()
  const digest=Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',bytes)),v=>v.toString(16).padStart(2,'0')).join('')
@@ -17,7 +17,7 @@ export async function openSheets(file:File){
   if(!zip[name])throw Error('The PHS workbook is missing a required sheet or index.')
   const data=strFromU8(zip[name])
   if(/<!DOCTYPE|<!ENTITY/i.test(data))throw Error('Unsupported workbook XML.')
-  const doc=new DOMParser().parseFromString(data,'application/xml')
+  const doc=new Parser().parseFromString(data,'application/xml')
   if(doc.getElementsByTagName('parsererror').length)throw Error('Invalid workbook XML.')
   return doc
  }

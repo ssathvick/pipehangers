@@ -1,4 +1,14 @@
 .plant{overflow:hidden}
+.plantModes button{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px}
+.plantTour{display:block;width:100%;height:clamp(510px,70dvh,840px);border:0;border-radius:12px;background:#0c2339}
+.plantTour:fullscreen,.plantTour.expandedTour{position:fixed;inset:0;margin:0;z-index:2147483647;width:100%;height:100%;height:100dvh;border-radius:0}
+html:has(.expandedTour),body:has(.expandedTour){overflow:hidden}
+@media(max-width:620px){
+ .tabs.plantModes{display:grid;grid-template-columns:1fr 1fr;gap:4px;margin:19px 0 12px}
+ .tabs.plantModes button{font-size:.9rem;gap:6px;padding:9px 3px}
+ .plantTour{height:clamp(450px,70dvh,640px)}
+}
+@media(max-height:480px) and (orientation:landscape){.plantTour{height:95dvh}}
 .pan{position:relative;height:clamp(380px,56vh,680px);background:#d4dfe6}
 .pan canvas{display:block;cursor:grab;touch-action:none}
 .pan:fullscreen{height:100vh}

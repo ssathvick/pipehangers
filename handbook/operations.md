@@ -9,7 +9,7 @@
 | Existing hosted service | https://pipehangers.co.in/ | Already deployed | Existing accounts and private projects |
 | Local development | http://127.0.0.1:5173/ | Vite with the local API adapter | `.phs-preview.sqlite` in this checkout |
 | Local compiled preview | http://127.0.0.1:4173/ | Vite serving the compiled browser files with the local adapter | Same SQLite file as local development |
-| Independent shared site | An HTTPS name you manage | Built Worker, static assets, D1 binding and server role configuration | Your own D1 instance |
+| Independent shared site | An HTTPS name you manage | Built Worker, static assets, D1, a private R2 bucket and server roles | Your own D1 database and private uploads |
 | Manual | http://127.0.0.1:5174/ or a static host | HTML, CSS, JavaScript, Three.js and media | No application database |
 
 Choose one shared site for a team. Two copies of the repository on two computers have separate local databases. Source control never synchronizes project data. Use the same hosted origin for the web app, private API and linked desktop clients.
@@ -79,6 +79,32 @@ npm run dev
 5. Refresh both sessions. In `/api/account`, check that `account.role` is respectively `designer` or `manager`. Open `/#manage` and `/#manage/engineering`. Use a third client profile to verify that it cannot access staff reviews.
 6. Repeating the same value for both roles disables both. Remove a variable and restart the server to revoke that assignment. Only one account per role can be configured at once. For a hosted installation use Worker secrets in place of shell variables.
 
+## SupportIQ workspaces
+
+For a disposable rehearsal use [the local launcher](../README.md#run-supportiq-locally). It listens on loopback port 5239 or the next available port and assigns the seven roles automatically. It creates a fresh workspace each time. To start with an authorised SupportIQ JSON export instead of the short examples, pass its path after `--`.
+
+```sh
+npm run supportiq -- "../private/enquiries.json"
+```
+
+Keep the input and login file outside the repository. Never reuse a hosted password. The launcher uses temporary storage for uploads and progress. The ordinary Vite server keeps the SQLite database on disk but holds uploaded originals in memory, so use a private bucket for a shared deployment. Full rehearsal data and original attachments must come from the project owner.
+
+For a persistent team, create separate accounts in the target database and verify their identities as described [above](#assign-the-two-staff-roles). Assign each account's scope to its server variable. Keep the catalogue designer and manager separate from these seven accounts.
+
+| Team | Server variable |
+| --- | --- |
+| Engineering | `PHS_IQ_ENGINEERING` |
+| Director | `PHS_IQ_DIRECTOR` |
+| Sales Manager | `PHS_IQ_SALES_MANAGER` |
+| Sales Assistant | `PHS_IQ_SALES_ASSISTANT` |
+| Purchase | `PHS_IQ_PURCHASE` |
+| Planning | `PHS_IQ_PLANNING` |
+| Contracts | `PHS_IQ_CONTRACTS` |
+
+Check `account.iqRole` in each session. Engineering can start a new workspace from `/?demo=workbook#supportiq/cloud` and share the resulting private link with the assigned team. When a positive `PHS_IQ_MANAGER_LIMIT` is configured and the Sales Manager is enabled, estimates below the limit route to that manager in new shared rooms. At or above the limit the Director reviews them. Without a limit the Director reviews all estimates.
+
+Email and WhatsApp use simulation by default. The rehearsal does not issue quotes, place orders or release drawings for manufacture. Use the Director's training dashboard to review completed and pending lessons before resetting any progress.
+
 ## Shared deployment with Cloudflare
 
 This is an example for a **new** deployment. It does not administer the original PHS hosting account, recreate its database or update its DNS. Use your own account and a separate database. Test in staging first. The application requires static content, a Worker entry point and D1. The runtime uses a CPU-intensive password verifier and handles large workbooks. Choose a plan with adequate CPU, memory, request and database limits. Test registration, recovery and a full upload on the actual plan before opening access. See [Workers limits](https://developers.cloudflare.com/workers/platform/limits/).
@@ -92,6 +118,7 @@ npm run build
 npx wrangler@4.176.0 login
 npx wrangler@4.176.0 whoami
 npx wrangler@4.176.0 d1 create phs-engineering-example-db
+npx wrangler@4.176.0 r2 bucket create phs-engineering-example-uploads
 ```
 
 Copy [wrangler.example.jsonc](../wrangler.example.jsonc) to `wrangler.jsonc`. On PowerShell use `Copy-Item wrangler.example.jsonc wrangler.jsonc`. On macOS or Linux use `cp wrangler.example.jsonc wrangler.jsonc`. Set a unique Worker name. Replace the all-zero `database_id` with the UUID printed at creation. Use the same database name throughout if you change the example.
@@ -102,6 +129,7 @@ Copy [wrangler.example.jsonc](../wrangler.example.jsonc) to `wrangler.jsonc`. On
 | `assets.directory` and `assets.binding` | `./dist/client` and `ASSETS` |
 | `assets.run_worker_first` | `["/api/*"]` so authenticated and catalogue requests reach the Worker |
 | D1 `binding` and `migrations_dir` | `DB` and `./drizzle` |
+| Private R2 binding | `BUCKET` for SupportIQ attachments. Match the bucket name in the configuration and keep public access disabled. |
 | `PHS_PRODUCT_DESIGNER` and `PHS_PRODUCT_MANAGER` | Server-side staff scopes, assigned after users exist |
 | `VITE_DOCS_URL` | Optional public manual URL, set before the frontend build |
 
@@ -113,7 +141,7 @@ npx wrangler@4.176.0 deploy --dry-run
 npx wrangler@4.176.0 dev --local
 ```
 
-Open the loopback address printed by Wrangler, check the catalogue and sign-in page, then stop it with Ctrl+C. Wrangler's local state is independent of both the Vite SQLite file and remote D1. The six migrations starting at `0000` cover project revisions, CAD sessions, accounts, catalogue decisions, engineering reviews and simulated workspaces. Run them in filename order through the migration tool. Never manually mark a migration complete.
+Open the loopback address printed by Wrangler, check the catalogue and sign-in page, then stop it with Ctrl+C. Wrangler's local state is independent of both the Vite SQLite file and remote D1. The eleven migrations from `0000` through `0010` cover projects, CAD sessions, accounts, catalogue decisions, engineering reviews, demo workspaces, SupportIQ notifications and training. Apply them in filename order through the migration tool.
 
 ### 3. Publish to the new staging environment
 
