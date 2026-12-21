@@ -1,3 +1,4 @@
+import {mailRequest,fromAddress} from './mail.js'
 // The revision is the outbox entry. A delivery attempt never controls an approval.
 // Both transports default to simulation. Only server configuration can enable a named room.
 const headings={requested:'Director approval requested',approved:'Approved by Director',returned:'Returned for correction'}
@@ -28,6 +29,8 @@ function requestFor(channel,msg,key,env){
  const recipient='PHS_IQ_'+msg.target.toUpperCase().replaceAll(' ','_')
  if(channel==='email'){
   const from=env.PHS_IQ_EMAIL_FROM,to=env[recipient+'_EMAIL']
+  if(env.PHS_RESEND_KEY||env.PHS_MAIL_SIGNING_KEY)return address.test(to)&&to!==fromAddress
+   ?mailRequest(env,to,msg.subject,msg.text,env.PHS_RESEND_KEY?key:undefined):undefined
   if(!address.test(from)||!address.test(to)||!env.PHS_IQ_RESEND_KEY||to===from)return
   return ['https://api.resend.com/emails',{
    headers:{Authorization:'Bearer '+env.PHS_IQ_RESEND_KEY,'Content-Type':'application/json','Idempotency-Key':key},
@@ -55,11 +58,11 @@ export async function dispatchMessages(db,env,room,version,msg,send=fetch){
   if(!claimed)return
   let state='unconfigured',ref=null
   try{
-   const spec=requestFor(channel,msg,'supportiq/'+room+'/'+version+'/'+channel,env)
+   const spec=await requestFor(channel,msg,'supportiq/'+room+'/'+version+'/'+channel,env)
    if(spec){
     state='unknown'
     const [url,init]=spec
-    const response=await send(url,{...init,method:'POST',redirect:'error',signal:AbortSignal.timeout(6500)})
+    const response=await send(url,{...init,method:'POST',redirect:'manual',signal:AbortSignal.timeout(6500)})
     if(response.ok){
      const result=await response.json()
      const key=channel==='email'?result.id:result.sid

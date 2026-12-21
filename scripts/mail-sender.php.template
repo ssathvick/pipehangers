@@ -1,0 +1,42 @@
+<?php
+// Install as send.php on the dedicated authmail virtual host. No general-purpose mail or DNS credentials.
+ini_set('display_errors', '0');
+header('Content-Type: application/json');
+header('Cache-Control: no-store');
+function stop_mail($status) {
+    http_response_code($status);
+    echo '{"accepted":false}';
+    exit;
+}
+if (empty($_SERVER['HTTPS']) || $_SERVER['HTTPS']==='off' ||
+    strtolower($_SERVER['HTTP_HOST'] ?? '') !== 'authmail.pipehangers.co.in') stop_mail(403);
+if ($_SERVER['REQUEST_METHOD'] !== 'POST') stop_mail(405);
+if (($_SERVER['CONTENT_TYPE'] ?? '') !== 'application/json') stop_mail(415);
+$raw = file_get_contents('php://input', false, null, 0, 8193);
+if (!$raw || strlen($raw) > 8192) stop_mail(400);
+$signature = base64_decode($_SERVER['HTTP_X_PHS_SIGNATURE'] ?? '', true);
+$public = <<<'PEM'
+__PHS_MAIL_PUBLIC_KEY__
+PEM;
+if (!$signature || openssl_verify($raw, $signature, $public, OPENSSL_ALGO_SHA256) !== 1) stop_mail(403);
+$m = json_decode($raw, true);
+if (!is_array($m) || !isset($m['id'],$m['issued'],$m['subject'],$m['text'],$m['to'],$m['from']) ||
+    !is_int($m['issued']) || abs(time()-$m['issued']) > 120 ||
+    !preg_match('~^[0-9a-f-]{36}$~D', $m['id']) || $m['from'] !== 'info@pipehangers.co.in' ||
+    !filter_var($m['to'], FILTER_VALIDATE_EMAIL) || preg_match('/[\r\n,;<>]/', $m['to']) ||
+    !preg_match('/^[^\r\n]{1,240}$/uD',$m['subject']) || strlen($m['text']) > 5000) stop_mail(400);
+// Accept each signed request once. Nothing from the email is persisted here.
+$dir = dirname(__DIR__).'/.phs-mail-nonces';
+if (!is_dir($dir) && !mkdir($dir, 0700) && !is_dir($dir)) stop_mail(503);
+foreach (glob($dir.'/*.seen') as $path) {
+    if (filemtime($path) < time()-600) @unlink($path);
+}
+$file = @fopen($dir.'/'.$m['id'].'.seen','x');
+if (!$file) stop_mail(409);
+fclose($file);
+$headers = "From: Pipe Hangers & Supports <info@pipehangers.co.in>\r\n".
+           "Reply-To: info@pipehangers.co.in\r\n".
+           "MIME-Version: 1.0\r\nContent-Type: text/plain; charset=UTF-8\r\n".
+           "Content-Transfer-Encoding: base64";
+if (!mail($m['to'],'=?UTF-8?B?'.base64_encode($m['subject']).'?=',chunk_split(base64_encode($m['text'])), $headers, '-finfo@pipehangers.co.in')) stop_mail(502);
+echo json_encode(['id'=>$m['id']]);

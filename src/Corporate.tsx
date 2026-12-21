@@ -192,8 +192,7 @@ function Address({i}:{i:number}){
  const c=company.contacts[i]
  return <article><h3><MapPin/>{c.title}</h3><p>{c.address}</p>
  {c.phones.map(p=><a key={p} href={'tel:'+p.replaceAll(' ','')}><Phone/>{p}</a>)}
- {c.emails.map(m=><a key={m} href={'mailto:'+m}><Mail/>{m}</a>)}
- {!c.emails.length&&<a href="mailto:sales@pipehangers.in"><Mail/>Contact via PHS sales</a>}
+ <a href="mailto:info@pipehangers.co.in"><Mail/>info@pipehangers.co.in</a>
  {i<2&&<a href={'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(c.address)} target="_blank" rel="noreferrer"><ExternalLink/>View on map</a>}</article>
 }
 function Enquire(){
@@ -203,17 +202,17 @@ function Enquire(){
   const f=new FormData(e.currentTarget)
   make([f.get('message'),'',[f.get('name'),f.get('company')].filter(Boolean).join(' · '),f.get('email')].join('\n'))
  }}>
- <h2>Project enquiry</h2><p>Prepare a message for sales@pipehangers.in. Review and send it in your email app.</p>
+ <h2>Project enquiry</h2><p>Prepare a message for info@pipehangers.co.in. Review and send it in your email app.</p>
  <div><label>Name<input name="name" autoComplete="name" required maxLength={120}/></label><label>Work email<input name="email" type="email" autoComplete="email" required maxLength={200}/></label></div>
  <label>Company<input name="company" autoComplete="organization" maxLength={150}/></label>
  <label>Requirements<textarea name="message" placeholder="Project, pipe size, load, travel and site location" required maxLength={1200} rows={4}/></label>
- {!draft?<button className="solid">Prepare enquiry</button>:<div className="calls"><a href={'mailto:sales@pipehangers.in?subject=PHS%20project%20enquiry&body='+encodeURIComponent(draft)} className="solid"><Mail/>Open email app</a><button type="button" onClick={async()=>{try{await navigator.clipboard.writeText(draft);copy(true)}catch{window.prompt('Copy your message',draft)}}}>{copied?<Check/>:<Copy/>}{copied?'Copied':'Copy message'}</button></div>}
+ {!draft?<button className="solid">Prepare enquiry</button>:<div className="calls"><a href={'mailto:info@pipehangers.co.in?subject=PHS%20project%20enquiry&body='+encodeURIComponent(draft)} className="solid"><Mail/>Open email app</a><button type="button" onClick={async()=>{try{await navigator.clipboard.writeText(draft);copy(true)}catch{window.prompt('Copy your message',draft)}}}>{copied?<Check/>:<Copy/>}{copied?'Copied':'Copy message'}</button></div>}
  </form>
 }
 function Contacts({page,open}:{page:string,open:Open}){
  const sales=page==='sales-contact',both=page==='contact'
  return <><Banner label="Get in touch" title={sections[page]} open={open} ids={[sales?'HS':page==='manufacturing-contact'?'VSF':'CGS-A']} summary={sales?'Find your local representative in India or contact a PHS sales partner overseas.':'Talk to our team about support selection, plant surveys, fabrication and pricing.'}>
- <a className="solid" href="mailto:sales@pipehangers.in"><Mail/>Email sales</a><a href="tel:+914424967711" className="ghost"><Phone/>+91 44 2496 7711</a></Banner>
+ <a className="solid" href="mailto:info@pipehangers.co.in"><Mail/>Email sales</a><a href="tel:+914424967711" className="ghost"><Phone/>+91 44 2496 7711</a></Banner>
  <section className="frame area"><div className="textlinks">{contactLinks.filter(([id])=>id!==page).map(([id,t])=><a key={id} href={'#'+id}>{t}</a>)}</div>
  {sales?<>{['India','International'].map((t,k)=><section className="directory" key={t}><h2>{t}</h2><div>{company.contacts.map((c,i)=>i>=2&&Number(i>3)===k&&<Address i={i} key={c.title}/>)}</div></section>)}</>:
  <div className="reach"><div>{(both||page==='group-contact')&&<Address i={0}/>}{(both||page==='manufacturing-contact')&&<Address i={1}/>}</div><Enquire/></div>}</section></>
@@ -254,7 +253,7 @@ export function SiteFooter(){
  const address=company.contacts[0]
  return <footer className="companyfoot"><div className="frame">
  <section><a href="#home" aria-label="PHS home"><img src="/phs.svg" alt="PHS"/></a><h3>{company.name}</h3><p>{address.address}</p>
- {address.phones.map(p=><a key={p} href={'tel:'+p.replaceAll(' ','')}>{p}</a>)}<a href="mailto:sales@pipehangers.in">sales@pipehangers.in</a></section>
+ {address.phones.map(p=><a key={p} href={'tel:'+p.replaceAll(' ','')}>{p}</a>)}<a href="mailto:info@pipehangers.co.in">info@pipehangers.co.in</a></section>
  {([['Company',[['home','Home'],...mainLinks,['contact','Contact us'],['sales-contact','Sales network']]],['Products',[['applications','By application'],...categories.map((t,i)=>[familySlugs[i],t])]],['Engineering',[...techLinks,['catalog','Digital catalog']]],['Resources',fileLinks]] as [string,string[][]][]).map(([title,links])=>
  <section key={title}><h3>{title}</h3>{title==='Resources'&&<Documentation/>}{links.map(([id,t])=><a href={'#'+id} key={id}>{t}</a>)}</section>)}
  </div><div className="frame copyright"><span>© {new Date().getFullYear()} {company.name}</span>

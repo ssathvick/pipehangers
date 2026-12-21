@@ -44,7 +44,7 @@ function install(server){
    if(!['127.0.0.1','::1','::ffff:127.0.0.1'].includes(req.socket.remoteAddress)||!/^(\[::1\]|127\.0\.0\.1|localhost)(:\d+)?$/.test(req.headers.host))throw Error()
    const headers=new Headers(req.headers)
    const local=new Request('http://'+req.headers.host+req.url,{method:req.method,headers,...(req.method==='GET'?{}:{body:req,duplex:'half'})})
-   const answer=await projects(local,db,{PHS_PRODUCT_DESIGNER:process.env.PHS_PRODUCT_DESIGNER,PHS_PRODUCT_MANAGER:process.env.PHS_PRODUCT_MANAGER,BUCKET:images,PHS_IQ_ENGINEERING:process.env.PHS_IQ_ENGINEERING,PHS_IQ_DIRECTOR:process.env.PHS_IQ_DIRECTOR,...Object.fromEntries(['SALES_MANAGER','SALES_ASSISTANT','PURCHASE','PLANNING','CONTRACTS','MANAGER_LIMIT'].map(k=>['PHS_IQ_'+k,process.env['PHS_IQ_'+k]]))})
+   const answer=await projects(local,db,{PHS_LOCAL_ACCOUNTS:true,PHS_PRODUCT_DESIGNER:process.env.PHS_PRODUCT_DESIGNER,PHS_PRODUCT_MANAGER:process.env.PHS_PRODUCT_MANAGER,BUCKET:images,PHS_IQ_ENGINEERING:process.env.PHS_IQ_ENGINEERING,PHS_IQ_DIRECTOR:process.env.PHS_IQ_DIRECTOR,...Object.fromEntries(['SALES_MANAGER','SALES_ASSISTANT','PURCHASE','PLANNING','CONTRACTS','MANAGER_LIMIT'].map(k=>['PHS_IQ_'+k,process.env['PHS_IQ_'+k]]))})
    res.statusCode=answer.status
    for(const k of ['x-phs-demo','x-phs-simulation'])if(answer.headers.has(k))res.setHeader(k,answer.headers.get(k))
    if(answer.headers.has('set-cookie'))res.setHeader('Set-Cookie',answer.headers.get('set-cookie'))

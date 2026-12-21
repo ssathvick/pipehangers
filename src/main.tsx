@@ -282,6 +282,6 @@ function App(){
  </Suspense>
  {finding&&<Discovery close={()=>find(false)} open={shared.open}/>}
  {listing&&<Detail key={listing.id} query={detailQuery} p={listing} close={()=>show(undefined)} shared={shared}/>}
- {!app?<SiteFooter/>:<footer><div className="wrap"><span>© Pipe Hangers &amp; Supports Private Limited</span><Documentation/><a href="#resources">Downloads</a><a href="#contact">Contact us</a><a href="mailto:sales@pipehangers.in">sales@pipehangers.in</a></div></footer>}</>
+ {!app?<SiteFooter/>:<footer><div className="wrap"><span>© Pipe Hangers &amp; Supports Private Limited</span><Documentation/><a href="#resources">Downloads</a><a href="#contact">Contact us</a><a href="mailto:info@pipehangers.co.in">info@pipehangers.co.in</a></div></footer>}</>
 }
 createRoot(document.getElementById('root')!).render(<App/>)

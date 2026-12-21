@@ -88,7 +88,7 @@ export function Comparison({open,selection,token}:{open:Open,selection:Selection
   ['Selection scope',p=>scope(p.id)],['To check',p=>canSize(p.id)?needed(p):holdReason(p.id)],
   ...Array.from(new Set(items.flatMap(p=>p.attributes.map(a=>a.label)))).map((label):[string,(p:Entry)=>string]=>[label,p=>p.attributes.find(a=>a.label===label)?.value||'—'])
  ]
- const mail='mailto:sales@pipehangers.in?subject='+encodeURIComponent('PHS product enquiry')+'&body='+encodeURIComponent('Please review these products for my application.\n\n'+items.map(p=>p.id+' · '+p.name).join('\n')+'\n'+link+'\n\nService and operating conditions\n\nLoad and movement\n\nPipe size and temperature\n\nQuantity\n')
+ const mail='mailto:info@pipehangers.co.in?subject='+encodeURIComponent('PHS product enquiry')+'&body='+encodeURIComponent('Please review these products for my application.\n\n'+items.map(p=>p.id+' · '+p.name).join('\n')+'\n'+link+'\n\nService and operating conditions\n\nLoad and movement\n\nPipe size and temperature\n\nQuantity\n')
  return <main className="wrap comparePage inside">
  <div className="compareTop"><div><h1>Compare products</h1><p>Inspect up to three catalog products side by side.</p></div>
  <div className="buttons noprint">

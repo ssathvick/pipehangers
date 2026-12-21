@@ -48,7 +48,7 @@ npm run preview
 ## Assign the two staff roles
 
 1. Start the target instance. Create the designer and manager as **two separate PHS accounts** in separate browser profiles. A database begins with zero users. Keep the recovery codes in an approved password manager.
-2. Verify the identity of each person through your organisation. Email is the login identifier. The app has no mailbox verification or email reset service. Do not grant access on an email claim alone.
+2. Confirm each person's identity and staff role through your organisation. On a hosted instance, complete [email verification](email.md) as well. The local Vite preview skips email delivery. Mailbox access alone never grants staff permissions.
 3. While signed in as each person, open `/api/account` on that same site in a separate tab. For development use [the local account endpoint](http://127.0.0.1:5173/api/account). Check the returned email and copy only `account.scope`, the 64-character hexadecimal account identifier. Never collect passwords, cookies or recovery codes. Scope values are specific to that database.
 4. Stop Vite. Set these variables in the same shell that starts the server. Replace both placeholders. Do not prefix them with `VITE_`. The adapter reads the shell environment, not a client environment file.
 
@@ -130,6 +130,7 @@ Copy [wrangler.example.jsonc](../wrangler.example.jsonc) to `wrangler.jsonc`. On
 | `assets.run_worker_first` | `["/api/*"]` so authenticated and catalogue requests reach the Worker |
 | D1 `binding` and `migrations_dir` | `DB` and `./drizzle` |
 | Private R2 binding | `BUCKET` for SupportIQ attachments. Match the bucket name in the configuration and keep public access disabled. |
+| `PHS_MAIL_SIGNING_KEY` and `PHS_RESEND_KEY` | [Account email secrets](email.md) for the Worker. Store them in the target environment only. |
 | `PHS_PRODUCT_DESIGNER` and `PHS_PRODUCT_MANAGER` | Server-side staff scopes, assigned after users exist |
 | `VITE_DOCS_URL` | Optional public manual URL, set before the frontend build |
 
@@ -141,7 +142,7 @@ npx wrangler@4.176.0 deploy --dry-run
 npx wrangler@4.176.0 dev --local
 ```
 
-Open the loopback address printed by Wrangler, check the catalogue and sign-in page, then stop it with Ctrl+C. Wrangler's local state is independent of both the Vite SQLite file and remote D1. The eleven migrations from `0000` through `0010` cover projects, CAD sessions, accounts, catalogue decisions, engineering reviews, demo workspaces, SupportIQ notifications and training. Apply them in filename order through the migration tool.
+Open the loopback address printed by Wrangler, check the catalogue and sign-in page, then stop it with Ctrl+C. Wrangler's local state is independent of both the Vite SQLite file and remote D1. Apply the twelve migrations from `0000` through `0011` in filename order through the migration tool. Migration `0011` adds the account verification timestamp and pending email codes. Only the Vite preview and development server provide local registration without mail.
 
 ### 3. Publish to the new staging environment
 
@@ -153,7 +154,7 @@ npx wrangler@4.176.0 d1 migrations apply phs-engineering-example-db --remote
 npx wrangler@4.176.0 deploy
 ```
 
-Create and verify the two staff accounts on this deployment. Follow the [role setup](#assign-the-two-staff-roles) and paste one corresponding scope at each secret prompt. Keep them out of Git and CLI arguments.
+Complete the [sender setup and inbox checks](email.md) before opening registration. Create and verify the two staff accounts on this deployment. Follow the [role setup](#assign-the-two-staff-roles) and paste one corresponding scope at each secret prompt. Keep them out of Git and CLI arguments.
 
 ```sh
 npx wrangler@4.176.0 secret put PHS_PRODUCT_DESIGNER

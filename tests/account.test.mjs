@@ -12,7 +12,7 @@ function setup(t){
  t.after(()=>DB.close())
  const user={email:'Test.User@EXAMPLE.org',password:random()}
  async function call(path,data,cookie='',headers={}){
-  const r=await worker.fetch(new Request(origin+'/api/'+path,{method:data?'POST':'GET',headers:{origin,'Content-Type':'application/json','X-PHS-Project':'1',cookie,...headers},body:data?JSON.stringify(data):undefined}),{DB})
+  const r=await worker.fetch(new Request(origin+'/api/'+path,{method:data?'POST':'GET',headers:{origin,'Content-Type':'application/json','X-PHS-Project':'1',cookie,...headers},body:data?JSON.stringify(data):undefined}),{DB,PHS_LOCAL_ACCOUNTS:true})
   const set=r.headers.get('Set-Cookie')
   assert.equal(r.headers.get('cache-control'),'private, no-store')
   return {status:r.status,body:await r.json(),cookie:set?.split(';')[0],set}
@@ -26,7 +26,10 @@ test('Private browsing requires PHS credentials. Earlier identity headers alone 
  assert.equal((await call('projects',null,'',headers)).status,401)
  assert.equal((await call('projects',{},'',headers)).status,401)
  const form=readFileSync('src/Account.tsx','utf8')
- assert.match(form,/type="email" name="email" required/)
+ const emailInput=form.match(/<input\b[^>]*\bname="email"[^>]*>/)?.[0]||''
+ assert.match(emailInput,/\btype="email"/)
+ assert.match(emailInput,/\brequired\b/)
+ assert.match(emailInput,/readOnly=\{sent\|\|busy\}/)
  assert.match(form,/name="password"/)
  assert.doesNotMatch(readFileSync('src/Projects.tsx','utf8'),/oai-authenticated-user|oauth\/authorize/i)
 })

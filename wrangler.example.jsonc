@@ -1,5 +1,7 @@
 {
   // Use an unused name in your own account. Set database_id before deploying.
+  // For transactional mail set PHS_RESEND_KEY and PHS_MAIL_SIGNING_KEY
+  // as Worker secrets. See handbook/email.md. Never put the values here.
   "name": "phs-engineering-example",
   "main": "./dist/server/index.js",
   "compatibility_date": "2026-01-01",

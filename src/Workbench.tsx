@@ -94,7 +94,7 @@ export default function Workbench({d,parts,active,patch,cloud,initial,close}:Pro
  <div className="benchLine"><button className="outline" onClick={()=>download('PHS-settings.json',JSON.stringify(projectOptions(d),null,2),'application/json')}><Download/>Save settings</button>
  <FileButton label="Apply settings" accept=".json" load={file=>task(async()=>{if(file.size>16000)throw Error('Select a settings file.');patch(applyOptions(d,JSON.parse(await file.text())));notify('Settings applied. Review the suggested size before use.')})}/></div>
  <h3>Enquiry</h3><p>Review the local drawing package before attaching it to an email. Opening a draft sends nothing.</p>
- <a className="outline" href={'mailto:sales@pipehangers.in?subject='+encodeURIComponent('PHS support enquiry · '+d.tag)+'&body='+encodeURIComponent('Please review my proposed support arrangement.\n'+[d.tag,match?.code||'Review required',d.s.load+' '+d.s.unit,d.s.move+' mm',d.s.coating,d.s.services].filter(Boolean).join(' / '))}>Draft email to PHS</a>
+ <a className="outline" href={'mailto:info@pipehangers.co.in?subject='+encodeURIComponent('PHS support enquiry · '+d.tag)+'&body='+encodeURIComponent('Please review my proposed support arrangement.\n'+[d.tag,match?.code||'Review required',d.s.load+' '+d.s.unit,d.s.move+' mm',d.s.coating,d.s.services].filter(Boolean).join(' / '))}>Draft email to PHS</a>
  </>}
  {tab==='3D transfer'&&<>
  <h3>Export geometry</h3><p>Millimetres · Z up · local drawing origin. A single part is centred without its installation rotation. Surface models are schematic and may contain open shells. Do not use for fabrication or mass estimation.</p>

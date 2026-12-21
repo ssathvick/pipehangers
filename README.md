@@ -43,6 +43,12 @@ npm run dev
 
 **Do not expose the Vite development or preview server to a LAN or the internet.** For several people to use the same projects and approvals, install one HTTPS deployment as described in [Operations](handbook/operations.md). A static file host alone cannot serve the authenticated APIs.
 
+### Hosted account email
+
+On [PHS Projects](https://pipehangers.co.in/#projects), new users confirm their email before creating a private account. Existing users can select **Verify email** in My projects to enable email recovery. Registration, password reset and approved SupportIQ notifications use `info@pipehangers.co.in` for sending and replies.
+
+For your own deployment, follow [Account email setup and delivery checks](handbook/email.md). Apply migration `0011` and configure the Worker secrets before opening registration. The local Vite preview uses separate accounts and sends no email.
+
 ### Run the checks and production preview
 
 Stop the development server first so both processes do not share the local database.
@@ -109,7 +115,7 @@ In a second terminal in the repository run `npm run docs` and visit [http://127.
 | Product engineering | Search by figure or part number, compare products, review source pages, change dimensions and service inputs, inspect 3D assemblies and eligible sizing results |
 | PHS Draw | Start from a support selection, add linked parts, adjust the arrangement, check views, edit the drawing frame, review sheets, BOM and exports |
 | PHS CAD | Reopen the same project, place and adjust parts, add steel and pipe geometry, use snapping, inspect location and drawing views, review the parts list and connect desktop tools |
-| Projects | Registration and recovery, private revisions, reopening, copies, archive and restore, conflict handling and linked project updates |
+| Projects | Email verification, password reset and backup recovery, private revisions, reopening, copies, archive and restore, conflict handling and linked project updates |
 | Catalogue administration | Designer proposals for new or revised listings, part codes, visibility and archive. Separate manager review, return, approval and history |
 | Engineering administration | One [21-sheet Excel return](https://pipehangers.co.in/PHS-Consolidated-Engineering-Return.xlsx), validation, scope and evidence review, release or suspension. Earlier templates remain available |
 | Training and integration | Guided tours, isolated staff exercises, pipe and support simulation, two-way project checks, PHS Link for AutoCAD and Plant Link pilot adapters |
