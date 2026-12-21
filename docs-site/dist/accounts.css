@@ -1,0 +1,17 @@
+.accountNav{margin:20px 0 26px;background:#eff6fa;border:1px solid #d9e7ef;border-radius:13px;padding:16px 18px;color:var(--ink)}
+.front .accountNav{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.accountNav strong{font-size:1.15rem;letter-spacing:-.025em}
+.accountNav div{display:flex;gap:8px;flex-wrap:wrap}
+.accountNav a{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:1px solid #cbdfe9;padding:9px 13px;min-height:40px;border-radius:8px;background:white;font-weight:650;color:#104a74;font-size:.92rem;line-height:1.3;text-decoration:none}
+.accountNav a[aria-current],.accountNav a:hover{color:white;background:var(--ink);border-color:var(--ink)}
+.accountNav .accountTry{margin-top:13px;padding-top:13px;border-top:1px solid #d1e1eb}
+.accountNav .accountTry a{background:#006655;color:white;border-color:#006655}
+.accountNav .accountTry a:hover{background:#064b42}
+.accountNav svg{width:16px;height:16px;flex-shrink:0}
+.accountNav small{display:block;margin-top:10px;font-size:.89rem;color:#39566e;line-height:1.48}
+figure.accountFig{max-width:calc(var(--shot) + 12px);margin:18px auto 30px}
+figure.accountFig .shot>span{top:8px;right:6px;bottom:auto;padding:4px;background:#173956d9}
+figure.accountFig .shot img[src*="acct-login"]~span,figure.accountFig .shot img[src*="acct-register"]~span,figure.accountFig .shot img[src*="acct-reset.jpg"]~span,figure.accountFig .shot img[src*="acct-updated"]~span{top:auto;bottom:7px;right:auto;left:7px}
+figure.accountFig figcaption{font-size:.95rem;line-height:1.55}
+@media(max-width:650px){.accountNav{padding:12px}.accountNav div{width:100%;display:grid;grid-template-columns:1fr 1fr}.accountNav a{padding:8px 5px;font-size:.88rem}.accountNav .accountTry{grid-template-columns:1fr}}
+@media print{.accountNav{display:none}figure.accountFig{break-inside:avoid}figure.accountFig img{max-height:142mm;object-fit:contain}}

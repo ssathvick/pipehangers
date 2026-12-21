@@ -1,0 +1,55 @@
+body:has(dialog.acctPractice[open]){overflow:hidden}
+dialog.acctPractice{padding:0;margin:auto;border:0;border-radius:18px;background:white;color:#122b43;box-shadow:0 20px 80px #091b354d;width:min(92vw,580px);max-width:100vw;max-height:94dvh;overflow-y:auto;overscroll-behavior:contain;font-size:1rem}
+.acctPractice::backdrop{background:#07192ec2}
+.acctPractice :is(button,a){font-weight:650;cursor:pointer;color:inherit;font-size:.94rem;line-height:1.3}
+.acctPractice :is(button,a):focus-visible{outline:3px solid #e87319;outline-offset:2px}
+.acctTop,.acctControls,.acctTraining,.acctMeter,.acctTop button,.acctControls button,.acctControls a,.acctChoices em{display:flex;align-items:center;gap:7px}
+.acctTop,.acctControls,.acctMeter{justify-content:space-between}
+.acctTop{position:sticky;top:0;z-index:2;padding:6px 18px;background:#102f4e;color:white}
+.acctTop button,.acctControls button,.acctControls a{min-height:40px;padding:5px 8px;border-radius:7px}
+.acctTop button:disabled{opacity:1;cursor:default}
+.acctTop button:hover:enabled{background:#254e73}
+.acctInside{padding:21px clamp(18px,4vw,34px) 23px}
+.acctTraining{color:#056451;font-size:.875rem;font-weight:650;line-height:1.4}
+.acctTraining svg{flex-shrink:0}
+.acctPractice h2{font-size:clamp(1.38rem,4vw,1.73rem);letter-spacing:-.03em;line-height:1.2;outline:none;margin:10px 0}
+.acctPractice h3{font-size:1.15rem;line-height:1.32;margin:16px 0 5px}
+.acctPractice p{font-size:1rem;line-height:1.5;margin:5px 0 15px;color:#334e66;overflow-wrap:anywhere}
+.acctPractice small{display:block;line-height:1.42;font-size:.875rem;color:#4b647a}
+.acctChoices,.acctQuiz{display:grid;gap:10px}
+.acctChoices button,.acctQuiz button{display:grid;grid-template-columns:auto 1fr auto;text-align:left;border:1px solid #ccdae6;gap:13px;padding:17px 15px;border-radius:12px;align-items:center}
+.acctChoices button:hover,.acctQuiz button:hover{background:#f0faf8;border-color:#0c806c}
+.acctChoices svg,.acctChoices em{color:#066d5e}
+.acctChoices b{font-size:1rem}
+.acctChoices small{margin-top:4px;font-weight:450}
+.acctChoices em{font-size:.875rem;font-style:normal;white-space:nowrap}
+.acctMeter{gap:14px;color:#075d52;margin:13px 0 16px;font-size:.875rem}
+.acctMeter progress{flex:1;width:100%;min-width:0;height:7px;accent-color:#007b69;border:none;appearance:none;border-radius:5px;overflow:hidden;background:#deebef}
+.acctMeter progress::-webkit-progress-bar{background:#deebef}
+.acctMeter progress::-webkit-progress-value{background:#047464;border-radius:5px}
+.acctSample{position:relative;width:min(100%,480px);margin:14px auto 11px;border-radius:12px;overflow:hidden;background:white;border:1px solid #c5d9e6;isolation:isolate}
+.acctSample img{display:block;position:absolute;left:0;max-width:none;pointer-events:none;height:auto}
+.acctSample button.acctSpot{position:absolute;background:transparent;box-shadow:0 0 0 3px #027765,0 0 0 6px white,0 0 0 800px #05233e30;border-radius:7px;border:0;min-height:24px;min-width:38px;padding:0}
+.acctSample .acctSpot:hover,.acctSample .acctSpot:focus-visible{background:#08bd8b24;outline:3px solid #0e493e;outline-offset:2px}
+.acctQuiz button{display:block;text-align:left;font-size:1rem}
+.acctQuiz p{background:#fff1de;border-radius:8px;padding:10px 14px;color:#803700;margin-bottom:0}
+.acctControls{border-top:1px solid #dae3ed;padding-top:12px;margin-top:17px;color:#164e7d;flex-wrap:wrap}
+.acctControls button.acctNext{padding-inline:23px;background:#102f4e;color:#fff}
+.acctControls button.acctNext:hover{background:#085f53}
+.acctControls a:hover{text-decoration:underline}
+.acctDone{padding:26px 22px 12px;text-align:center;border-radius:12px;background:#ebf8f5}
+.acctDone svg{color:#047464;margin:auto}
+@media(max-width:510px){
+ .acctChoices button{grid-template-columns:auto 1fr;padding:12px 10px;gap:7px 10px}
+ .acctChoices em{grid-column:2}
+ .acctInside{padding:15px}
+ .acctControls :is(button,a){padding:4px;font-size:.875rem}
+ .acctControls button.acctNext{padding-inline:14px}
+ .acctTop{padding:4px 10px}
+ .acctPractice p{font-size:1rem}
+}
+@media(max-height:760px) and (min-width:601px){
+ .acctInside{padding-block:14px}
+ .acctSample{max-width:405px}
+ .acctPractice :is(p,h2,h3,.acctMeter,.acctControls){margin-block:8px}
+}

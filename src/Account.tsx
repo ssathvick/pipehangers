@@ -1,4 +1,5 @@
-import {Help} from './Guide'
+import {Help,manual} from './Guide'
+import {AccountTour} from './AccountTour'
 import {workspaceFetch,demoId} from './demo'
 import type {Role} from './listing'
 import {useEffect,useRef,useState,type FormEvent} from 'react'
@@ -98,7 +99,7 @@ function VerifyAddress({account}:{account:Account}){
    }
   }catch(e){say((e as Error).message)}finally{block(false)}
  }
- return <section className="verifyAddress"><h2><ShieldCheck/>Enable email password resets</h2>
+ return <section className="verifyAddress"><div className="guideHeading"><h2><ShieldCheck/>Enable email password resets</h2><Help topic="verification" section={1} label="Verification help" compact/></div>
   <p>Confirm that you can receive mail at <b>{account.user?.email}</b>. You can keep using your saved recovery code.</p>
   {sent&&<form onSubmit={e=>{e.preventDefault();void verify(String(new FormData(e.currentTarget).get('code')))}}><EmailCode/><button className="primary" disabled={busy}>Confirm email</button></form>}
   <button className="authText" disabled={busy||!!timer.seconds} onClick={()=>verify()}>{timer.seconds?'Resend in '+timer.seconds+'s':sent?'Resend code':'Verify email'}</button>
@@ -168,10 +169,11 @@ export function SignIn({account,tool}:{account:Account,tool:string}){
     <button className="outline" onClick={async()=>{try{await navigator.clipboard.writeText(code);mark(true)}catch{fail('Select the code above to copy it manually.')}}}>{copied?<Check/>:<Copy/>}{copied?'Copied':'Copy recovery code'}</button>
     <button className="primary" disabled={busy} onClick={finish}>{mode==='reset'?'Back to sign in':'Continue to '+next}</button>
    </>:<>
-    <div className="accountKicker"><LockKeyhole size={15}/>Private workspace</div>
+    <div className="accountTools"><div className="accountKicker"><LockKeyhole size={15}/>Private workspace</div>
+     <AccountTour initial={login?undefined:mode==='register'?'register':mode==='recover'?'backup':'reset'}/></div>
     <h1>{heading}</h1>
     <p>{mode==='recover'?'Use your saved recovery code. Resetting signs out all sessions and disconnects linked drawings.':mode==='reset'?'Reset your password using your verified email. This signs out all sessions and disconnects linked drawings.':register?account.local?'Use one local account for PHS Draw and PHS CAD.':'Verify your email to create a private account for PHS Draw and PHS CAD.':iq?'Sign in with your assigned SupportIQ credentials. Only your administrator can grant a team role.':demoId?'Use the product designer or product manager account. This exercise uses simulated data.':'Use your PHS account to open '+next+'.'}</p>
-    {iq&&<p className="iqLoginGuides"><a href="https://docs.pipehangers.co.in/#supportiq" target="_blank" rel="noopener noreferrer">Sign-in help</a> · <a href="#supportiq">Browser-only practice</a></p>}
+    {iq&&<p className="iqLoginGuides"><a href={manual+'#supportiq'} target="_blank" rel="noopener noreferrer">Sign-in help</a> · <a href="#supportiq">Browser-only practice</a></p>}
     {account.notice&&<p role="status">{account.notice}</p>}
     {notice&&<p role="status">{notice}</p>}
     <form key={mode+String(sent)} onSubmit={submit}>
@@ -195,7 +197,9 @@ export function SignIn({account,tool}:{account:Account,tool:string}){
    </>}
    {error&&<p role="alert">{error}</p>}
    <div className="accessGuide">
-    <Help topic="account" section={mode==='recover'||mode==='reset'?2:1} label={mode==='recover'||mode==='reset'?'Recovery help':'Sign-in help'} compact/>
+    {mode==='register'?<Help topic="registration" section={code?2:sent?1:0} label="Registration help" compact/>:
+     mode==='recover'||mode==='reset'?<Help topic="password-reset" section={mode==='recover'?2:code?1:0} label="Recovery help" compact/>:
+     <Help topic="account" section={1} label="Sign-in help" compact/>}
     {login&&!code&&<Help topic={demoId?'demo':tool==='manage'?'workspace':tool==='draw'||tool==='cad'?tool:'projects'}/>}
    </div>
    {account.local&&<small>Local preview · Accounts and drawings stay on this computer.</small>}
@@ -221,7 +225,7 @@ export function ProjectHome({account}:{account:Account}){
  },[user?.scope,revision])
  const shown=projects?.filter(p=>[p.client,p.title,p.system,p.tag].join(' ').toLowerCase().includes(q.trim().toLowerCase()))
  return <main className="wrap projectHome">
-  <div className="sectionhead"><div><div className="accountKicker"><UserRound size={16}/>{user?.email}</div><div className="guideHeading"><h1>My projects</h1><Help topic={demoId?'sync':'projects'}/></div></div>
+  <div className="sectionhead"><div><div className="accountKicker"><UserRound size={16}/>{user?.email}</div><div className="guideHeading"><h1>My projects</h1><Help topic={demoId?'sync':'projects'}/><AccountTour initial={user?.verified===false&&!account.local?'verify':undefined}/></div></div>
    <button className="outline" onClick={account.leave}><LogOut size={17}/>Sign out</button></div>
   {user?.verified===false&&!account.local&&!demoId&&!user.email.endsWith('.test')&&<VerifyAddress key={user.scope} account={account}/>}
   {user?.role&&<a className="teamLaunch" href="#manage"><BookOpen/><span><b>{user.role==='designer'?'Product designer':'Product manager'}</b>{demoId?'Return to the workbook demo':user.role==='designer'?'Manage products and submit changes':'Review and approve catalog changes'}</span></a>}

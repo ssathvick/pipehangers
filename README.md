@@ -45,6 +45,15 @@ npm run dev
 
 ### Hosted account email
 
+Open the [illustrated account guide](handbook/account/README.md) for screenshots and instructions. Select **Guided tour** on the sign-in screen or in **My projects** to practise. The tours use sample screens and store progress in the current browser. They do not send email or change an account.
+
+| Task | Instructions | Interactive practice |
+| --- | --- | --- |
+| Register for PHS Draw and PHS CAD | [Create an account](https://docs.pipehangers.co.in/#registration) | [8 steps](https://pipehangers.co.in/#projects/guide-register) |
+| Verify an existing email address | [Confirm your address](https://docs.pipehangers.co.in/#verification) | [5 steps](https://pipehangers.co.in/#projects/guide-verify) |
+| Reset a forgotten password | [Use a verified email](https://docs.pipehangers.co.in/#password-reset) | [9 steps](https://pipehangers.co.in/#projects/guide-reset) |
+| Use a saved recovery code | [Backup recovery](https://docs.pipehangers.co.in/#password-reset/s2) | [7 steps](https://pipehangers.co.in/#projects/guide-backup) |
+
 On [PHS Projects](https://pipehangers.co.in/#projects), new users confirm their email before creating a private account. Existing users can select **Verify email** in My projects to enable email recovery. Registration, password reset and approved SupportIQ notifications use `info@pipehangers.co.in` for sending and replies.
 
 For your own deployment, follow [Account email setup and delivery checks](handbook/email.md). Apply migration `0011` and configure the Worker secrets before opening registration. The local Vite preview uses separate accounts and sends no email.

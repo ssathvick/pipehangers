@@ -105,7 +105,20 @@
 .resendRow,.verifyAddress form{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px}
 .resendRow .authText:disabled,.verifyAddress .authText:disabled{cursor:default;opacity:.65}
 .accessForm input[readonly]{background:#f1f6fa;color:#425c6d}
+.accessForm form+.authText{margin-top:16px;min-height:32px}
+.resendRow{margin-top:8px}
+.resendRow .authText{min-height:30px}
 .verifyAddress{border-left:4px solid #007968;overflow-wrap:anywhere}
 .verifyAddress form{justify-content:flex-start;margin:12px 0}
 .verifyAddress input{padding:10px;border:1px solid #b8c9ce;border-radius:6px;max-width:100%;display:block}
 .verifyAddress p{font-size:15px;line-height:1.5}
+.accountTools{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:11px}
+.accountTools .accountKicker{margin:0}
+.accountLaunch{display:inline-flex;align-items:center;gap:6px;border-radius:20px;padding:8px 12px;background:#e4f5f1;color:#07594d;font-weight:650;font-size:.9rem}
+.accountLaunch:hover{background:#cbede6}
+.accountLaunch:focus-visible{outline:3px solid #db650f;outline-offset:2px}
+.projectHome .verifyAddress{margin-bottom:22px;border-left:4px solid #007968}
+.projectHome .verifyAddress .authText{margin-top:12px}
+.verifyAddress label{display:block}
+.verifyAddress label input{padding:11px;margin-top:6px}
+@media(max-width:490px){.accessForm .accountTools .accountKicker{display:none}.accessForm .accountTools{justify-content:flex-end}}

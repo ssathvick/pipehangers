@@ -5,7 +5,8 @@ export const manual=(import.meta.env.VITE_DOCS_URL||'https://docs.pipehangers.co
 
 // Only fixed public topics go into the URL. Never forward a project, demo or account identifier.
 const guides={
- account:'Sign in and recover access',projects:'Save and reopen a project',versions:'Versions and backups',
+ account:'Sign in and recover access',registration:'Create a PHS account',verification:'Verify your email',
+ 'password-reset':'Reset your password',projects:'Save and reopen a project',versions:'Versions and backups',
  draw:'PHS Draw',cad:'PHS CAD parts',library:'Insert components',views:'Drawing views',sheet:'Drawing and A4 preview',
  location:'Grid and survey location',bom:'Bill of materials',review:'BIM and BOM review',exports:'Export files',
  checks:'Engineering checks',sets:'Drawing sets',exchange:'Plant exchange',settings:'Project settings',

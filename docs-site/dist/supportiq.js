@@ -6,6 +6,7 @@ const iqManual=`supportiq|12|PHS SupportIQ field guide||Work through three pract
 3. Look for **Demo mode**, your role and **Cloud workspace**. Check the workspace identifier against the link your coordinator sent. Stop if you see browser-only practice or the wrong role.
 4. Select **Reopen latest** after any handoff. In the dark blue **Enquiry register**, select the job number. Check the revision and the current stage before you edit.
 !iq-signin|Use the private login supplied for your role. Creating a personal account does not grant a team role.
+>Select **Guided tour** for sample account screens. For access issues, see [verify email](#verification) and [password reset](#password-reset). Check with the coordinator before changing a shared login. Open the original workspace link again after recovery.
 >To play several roles on one computer, save first, choose **Sign out** in the top bar, reopen the same private workspace link and sign in as the next person. Separate browser profiles also work. Tabs in one browser profile can share a sign-in.
 ## Choose a starting point
 1. For a fresh group exercise, ask Engineering to prepare [a new workspace](#iq-engineering/s0). Reusing the same workspace changes the shared rehearsal for everyone.

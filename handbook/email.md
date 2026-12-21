@@ -6,6 +6,8 @@ The hosted application sends account messages through Resend. The sender is **Pi
 
 ## Using a PHS account
 
+The [illustrated account guide](account/README.md) shows the forms and links to four guided tours. For missing emails and expired codes, see [verification troubleshooting](https://docs.pipehangers.co.in/#verification/s2).
+
 | Task | Steps |
 | --- | --- |
 | Register | Open **Projects → Create account**. Enter your email, select **Send verification code** and check your inbox. Enter the eight digits and a new password of at least 15 characters. Select **Verify and create account**. Store the separate recovery code in a password manager. Expect a welcome message. |

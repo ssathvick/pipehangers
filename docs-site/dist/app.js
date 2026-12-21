@@ -38,19 +38,19 @@ function home(){
  const resume=by[read('recent','')]
  main.innerHTML='<div class="wrap front"><section class="hero"><div class="lead"><span class="eyebrow"><i></i> PIPE HANGERS &amp; SUPPORTS</span><h1>Learn to use PHS<span>.</span></h1><p>From choosing a pipe support to checking a finished drawing. Follow illustrated guides for your role.</p><div class="actions"><a class="orange" href="#start">'+icons.Play+' Start the 10-minute tour</a><a href="#topics">All '+guides.length+' guides ↓</a></div></div>'+
  '<div class="viewer"><div class="model" tabindex="0" role="img" aria-label="3D product. Rotate by dragging or using arrow keys."></div><div class="choices"><button data-code="H1" aria-pressed="true">H1</button><button data-code="VS">VS</button><button data-code="PA3">PA3</button></div><div class="vtools"><button data-do="apart" aria-pressed="false">'+icons.Boxes+'Explode</button><button data-do="play" aria-label="Pause rotation">'+icons.Pause+'</button><button data-do="reset" aria-label="Reset model">'+icons.RotateCcw+'</button></div><span class="hint">Loading interactive model…</span><a class="fallback-link" href="#model">Explore the illustrated model guide →</a></div></section>'+
- iqBanner()+'<a class="wbShow" href="#iq-workbench"><b>Explore the five SupportIQ phases</b><span>Illustrated steps for seven roles and three enquiries</span></a>'+
+ accountNav('')+iqBanner()+'<a class="wbShow" href="#iq-workbench"><b>Explore the five SupportIQ phases</b><span>Illustrated steps for seven roles and three enquiries</span></a>'+
  (resume?'<a class="resume" href="#'+resume.id+'">'+icons.History+' Continue reading <b>'+txt(resume.title)+'</b>'+icons.ChevronRight+'</a>':'')+
  '<div class="home-title"><h2>Guides for your role</h2><span>Choose a role to see a suggested order</span></div><div id="path"></div>'+
- '<div class="home-title" id="topics"><h2>Browse all topics</h2><span>'+guides.length+' guides · '+Object.keys(pins).length+' screenshots</span></div>'+
+ '<div class="home-title" id="topics"><h2>Browse all topics</h2><span>'+guides.length+' guides · '+Object.keys({...pins,...accountImages}).length+' screenshots</span></div>'+
  '<div class="topics">'+groups.map((s,g)=>'<section><h3>'+ico(g)+txt(s)+'</h3>'+list(g)+'</section>').join('')+'</div></div>'
  routePath()
  const el=$('.viewer'),ticket=seq
  import('./view.js').then(m=>{if(seq===ticket)clean=m.mount(el)}).catch(()=>el.classList.add('fallback'))
 }
 function shot(s){
- const [name,cap]=s.slice(1).split('|'),items=pins[name]||[],i=figs.length,[w,h]=iqSize[name]||[1440,980]
+ const [name,cap]=s.slice(1).split('|'),items=pins[name]||[],i=figs.length,[w,h]=accountImages[name]||iqSize[name]||[1440,980]
  figs.push({name,cap})
- return '<figure'+(iqSize[name]?' class="iqFig" style="--shot:'+w+'px"':'')+'><button class="shot" data-fig="'+i+'" aria-label="Enlarge screenshot. '+txt(cap)+'"><img src="media/'+name+'.jpg" width="'+w+'" height="'+h+'" loading="lazy" alt="'+txt(cap)+'">'+items.map(([x,y],j)=>'<i style="left:'+x+'%;top:'+y+'%">'+(j+1)+'</i>').join('')+'<span>'+icons.Expand+'</span></button><figcaption>'+txt(cap)+(items.length?'<div class="legend">'+items.map((p,j)=>'<span><i>'+(j+1)+'</i>'+txt(p[2])+'</span>').join('')+'</div>':'')+'</figcaption></figure>'
+ return '<figure'+(accountImages[name]?' class="accountFig" style="--shot:'+w+'px"':iqSize[name]?' class="iqFig" style="--shot:'+w+'px"':'')+'><button class="shot" data-fig="'+i+'" aria-label="Enlarge screenshot. '+txt(cap)+'"><img src="media/'+name+'.jpg" width="'+w+'" height="'+h+'" loading="lazy" alt="'+txt(cap)+'">'+items.map(([x,y],j)=>'<i style="left:'+x+'%;top:'+y+'%">'+(j+1)+'</i>').join('')+'<span>'+icons.Expand+'</span></button><figcaption>'+txt(cap)+(items.length?'<div class="legend">'+items.map((p,j)=>'<span><i>'+(j+1)+'</i>'+txt(p[2])+'</span>').join('')+'</div>':'')+'</figcaption></figure>'
 }
 function diagram(id){
  const ring=(cx,cy,r,fill,stroke)=>'<circle cx="'+cx+'" cy="'+cy+'" r="'+r+'" fill="'+fill+'" stroke="'+stroke+'" stroke-width="2"/>'
@@ -88,7 +88,7 @@ function body(d){
   for(let i=0;i<lines.length;i++){
    let s=lines[i],kind=s[0]
    if(/^\d+\. /.test(s)){
-    out+='<ol>'
+    out+='<ol style="counter-reset:steps '+(parseInt(s,10)-1)+'">'
     do{let v=lines[i].replace(/^\d+\. /,'');out+='<li><div>'+fmt(v)+'</div><input type="checkbox" data-step="'+(idx++)+'" aria-label="Mark step complete" title="Mark step complete"></li>'}while(/^\d+\. /.test(lines[i+1])&&++i)
     out+='</ol>'
    }else if(kind==='|'){
@@ -103,10 +103,11 @@ function body(d){
   return out+'</section>'
  }).join('')
 }
+function checklistKey(){return active==='account'?'account-email-1':active}
 function progress(){
  const all=[...document.querySelectorAll('[data-step]')],done=all.filter(x=>x.checked).map(x=>x.dataset.step)
  if(!all.length)return
- save(active,done);$('#done').innerText=done.length+' of '+all.length+' steps';$('#donebar').value=done.length;$('#donebar').max=all.length
+ save(checklistKey(),done);$('#done').innerText=done.length+' of '+all.length+' steps';$('#donebar').value=done.length;$('#donebar').max=all.length
  $('#clear').disabled=!done.length
 }
 function article(d){
@@ -116,9 +117,9 @@ function article(d){
  const prev=guides[d.n-1],next=guides[d.n+1]
  main.innerHTML='<div class="layout wrap'+(isIQ?' isIQ':'')+'"><nav class="side" aria-label="Topics">'+tree()+'</nav><article><div class="crumb"><a href="#home">Guides</a>'+icons.ChevronRight+txt(groups[d.g])+'</div><h1>'+txt(d.title)+'</h1><p class="intro">'+txt(d.intro)+'</p><div class="buttons">'+(isIQ?'<a href="#supportiq/s0">Sign-in steps</a>':'<a href="'+ext(d.route)+'"'+external+'>Open in PHS ↗</a>')+'<button data-act="print">'+icons.Printer+' Print guide</button><button data-act="copy">'+icons.Copy+' Copy link</button></div>'+
  '<div class="mobile-contents"><details><summary>In this guide '+icons.ChevronDown+'</summary>'+d.sections.map((s,i)=>'<a href="#'+d.id+'/s'+i+'">'+txt(s.title)+'</a>').join('')+(steps?'<button data-act="clear">Reset steps on this device</button>':'')+'</details></div>'+
- (isIQ?(d.id==='supportiq'?phaseNav(d.id)+iqStart():iqNav(d.id)+phaseNav(d.id)):'')+b+'<div class="ends">'+[[prev,'← Previous'],[next,'Next →']].map(([item,label])=>item?'<a href="#'+item.id+'"><small>'+label+'</small>'+txt(item.title)+'</a>':'<a href="#home">Guide home</a>').join('')+'</div></article>'+
+ accountNav(d.id)+(isIQ?(d.id==='supportiq'?phaseNav(d.id)+iqStart():iqNav(d.id)+phaseNav(d.id)):'')+b+'<div class="ends">'+[[prev,'← Previous'],[next,'Next →']].map(([item,label])=>item?'<a href="#'+item.id+'"><small>'+label+'</small>'+txt(item.title)+'</a>':'<a href="#home">Guide home</a>').join('')+'</div></article>'+
  '<aside><b>In this guide</b>'+d.sections.map((s,i)=>'<a href="#'+d.id+'/s'+i+'">'+txt(s.title)+'</a>').join('')+(steps?'<div class="checklist"><b id="done"></b><progress id="donebar"></progress><small>Checklist on this device</small><button id="clear" data-act="clear">Reset steps</button></div>':'')+'<a class="back" href="#'+d.id+'">Back to top ↑</a></aside></div>'
- const marked=read(active,[])
+ const marked=read(checklistKey(),[])
  document.querySelectorAll('[data-step]').forEach(el=>el.checked=marked.includes(el.dataset.step))
  progress()
  anchors=[...document.querySelectorAll('article section')]
@@ -150,7 +151,7 @@ function results(){
  let res=[]
  if(terms.length){
   for(const d of guides){
-   const title=norm(d.title),group=norm(groups[d.g])
+   const title=norm(d.title+' '+({registration:'account registration signup sign up',verification:'email verification OTP resend confirm', 'password-reset':'forgot password reset backup recovery code'}[d.id]||'')),group=norm(groups[d.g])
    const arr=d.sections.map((s,i)=>{
     const h=norm(s.title),t=norm(s.lines.join(' ')),score=terms.map(q=>title.includes(q)?10:h.includes(q)?7:t.includes(q)?4:group.includes(q)?2:0)
     return {d,i,rank:score.every(Boolean)?score.reduce((a,b)=>a+b,0):0}
@@ -158,7 +159,7 @@ function results(){
    if(arr[0].rank)res.push(arr[0])
   }
   res.sort((a,b)=>b.rank-a.rank)
- }else res=['supportiq','start','select','draw','cad','bom','edit','approve','demo'].map(id=>({d:by[id]}))
+ }else res=['account','registration','verification','password-reset','supportiq','start','select','draw','cad','bom','edit','approve','demo'].map(id=>({d:by[id]}))
  $('#count').textContent=terms.length?res.length+' matching guides':'Popular guides'
  $('#matches').innerHTML=res.map(({d,i})=>'<a href="#'+d.id+(i?'/s'+i:'')+'">'+ico(d.g)+'<span><strong>'+txt(d.title)+'</strong><small>'+txt(i==null?groups[d.g]:d.sections[i].title)+'</small></span>'+icons.ChevronRight+'</a>').join('')||'<p>Try a part code, “grade”, “project” or “Excel”.</p>'
  $('#matches').scrollTop=0

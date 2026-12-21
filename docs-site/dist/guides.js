@@ -47,25 +47,99 @@ tour|0|Find your way around PHS||Start at the home page, search the site, choose
 >For older desktop file compatibility, contact PHS through the Engineering software page. Web projects use their own file format.\n\
 >On smaller screens, open the menu to find navigation links. Inside an editor, use its own Projects, Engineering tools and Export controls.\n\
 %%\n\
-account|0|Sign in and recover access|projects|Create a client login, keep your recovery code safe and recognise which workspace you can use.\n\
+account|0|Sign in and recover access|projects|Use one PHS account for private projects in PHS Draw and PHS CAD. Choose a task below, or follow the sign-in steps if you already have an account.\n\
 ## Choose the right account\n\
-|Role|Sign in for|What you can change\n\
-|Visitor|No login needed|Browse, compare and run preliminary selections.\n\
-|Client or engineer|[My projects](#@projects)|Your own layouts, versions and project files in both editors.\n\
-|Product designer|[Catalog workspace](#@manage)|Create proposals and submit technical responses.\n\
-|Product manager|[Catalog workspace](#@manage)|Review proposals and decide whether to release them.\n\
-## First sign-in\n\
-1. Choose **Sign in** or **My projects**. If you have a PHS email and password, enter them and choose **Sign in**. Both drawing tools use this account.\n\
-2. For a new client account, choose **New to PHS? Create account**. Enter an email you control and a unique password of at least 15 characters. Repeat it in **Confirm password**.\n\
-3. Create the account and keep the recovery code somewhere private. You will need it if you forget the password. Do not put credentials or codes in drawings, screenshots or support messages.\n\
-!signin|The email sign-in screen. Examples throughout this manual use fictitious accounts.\n\
+|What you want to do|Where to start\n\
+|Browse products, compare sizes or make a preliminary selection|Open the [public catalogue](#@catalog) without signing in.\n\
+|Save an assembly or reopen a drawing|[Create a client account](#registration) or sign in to [My projects](#@projects).\n\
+|Submit or approve catalogue changes|Use your assigned designer or manager account in the [catalogue workspace](#workspace).\n\
+|Work on an enquiry|Use the role and workspace link your coordinator supplied. See [SupportIQ sign-in](#supportiq/s0).\n\
+>**Guided tour** runs on sample screens. Open it before entering any private details. Select a highlighted area or use **Next**, answer the final question and choose **Done**. You can change topics, go back or replay a tour. Your place stays in this browser.\n\
+## Sign in with email\n\
+1. Open [PHS](#@home) and select **Sign in**, or go straight to [My projects](#@projects). On a phone, look in the navigation menu if the link is hidden.\n\
+2. Enter the email address and password you used for PHS. Choose **Sign in**. A new user should choose **Create account** instead and follow [registration](#registration).\n\
+!acct-login|Choose Guided tour for practice. Sign in opens your workspace. Create account starts a new registration.\n\
+3. Look for your address above **My projects**. Open a drawing in PHS Draw or PHS CAD, or start a new one. See [save and reopen](#projects).\n\
+4. If you see **Enable email password resets**, [verify your existing address](#verification/s1) while signed in.\n\
 ## Forgot your password\n\
-1. Choose **Forgot password?** on the sign-in panel. Enter the account email and the saved recovery code.\n\
-2. Enter and confirm a new password. Choose **Reset password**. Store the replacement code and retire the one you used.\n\
-3. If you have no usable code, contact the PHS account administrator. Request a staff role separately if you need to manage products.\n\
+Choose **Forgot password?** below the password field. Use [email reset](#password-reset) if your address is verified. If you have the recovery code you stored earlier, see [backup recovery](#password-reset/s2).\n\
+~If this is a shared training login, ask your coordinator before changing it. Resetting a password ends existing sessions and disconnects linked desktop drawings.\n\
 ## Ending a session\n\
-1. Wait for a saved version in the editor. If you are paired with a desktop, [disconnect](#link) when finished.\n\
-2. Open **My projects** or the staff workspace and choose **Sign out**. On a shared device remove any downloaded working copies according to your organisation’s policy.\n\
+1. Save your work and check the latest project revision. Use [Disconnect](#link) to end a desktop link when you are finished.\n\
+2. In **My projects** or your staff workspace choose **Sign out**. On a shared device remove downloaded copies according to your organisation’s policy.\n\
+%%\n\
+registration|0|Create a PHS account|projects|Register once to save private drawings in PHS Draw and PHS CAD. Have your inbox and a password manager ready. The examples use a fictional address.\n\
+## Request a verification code\n\
+@Open Projects|Check email|Set a password|Save your code\n\
+1. Open [My projects](#@projects). On **Sign in with email**, choose **Create account** below the orange button. If you already have an account, [sign in](#account/s1) or [reset your password](#password-reset).\n\
+!acct-login|Create account is beside New to PHS? at the bottom of the sign-in form.\n\
+2. Type an address you can check now. Look for spelling mistakes, then choose **Send verification code** once. Keep the form open while you check your inbox.\n\
+!acct-register|Use your own email address. The button sends a code for a new registration.\n\
+>Creating a client account gives you a private workspace. Your administrator assigns catalogue and SupportIQ roles separately.\n\
+## Verify your email and set a password\n\
+3. Look for **Verify your PHS email address** from **info@pipehangers.co.in**. Return to the PHS tab. Enter the latest eight digits in **Email code** within ten minutes.\n\
+!acct-email-code|Check the address above Email code. Use Change email for a typo, or wait for Resend code if the message is missing.\n\
+4. Enter a unique **New password** with at least 15 characters. Repeat it exactly in **Confirm password**. On a private screen you can use the eye button to check both entries.\n\
+5. Choose **Verify and create account**. If the code fails, check the [verification tips](#verification/s2). Look for the welcome email after the account is created.\n\
+!acct-set-password|Both password fields must match before you select Verify and create account.\n\
+## Save the recovery code and open Projects\n\
+6. On **Save your recovery code**, choose **Copy recovery code**. Paste the code into a private password manager and check it was saved. If copying fails, select the code and copy it manually.\n\
+!acct-save|The recovery code is hidden in this example. Your own code appears once and can reset your password.\n\
+7. Select **Continue to your projects**. If you started from an editor the button names that tool. Check the signed-in email, then [create and save a drawing](#projects).\n\
+~Keep the recovery code private. The emailed eight digits expire. The saved recovery code remains useful until you replace it during recovery or a reset.\n\
+%%\n\
+verification|0|Verify your email|projects|A new account is verified during registration. Older users can confirm their address from My projects to enable password resets by email.\n\
+## Find the correct message\n\
+1. Check the address on the form and open that mailbox. Search for **info@pipehangers.co.in** and match the message subject to what you started.\n\
+|Task|Email subject|Where the eight digits go\n\
+|[New account](#registration/s1)|Verify your PHS email address|Email code on Verify your email\n\
+|Existing account|Confirm your PHS email address|Email code in My projects\n\
+|[Forgotten password](#password-reset)|Reset your PHS password|Email code on Reset your password\n\
+2. Use the latest eight digits for that task within ten minutes. Keep any leading zero. Type them only on **https://pipehangers.co.in/**. Leave the email open until the action succeeds.\n\
+!acct-email-code|During registration, enter the digits in Email code. A saved recovery code goes on a different form.\n\
+~If you did not request a code, ignore the message. Never tell anyone your code or password, including someone offering help.\n\
+## Confirm an older account\n\
+1. [Sign in](#account/s1) with your existing password and open [My projects](#@projects). Find **Enable email password resets** above the two drawing tools. If you verified during registration, this panel is already gone.\n\
+2. Check the address in the panel. Select **Verify email** and keep this session open. If the address is wrong, contact the account administrator before proceeding.\n\
+!acct-verify|The verification panel appears for an older unverified account. It shows which inbox to open.\n\
+3. Open **Confirm your PHS email address**. Enter its eight digits and select **Confirm email**.\n\
+!acct-confirm|Enter the code while signed in, then choose Confirm email on the same panel.\n\
+4. Check that the panel disappears. Your existing projects and saved recovery code stay with this account. You can now use [email password reset](#password-reset).\n\
+## Missing, expired or incorrect codes\n\
+|What happened|What to do\n\
+|No email arrived|Check spelling, Spam, Junk and filtered folders. Search for the exact subject. If you use a company mailbox, ask whether the message was quarantined.\n\
+|The address is wrong|On a registration or email reset form choose **Change email**, correct it and request a new code.\n\
+|The timer is running|Wait one minute between requests. When the timer ends, choose **Resend code** once. Only the newest code for that task works.\n\
+|Invalid or expired|Each code expires in ten minutes and allows five attempts. Request a fresh code and check the subject. If the page says too many attempts, wait ten minutes.\n\
+|Registration mail is missing|An existing address cannot register twice. Try [signing in](#account/s1) instead.\n\
+|Reset mail is missing|Only a verified account receives a reset email. If you know your password, verify from My projects. Otherwise try [your saved code](#password-reset/s2).\n\
+|Still stuck|Tell the administrator which step failed, the time and the error message. Remove private data from screenshots.\n\
+>**Local preview** on a developer’s computer uses a separate database and skips email delivery. Follow these steps on the hosted PHS site.\n\
+%%\n\
+password-reset|0|Reset your password|projects|Use a verified email address or the recovery code you saved earlier. Both methods keep your cloud projects and replace the old recovery code.\n\
+## Request a password reset by email\n\
+~Save open work first. A reset signs out previous sessions and disconnects active desktop links. Coordinate with the account owner before resetting a shared training login.\n\
+1. Open [Sign in](#@projects). If you are already in My projects, choose **Sign out**. Select **Forgot password?** below the password field.\n\
+!acct-login|Forgot password? is just below Password on the right.\n\
+2. Enter the email address verified on your PHS account. Select **Send reset code**. Keep the reset form open.\n\
+!acct-reset|The orange button requests an email. The separate link below it opens backup recovery.\n\
+3. Open **Reset your PHS password** from **info@pipehangers.co.in**. Enter the latest eight digits in **Email code** within ten minutes. See [troubleshooting](#verification/s2) if needed.\n\
+!acct-reset-code|The email reset form shows your address, the code field and the resend timer.\n\
+## Set a new password and sign in again\n\
+4. Set a unique password of at least 15 characters, type it again in **Confirm password** and choose **Reset password**.\n\
+!acct-new-password|Check both entries before resetting your password.\n\
+5. Wait for **Save your recovery code**. Store the new code in your password manager and discard the previous one. Choose **Back to sign in**.\n\
+!acct-replace|The change confirmation explains which sessions and drawings were disconnected. The example code is masked.\n\
+6. Check for **Password updated** and sign in with your new password. Open a saved project to confirm access and [reconnect desktop links](#link) as needed.\n\
+!acct-updated|After a successful email reset, sign in again with the same address and your new password.\n\
+>Expect **Your PHS password was changed** by email. If the screen confirms the change but says the notification failed, use the new password. If you did not make a reported change, open PHS directly and contact the administrator immediately.\n\
+## Use a saved recovery code instead\n\
+1. Open **Forgot password?** and select **Use a saved recovery code** below **Send reset code**. Use this option if you have the code you stored at registration or after your last reset.\n\
+2. Enter the account email and the saved **Recovery code**. The eight digits in a verification email cannot be used here.\n\
+!acct-backup|The backup form asks for Recovery code, followed by the two new password fields.\n\
+3. Enter and confirm a new password of at least 15 characters. Select **Reset password**.\n\
+4. Save the replacement recovery code before choosing **Continue to your projects**. This route signs you in. If your email is unverified, [verify it now](#verification/s1).\n\
+~If you cannot open the verified inbox and have no saved recovery code, contact the account administrator. Creating a second account will not restore access to your existing drawings.\n\
 %%\n\
 visit|0|Factory tour and document library|factory|Visit the Thanjavur plant, explore the media and find original PDF manuals and certificates.\n\
 ## Explore the factory\n\
