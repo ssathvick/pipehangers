@@ -1,0 +1,6 @@
+*.phsb -text
+*.index -text
+*.py text eol=lf
+*.md text eol=lf
+*.txt text eol=lf
+.gitattributes text eol=lf
